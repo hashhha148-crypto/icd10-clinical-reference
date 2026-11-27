@@ -1377,23 +1377,20 @@
     }
 
     function splitTitleAndSub(rawTitle) {
-      const parenMatch = rawTitle.match(/^(.+?)\s*\(([^()]+(?:\([^()]*\))*[^()]*)\)\s*$/);
-      if (parenMatch) {
-        const mainPart = parenMatch[1].trim();
-        const subPart = parenMatch[2].trim();
-        if (/^[A-Z]\d{2}(?:\.\d+)?\*$/i.test(subPart)) {
-          const inner = mainPart.match(/^(.+?)\s*\((.+)\)\s*$/);
-          if (inner) {
-            return { main: `${inner[1].trim()} (${subPart})`, sub: inner[2].trim() };
-          }
+      const clean = String(rawTitle || "").trim();
+      const firstParenIdx = clean.indexOf("(");
+      if (firstParenIdx !== -1 && clean.endsWith(")")) {
+        const mainPart = clean.slice(0, firstParenIdx).trim();
+        const subPart = clean.slice(firstParenIdx + 1, -1).trim();
+        if (mainPart && subPart) {
+          return { main: mainPart, sub: subPart };
         }
-        return { main: mainPart, sub: subPart };
       }
-      const dashMatch = rawTitle.match(/^(.+?)\s+[—–-]{1,2}\s+(.+)$/);
+      const dashMatch = clean.match(/^(.+?)\s+[—–-]{1,2}\s+(.+)$/);
       if (dashMatch) {
         return { main: dashMatch[1].trim(), sub: dashMatch[2].trim() };
       }
-      return { main: rawTitle.trim(), sub: "" };
+      return { main: clean, sub: "" };
     }
 
     function initApp() {
@@ -1452,6 +1449,7 @@
 
       container.innerHTML = filtered.map(item => {
         const chObj = ICD10_CHAPTERS.find(c => c.id === normalizeChapterId(item.chapter));
+        const mainParsed = splitTitleAndSub(item.title);
         const daggerBadge = item.dagger
           ? `<span class="px-1.5 py-0.5 rounded text-[11px] font-mono-code font-semibold bg-rose-100 text-rose-700 border border-rose-200">† Dagger</span>`
           : "";
@@ -1488,7 +1486,7 @@
                       ${sub.code}
                     </button>
                     <div class="min-w-0 flex-1 space-y-1">
-                      <div class="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
+                      <div class="text-xs sm:text-sm font-semibold text-slate-900 leading-snug">
                         ${parsedTitle.main}
                       </div>
                       ${parsedTitle.sub ? `<div class="text-xs text-slate-500 leading-relaxed">${parsedTitle.sub}</div>` : ""}
@@ -1530,7 +1528,10 @@
               >
                 ${item.code}
               </button>
-              <h3 class="text-sm sm:text-base font-bold text-slate-900">${item.title}</h3>
+              <div class="min-w-0">
+                <h3 class="text-sm sm:text-base font-bold text-slate-900">${mainParsed.main}</h3>
+                ${mainParsed.sub ? `<p class="text-xs text-slate-500 mt-0.5 leading-relaxed">${mainParsed.sub}</p>` : ""}
+              </div>
             </div>
 
             ${notesHtml}
@@ -1865,6 +1866,10 @@
       }, 2300);
     }
 
+    document.addEventListener("DOMContentLoaded", initApp);
+  </script>
+</body>
+</html>
     document.addEventListener("DOMContentLoaded", initApp);
   </script>
 </body>
