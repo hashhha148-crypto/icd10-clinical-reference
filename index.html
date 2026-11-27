@@ -6592,15 +6592,547 @@
     { code: "H95.8", title: "Other postprocedural disorders of ear and mastoid process" },
     { code: "H95.9", title: "Postprocedural disorder of ear and mastoid process, unspecified" }
   ]},
-      { code: "I10", chapter: "Ch09", block: "I10–I15 Hypertensive diseases", title: "Essential (primary) hypertension" },
-      { code: "I20", chapter: "Ch09", block: "I20–I25 Ischaemic heart diseases", title: "Angina pectoris", subcodes: [{ code: "I20.9", title: "Angina pectoris, unspecified" }] },
-      { code: "I21", chapter: "Ch09", block: "I20–I25 Ischaemic heart diseases", title: "Acute myocardial infarction", subcodes: [{ code: "I21.9", title: "Acute myocardial infarction, unspecified" }] },
-      { code: "I48", chapter: "Ch09", block: "I30–I52 Other forms of heart disease", title: "Atrial fibrillation and flutter" },
-      { code: "I50", chapter: "Ch09", block: "I30–I52 Other forms of heart disease", title: "Heart failure", subcodes: [{ code: "I50.9", title: "Heart failure, unspecified" }] },
-      { code: "I63", chapter: "Ch09", block: "I60–I69 Cerebrovascular diseases", title: "Cerebral infarction", subcodes: [{ code: "I63.9", title: "Cerebral infarction, unspecified" }] },
-      { code: "I64", chapter: "Ch09", block: "I60–I69 Cerebrovascular diseases", title: "Stroke, not specified as haemorrhage or infarction" },
+      { code: "I00", chapter: "Ch09", block: "I00-I02 Acute rheumatic fever", title: "Rheumatic fever without mention of heart involvement", subcodes: [
+    { code: "I00", title: "Rheumatic fever without mention of heart involvement (Arthritis, rheumatic, acute or subacute)" }
+  ]},
+  { code: "I01", chapter: "Ch09", block: "I00-I02 Acute rheumatic fever", title: "Rheumatic fever with heart involvement", excludes: ["chronic diseases of rheumatic origin (I05-I09), unless rheumatic fever is stated to be 'active' or 'recurrent'"], subcodes: [
+    { code: "I01.0", title: "Acute rheumatic pericarditis" },
+    { code: "I01.1", title: "Acute rheumatic endocarditis" },
+    { code: "I01.2", title: "Acute rheumatic myocarditis" },
+    { code: "I01.8", title: "Other acute rheumatic heart disease" },
+    { code: "I01.9", title: "Acute rheumatic heart disease, unspecified" }
+  ]},
+  { code: "I02", chapter: "Ch09", block: "I00-I02 Acute rheumatic fever", title: "Rheumatic chorea", excludes: ["chorea NOS (G25.5); Huntington chorea (G10); Sydenham chorea without mention of heart involvement (I02.9)"], subcodes: [
+    { code: "I02.0", title: "Rheumatic chorea with heart involvement" },
+    { code: "I02.9", title: "Rheumatic chorea without heart involvement (Sydenham chorea NOS)" }
+  ]},
 
-      { code: "J06", chapter: "Ch10", block: "J00–J06 Acute upper respiratory infections", title: "Acute upper respiratory infections of multiple and unspecified sites", subcodes: [{ code: "J06.9", title: "Acute upper respiratory infection, unspecified" }] },
+  { code: "I05", chapter: "Ch09", block: "I05-I09 Chronic rheumatic heart diseases", title: "Rheumatic mitral valve diseases", excludes: ["specified as nonrheumatic (I34.-)"], subcodes: [
+    { code: "I05.0", title: "Mitral stenosis (Mitral obstruction (rheumatic))" },
+    { code: "I05.1", title: "Rheumatic mitral insufficiency (Rheumatic mitral incompetence or regurgitation)" },
+    { code: "I05.2", title: "Mitral stenosis with insufficiency" },
+    { code: "I05.8", title: "Other mitral valve diseases" },
+    { code: "I05.9", title: "Mitral valve disease, unspecified" }
+  ]},
+  { code: "I06", chapter: "Ch09", block: "I05-I09 Chronic rheumatic heart diseases", title: "Rheumatic aortic valve diseases", excludes: ["not specified as rheumatic (I35.-)"], subcodes: [
+    { code: "I06.0", title: "Rheumatic aortic stenosis" },
+    { code: "I06.1", title: "Rheumatic aortic insufficiency (Rheumatic aortic incompetence or regurgitation)" },
+    { code: "I06.2", title: "Rheumatic aortic stenosis with insufficiency" },
+    { code: "I06.8", title: "Other rheumatic aortic valve diseases" },
+    { code: "I06.9", title: "Rheumatic aortic valve disease, unspecified" }
+  ]},
+  { code: "I07", chapter: "Ch09", block: "I05-I09 Chronic rheumatic heart diseases", title: "Rheumatic tricuspid valve diseases", excludes: ["not specified as rheumatic (I36.-)"], subcodes: [
+    { code: "I07.0", title: "Tricuspid stenosis" },
+    { code: "I07.1", title: "Tricuspid insufficiency" },
+    { code: "I07.2", title: "Tricuspid stenosis with insufficiency" },
+    { code: "I07.8", title: "Other tricuspid valve diseases" },
+    { code: "I07.9", title: "Tricuspid valve disease, unspecified" }
+  ]},
+  { code: "I08", chapter: "Ch09", block: "I05-I09 Chronic rheumatic heart diseases", title: "Multiple valve diseases", excludes: ["endocarditis, valve unspecified (I09.1)"], subcodes: [
+    { code: "I08.0", title: "Disorders of both mitral and aortic valves" },
+    { code: "I08.1", title: "Disorders of both mitral and tricuspid valves" },
+    { code: "I08.2", title: "Disorders of both aortic and tricuspid valves" },
+    { code: "I08.3", title: "Combined disorders of mitral, aortic and tricuspid valves" },
+    { code: "I08.8", title: "Other multiple valve diseases" },
+    { code: "I08.9", title: "Multiple valve disease, unspecified" }
+  ]},
+  { code: "I09", chapter: "Ch09", block: "I05-I09 Chronic rheumatic heart diseases", title: "Other rheumatic heart diseases", subcodes: [
+    { code: "I09.0", title: "Rheumatic myocarditis" },
+    { code: "I09.1", title: "Rheumatic diseases of endocardium, valve unspecified" },
+    { code: "I09.2", title: "Chronic rheumatic pericarditis" },
+    { code: "I09.8", title: "Other specified rheumatic heart diseases" },
+    { code: "I09.9", title: "Rheumatic heart disease, unspecified (Rheumatic: carditis, heart failure)" }
+  ]},
+
+  { code: "I10", chapter: "Ch09", block: "I10-I15 Hypertensive diseases", title: "Essential (primary) hypertension (High blood pressure; Hypertension: arterial, essential, primary, systemic)", excludes: ["involving vessels of: eye (H35.0); brain (I60-I69)" ], subcodes: [
+    { code: "I10", title: "Essential (primary) hypertension" }
+  ]},
+  { code: "I11", chapter: "Ch09", block: "I10-I15 Hypertensive diseases", title: "Hypertensive heart disease", subcodes: [
+    { code: "I11.0", title: "Hypertensive heart disease with (congestive) heart failure" },
+    { code: "I11.9", title: "Hypertensive heart disease without (congestive) heart failure" }
+  ]},
+  { code: "I12", chapter: "Ch09", block: "I10-I15 Hypertensive diseases", title: "Hypertensive renal disease", excludes: ["secondary hypertension (I15.-)"], subcodes: [
+    { code: "I12.0", title: "Hypertensive renal disease with renal failure" },
+    { code: "I12.9", title: "Hypertensive renal disease without renal failure" }
+  ]},
+  { code: "I13", chapter: "Ch09", block: "I10-I15 Hypertensive diseases", title: "Hypertensive heart and renal disease", subcodes: [
+    { code: "I13.0", title: "Hypertensive heart and renal disease with (congestive) heart failure" },
+    { code: "I13.1", title: "Hypertensive heart and renal disease with renal failure" },
+    { code: "I13.2", title: "Hypertensive heart and renal disease with both (congestive) heart failure and renal failure" },
+    { code: "I13.9", title: "Hypertensive heart and renal disease, unspecified" }
+  ]},
+  { code: "I15", chapter: "Ch09", block: "I10-I15 Hypertensive diseases", title: "Secondary hypertension", subcodes: [
+    { code: "I15.0", title: "Renovascular hypertension" },
+    { code: "I15.1", title: "Hypertension secondary to other renal disorders" },
+    { code: "I15.2", title: "Hypertension secondary to endocrine disorders" },
+    { code: "I15.8", title: "Other secondary hypertension" },
+    { code: "I15.9", title: "Secondary hypertension, unspecified" }
+  ]},
+
+  { code: "I20", chapter: "Ch09", block: "I20-I25 Ischaemic heart diseases", title: "Angina pectoris", subcodes: [
+    { code: "I20.0", title: "Unstable angina (Crescentic angina; Intermediate coronary syndrome; Preinfarction syndrome; Worsening effort angina)" },
+    { code: "I20.1", title: "Angina pectoris with documented spasm (Angiospastic angina; Prinzmetal angina; Variant angina)" },
+    { code: "I20.8", title: "Other forms of angina pectoris (Angina of effort; Stenocardia)" },
+    { code: "I20.9", title: "Angina pectoris, unspecified (Angina NOS; Anginal syndrome; Cardiac angina; Ischaemic chest pain)" }
+  ]},
+  { code: "I21", chapter: "Ch09", block: "I20-I25 Ischaemic heart diseases", title: "Acute myocardial infarction", excludes: ["old myocardial infarction (I25.2); subsequent myocardial infarction (I22.-)"], subcodes: [
+    { code: "I21.0", title: "Acute transmural myocardial infarction of anterior wall" },
+    { code: "I21.1", title: "Acute transmural myocardial infarction of inferior wall" },
+    { code: "I21.2", title: "Acute transmural myocardial infarction of other sites" },
+    { code: "I21.3", title: "Acute transmural myocardial infarction of unspecified site" },
+    { code: "I21.4", title: "Acute subendocardial myocardial infarction" },
+    { code: "I21.9", title: "Acute myocardial infarction, unspecified" }
+  ]},
+  { code: "I22", chapter: "Ch09", block: "I20-I25 Ischaemic heart diseases", title: "Subsequent myocardial infarction", subcodes: [
+    { code: "I22.0", title: "Subsequent myocardial infarction of anterior wall" },
+    { code: "I22.1", title: "Subsequent myocardial infarction of inferior wall" },
+    { code: "I22.8", title: "Subsequent myocardial infarction of other sites" },
+    { code: "I22.9", title: "Subsequent myocardial infarction of unspecified site" }
+  ]},
+  { code: "I23", chapter: "Ch09", block: "I20-I25 Ischaemic heart diseases", title: "Certain current complications following acute myocardial infarction", excludes: ["classified to I21-I22"], subcodes: [
+    { code: "I23.0", title: "Haemopericardium as current complication following acute myocardial infarction" },
+    { code: "I23.1", title: "Atrial septal defect as current complication following acute myocardial infarction" },
+    { code: "I23.2", title: "Ventricular septal defect as current complication following acute myocardial infarction" },
+    { code: "I23.3", title: "Rupture of cardiac wall without haemopericardium as current complication following acute myocardial infarction" },
+    { code: "I23.4", title: "Rupture of chordae tendineae as current complication following acute myocardial infarction" },
+    { code: "I23.5", title: "Rupture of papillary muscle as current complication following acute myocardial infarction" },
+    { code: "I23.6", title: "Thrombosis of atrium, auricular appendage and ventricle as current complications following acute myocardial infarction" },
+    { code: "I23.8", title: "Other current complications following acute myocardial infarction" }
+  ]},
+  { code: "I24", chapter: "Ch09", block: "I20-I25 Ischaemic heart diseases", title: "Other acute ischaemic heart diseases", excludes: ["angina pectoris (I20.-)"], subcodes: [
+    { code: "I24.0", title: "Coronary thrombosis not resulting in myocardial infarction" },
+    { code: "I24.1", title: "Dressler syndrome (Postmyocardial infarction syndrome)" },
+    { code: "I24.8", title: "Other forms of acute ischaemic heart disease (Coronary: failure, insufficiency)" },
+    { code: "I24.9", title: "Acute ischaemic heart disease, unspecified" }
+  ]},
+  { code: "I25", chapter: "Ch09", block: "I20-I25 Ischaemic heart diseases", title: "Chronic ischaemic heart disease", subcodes: [
+    { code: "I25.0", title: "Atherosclerotic cardiovascular disease, so described" },
+    { code: "I25.1", title: "Atherosclerotic heart disease (Coronary (artery): atheroma, atherosclerosis, disease, sclerosis)" },
+    { code: "I25.2", title: "Old myocardial infarction (Healed myocardial infarction; Past myocardial infarction diagnosed by ECG or other special investigation, but currently presenting no symptoms)" },
+    { code: "I25.3", title: "Aneurysm of heart (Aneurysm: mural, ventricular)" },
+    { code: "I25.4", title: "Coronary artery aneurysm and dissection (Acquired arteriovenous fistula, coronary)" },
+    { code: "I25.5", title: "Ischaemic cardiomyopathy" },
+    { code: "I25.6", title: "Silent myocardial ischaemia" },
+    { code: "I25.8", title: "Other forms of chronic ischaemic heart disease" },
+    { code: "I25.9", title: "Chronic ischaemic heart disease, unspecified" }
+  ]},
+
+  { code: "I26", chapter: "Ch09", block: "I26-I28 Pulmonary heart disease and diseases of pulmonary circulation", title: "Pulmonary embolism", subcodes: [
+    { code: "I26.0", title: "Pulmonary embolism with mention of acute cor pulmonale" },
+    { code: "I26.9", title: "Pulmonary embolism without mention of acute cor pulmonale" }
+  ]},
+  { code: "I27", chapter: "Ch09", block: "I26-I28 Pulmonary heart disease and diseases of pulmonary circulation", title: "Other pulmonary heart diseases", subcodes: [
+    { code: "I27.0", title: "Primary pulmonary hypertension" },
+    { code: "I27.1", title: "Kyphoscoliotic heart disease" },
+    { code: "I27.2", title: "Other secondary pulmonary hypertension" },
+    { code: "I27.8", title: "Other specified pulmonary heart diseases" },
+    { code: "I27.9", title: "Pulmonary heart disease, unspecified (Chronic cardiopulmonary disease; Cor pulmonale (chronic) NOS)" }
+  ]},
+  { code: "I28", chapter: "Ch09", block: "I26-I28 Pulmonary heart disease and diseases of pulmonary circulation", title: "Other diseases of pulmonary vessels", subcodes: [
+    { code: "I28.0", title: "Arteriovenous fistula of pulmonary vessels" },
+    { code: "I28.1", title: "Aneurysm of pulmonary artery" },
+    { code: "I28.8", title: "Other specified diseases of pulmonary vessels" },
+    { code: "I28.9", title: "Disease of pulmonary vessels, unspecified" }
+  ]},
+
+  { code: "I30", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Acute pericarditis", excludes: ["rheumatic pericarditis (chronic) (I09.2)"], subcodes: [
+    { code: "I30.0", title: "Acute nonspecific idiopathic pericarditis" },
+    { code: "I30.1", title: "Infective pericarditis (Pericarditis: pneumococcal, purulent, staphylococcal, streptococcal, suppurative, viral)" },
+    { code: "I30.8", title: "Other forms of acute pericarditis" },
+    { code: "I30.9", title: "Acute pericarditis, unspecified" }
+  ]},
+  { code: "I31", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Other diseases of pericardium", excludes: ["rheumatic (I09.2)"], subcodes: [
+    { code: "I31.0", title: "Chronic adhesive pericarditis (Adherent pericardium; Mediastinopericarditis; Pericardial adhesions)" },
+    { code: "I31.1", title: "Chronic constrictive pericarditis (Concretio cordis; Pick disease of pericardium)" },
+    { code: "I31.2", title: "Haemopericardium, not elsewhere classified" },
+    { code: "I31.3", title: "Pericardial effusion (noninflammatory)" },
+    { code: "I31.8", title: "Other specified diseases of pericardium (Focal pericardial calcification; Pericardial plaque)" },
+    { code: "I31.9", title: "Disease of pericardium, unspecified (Pericarditis (chronic) NOS)" }
+  ]},
+  { code: "I32*", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Pericarditis in diseases classified elsewhere", subcodes: [
+    { code: "I32.0*", title: "Pericarditis in bacterial diseases classified elsewhere (Gonococcal (A54.8†); Meningococcal (A39.5†); Syphilitic (A52.0†); Tuberculous (A18.8†))" },
+    { code: "I32.1*", title: "Pericarditis in other infectious and parasitic diseases classified elsewhere" },
+    { code: "I32.8*", title: "Pericarditis in other diseases classified elsewhere (Pericarditis in: rheumatoid arthritis (M05.3†), systemic lupus erythematosus (M32.1†), uraemia (N18.-†))" }
+  ]},
+  { code: "I33", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Acute and subacute endocarditis", excludes: ["acute rheumatic endocarditis (I01.1); endocarditis NOS (I38)"], subcodes: [
+    { code: "I33.0", title: "Acute and subacute infective endocarditis (Bacterial, infective, lenta, malignant, mycotic, ulcerative, subacute bacterial endocarditis)" },
+    { code: "I33.9", title: "Acute endocarditis, unspecified" }
+  ]},
+  { code: "I34", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Nonrheumatic mitral valve disorders", excludes: ["mitral valve disease specified as: congenital (Q23.2, Q23.3); rheumatic (I05.-)"], subcodes: [
+    { code: "I34.0", title: "Mitral (valve) insufficiency (Mitral (valve): incompetence, regurgitation (NOS)(of specified cause, except rheumatic))" },
+    { code: "I34.1", title: "Mitral (valve) prolapse (Floppy mitral valve syndrome)", excludes: ["Marfan syndrome (Q87.4)"] },
+    { code: "I34.2", title: "Nonrheumatic mitral (valve) stenosis" },
+    { code: "I34.8", title: "Other nonrheumatic mitral valve disorders" },
+    { code: "I34.9", title: "Nonrheumatic mitral valve disorder, unspecified" }
+  ]},
+  { code: "I35", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Nonrheumatic aortic valve disorders", excludes: ["aortic valve disease specified as: congenital (Q23.0); rheumatic (I06.-)"], subcodes: [
+    { code: "I35.0", title: "Aortic (valve) stenosis" },
+    { code: "I35.1", title: "Aortic (valve) insufficiency (Aortic (valve): incompetence, regurgitation (NOS)(of specified cause, except rheumatic))" },
+    { code: "I35.2", title: "Aortic (valve) stenosis with insufficiency" },
+    { code: "I35.8", title: "Other nonrheumatic aortic valve disorders" },
+    { code: "I35.9", title: "Nonrheumatic aortic valve disorder, unspecified" }
+  ]},
+  { code: "I36", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Nonrheumatic tricuspid valve disorders", excludes: ["tricuspid valve disease specified as: congenital (Q22.4); rheumatic (I07.-)"], subcodes: [
+    { code: "I36.0", title: "Nonrheumatic tricuspid (valve) stenosis" },
+    { code: "I36.1", title: "Nonrheumatic tricuspid (valve) insufficiency" },
+    { code: "I36.2", title: "Nonrheumatic tricuspid (valve) stenosis with insufficiency" },
+    { code: "I36.8", title: "Other nonrheumatic tricuspid valve disorders" },
+    { code: "I36.9", title: "Nonrheumatic tricuspid valve disorder, unspecified" }
+  ]},
+  { code: "I37", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Pulmonary valve disorders", excludes: ["congenital malformations of pulmonary valve (Q22.1-Q22.3)"], subcodes: [
+    { code: "I37.0", title: "Pulmonary valve stenosis" },
+    { code: "I37.1", title: "Pulmonary valve insufficiency (Pulmonary valve: incompetence, regurgitation)" },
+    { code: "I37.2", title: "Pulmonary valve stenosis with insufficiency" },
+    { code: "I37.8", title: "Other pulmonary valve disorders" },
+    { code: "I37.9", title: "Pulmonary valve disorder, unspecified" }
+  ]},
+  { code: "I38", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Endocarditis, valve unspecified" },
+  { code: "I39*", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Endocarditis and heart valve disorders in diseases classified elsewhere", subcodes: [
+    { code: "I39.0*", title: "Mitral valve disorders in diseases classified elsewhere" },
+    { code: "I39.1*", title: "Aortic valve disorders in diseases classified elsewhere" },
+    { code: "I39.2*", title: "Tricuspid valve disorders in diseases classified elsewhere" },
+    { code: "I39.3*", title: "Pulmonary valve disorders in diseases classified elsewhere" },
+    { code: "I39.4*", title: "Multiple valve disorders in diseases classified elsewhere" },
+    { code: "I39.8*", title: "Endocarditis, valve unspecified, in diseases classified elsewhere" }
+  ]},
+  { code: "I40", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Acute myocarditis", subcodes: [
+    { code: "I40.0", title: "Infective myocarditis" },
+    { code: "I40.1", title: "Isolated myocarditis" },
+    { code: "I40.8", title: "Other acute myocarditis" },
+    { code: "I40.9", title: "Acute myocarditis, unspecified" }
+  ]},
+  { code: "I41*", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Myocarditis in diseases classified elsewhere", subcodes: [
+    { code: "I41.0*", title: "Myocarditis in bacterial diseases classified elsewhere (Diphtheritic (A36.8†); Gonococcal (A54.8†); Meningococcal (A39.5†); Syphilitic (A52.0†); Tuberculous (A18.8†))" },
+    { code: "I41.1*", title: "Myocarditis in viral diseases classified elsewhere (Influenza (J10.8†, J11.8†); Mumps (B26.8†))" },
+    { code: "I41.2*", title: "Myocarditis in other infectious and parasitic diseases classified elsewhere (Chagas disease (acute) (B57.2†), (chronic) (B57.4†); Toxoplasmosis (B58.8†))" },
+    { code: "I41.8*", title: "Myocarditis in other diseases classified elsewhere (Myocarditis in: sarcoidosis (D86.8†), thyrotoxicosis (E05.-†))" }
+  ]},
+  { code: "I42", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Cardiomyopathy", excludes: ["ischaemic cardiomyopathy (I25.5)"], subcodes: [
+    { code: "I42.0", title: "Dilated cardiomyopathy (Congestive cardiomyopathy)" },
+    { code: "I42.1", title: "Obstructive hypertrophic cardiomyopathy (Hypertrophic subaortic stenosis)" },
+    { code: "I42.2", title: "Other hypertrophic cardiomyopathy (Nonobstructive hypertrophic cardiomyopathy)" },
+    { code: "I42.3", title: "Endomyocardial (eosinophilic) disease (Endomyocardial (tropical) fibrosis; Löffler endocarditis)" },
+    { code: "I42.4", title: "Endocardial fibroelastosis" },
+    { code: "I42.5", title: "Other restrictive cardiomyopathy" },
+    { code: "I42.6", title: "Alcoholic cardiomyopathy" },
+    { code: "I42.7", title: "Cardiomyopathy due to drugs and other external agents" },
+    { code: "I42.8", title: "Other cardiomyopathies" },
+    { code: "I42.9", title: "Cardiomyopathy, unspecified" }
+  ]},
+  { code: "I43*", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Cardiomyopathy in diseases classified elsewhere", subcodes: [
+    { code: "I43.0*", title: "Cardiomyopathy in infectious and parasitic diseases classified elsewhere (Diphtheria (A36.8†))" },
+    { code: "I43.1*", title: "Cardiomyopathy in metabolic diseases (Amyloidosis (E85.-†))" },
+    { code: "I43.2*", title: "Cardiomyopathy in nutritional diseases (Beriberi (E51.1†))" },
+    { code: "I43.8*", title: "Cardiomyopathy in other diseases classified elsewhere (Gouty tophi of heart (M10.0†); Thyrotoxic heart disease (E05.9†))" }
+  ]},
+  { code: "I44", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Atrioventricular and left bundle-branch block", subcodes: [
+    { code: "I44.0", title: "Atrioventricular block, first degree" },
+    { code: "I44.1", title: "Atrioventricular block, second degree (Mobitz type I and II; Wenckebach block)" },
+    { code: "I44.2", title: "Atrioventricular block, complete (Complete heart block NOS; Third degree AV block)" },
+    { code: "I44.3", title: "Other and unspecified atrioventricular block" },
+    { code: "I44.4", title: "Left anterior fascicular block" },
+    { code: "I44.5", title: "Left posterior fascicular block" },
+    { code: "I44.6", title: "Other and unspecified fascicular block" },
+    { code: "I44.7", title: "Left bundle-branch block, unspecified" }
+  ]},
+  { code: "I45", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Other conduction disorders", subcodes: [
+    { code: "I45.0", title: "Right fascicular block" },
+    { code: "I45.1", title: "Other and unspecified right bundle-branch block" },
+    { code: "I45.2", title: "Bifascicular block" },
+    { code: "I45.3", title: "Trifascicular block" },
+    { code: "I45.4", title: "Nonspecific intraventricular block" },
+    { code: "I45.5", title: "Other specified heart block (Sinoatrial block; Sinoauricular block)" },
+    { code: "I45.6", title: "Pre-excitation syndrome (WPW syndrome; Wolff-Parkinson-White syndrome)" },
+    { code: "I45.8", title: "Other specified conduction disorders (AV dissociation; Parasystole)" },
+    { code: "I45.9", title: "Conduction disorder, unspecified (Heart block NOS)" }
+  ]},
+  { code: "I46", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Cardiac arrest", excludes: ["cardiac arrest complicating: abortion, ectopic or molar pregnancy (O00-O07, O08.8); obstetrics (O75.4); surgical and medical care (T80-T88)"], subcodes: [
+    { code: "I46.0", title: "Cardiac arrest with successful resuscitation" },
+    { code: "I46.1", title: "Sudden cardiac death, so described" },
+    { code: "I46.9", title: "Cardiac arrest, unspecified" }
+  ]},
+  { code: "I47", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Paroxysmal tachycardia", excludes: ["tachycardia: NOS (R00.0); sinoauricular NOS (R00.0); sinus NOS (R00.0)"], subcodes: [
+    { code: "I47.0", title: "Re-entry ventricular arrhythmia" },
+    { code: "I47.1", title: "Supraventricular tachycardia (Paroxysmal: atrial, junctional, nodal, supraventricular tachycardia)" },
+    { code: "I47.2", title: "Ventricular tachycardia" },
+    { code: "I47.9", title: "Paroxysmal tachycardia, unspecified" }
+  ]},
+  { code: "I48", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Atrial fibrillation and flutter", subcodes: [
+    { code: "I48", title: "Atrial fibrillation and flutter" }
+  ]},
+  { code: "I49", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Other cardiac arrhythmias", subcodes: [
+    { code: "I49.0", title: "Ventricular fibrillation and flutter" },
+    { code: "I49.1", title: "Atrial premature depolarization" },
+    { code: "I49.2", title: "Junctional premature depolarization" },
+    { code: "I49.3", title: "Ventricular premature depolarization" },
+    { code: "I49.4", title: "Other and unspecified premature depolarization" },
+    { code: "I49.5", title: "Sick sinus syndrome (Tachycardia-bradycardia syndrome)" },
+    { code: "I49.8", title: "Other specified cardiac arrhythmias (Rhythm disorder: coronary sinus, ectopic, nodal)" },
+    { code: "I49.9", title: "Cardiac arrhythmia, unspecified (Arrhythmia (cardiac) NOS)" }
+  ]},
+  { code: "I50", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Heart failure", excludes: ["following abortion, ectopic or molar pregnancy (O00-O07, O08.8); due to hypertension (I11.0, I13.-); following obstetric surgery and procedures (O75.4); in newborn (P29.0); postprocedural (I97.1); rheumatic (I09.9)"], subcodes: [
+    { code: "I50.0", title: "Congestive heart failure (Congestive heart disease; Right ventricular failure (secondary to left heart failure))" },
+    { code: "I50.1", title: "Left ventricular failure (Acute oedema of lung with heart disease NOS or heart failure; Asthma, cardiac; Left heart failure)" },
+    { code: "I50.9", title: "Heart failure, unspecified (Biventricular failure; Cardiac, heart or myocardial failure NOS)" }
+  ]},
+  { code: "I51", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Complications and ill-defined descriptions of heart disease", subcodes: [
+    { code: "I51.0", title: "Cardiac septal defect, acquired" },
+    { code: "I51.1", title: "Rupture of chordae tendineae, not elsewhere classified" },
+    { code: "I51.2", title: "Rupture of papillary muscle, not elsewhere classified" },
+    { code: "I51.3", title: "Intracardiac thrombosis, not elsewhere classified" },
+    { code: "I51.4", title: "Myocarditis, unspecified (Myocarditis: NOS, chronic (interstitial), fibroid)" },
+    { code: "I51.5", title: "Myocardial degeneration (Degeneration of heart or myocardium: fatty, mural, muscular)" },
+    { code: "I51.6", title: "Cardiovascular disease, unspecified (Cardiovascular accident NOS)" },
+    { code: "I51.7", title: "Cardiomegaly (Cardiac: dilatation, hypertrophy; Ventricular dilatation)" },
+    { code: "I51.8", title: "Other ill-defined heart diseases (Pancarditis (acute)(chronic))" },
+    { code: "I51.9", title: "Heart disease, unspecified" }
+  ]},
+  { code: "I52*", chapter: "Ch09", block: "I30-I52 Other forms of heart disease", title: "Other heart disorders in diseases classified elsewhere", subcodes: [
+    { code: "I52.0*", title: "Other heart disorders in bacterial diseases classified elsewhere (Meningococcal carditis (A39.5†))" },
+    { code: "I52.1*", title: "Other heart disorders in other infectious and parasitic diseases classified elsewhere" },
+    { code: "I52.8*", title: "Other heart disorders in other diseases classified elsewhere (Rheumatoid carditis (M05.3†))" }
+  ]},
+
+  { code: "I60", chapter: "Ch09", block: "I60-I69 Cerebrovascular diseases", title: "Subarachnoid haemorrhage", excludes: ["sequelae of subarachnoid haemorrhage (I69.0)"], subcodes: [
+    { code: "I60.0", title: "Subarachnoid haemorrhage from carotid siphon and bifurcation" },
+    { code: "I60.1", title: "Subarachnoid haemorrhage from middle cerebral artery" },
+    { code: "I60.2", title: "Subarachnoid haemorrhage from anterior communicating artery" },
+    { code: "I60.3", title: "Subarachnoid haemorrhage from posterior communicating artery" },
+    { code: "I60.4", title: "Subarachnoid haemorrhage from basilar artery" },
+    { code: "I60.5", title: "Subarachnoid haemorrhage from vertebral artery" },
+    { code: "I60.6", title: "Subarachnoid haemorrhage from other intracranial arteries" },
+    { code: "I60.7", title: "Subarachnoid haemorrhage from intracranial artery, unspecified" },
+    { code: "I60.8", title: "Other subarachnoid haemorrhage (Meningeal haemorrhage; Rupture of cerebral arteriovenous malformation)" },
+    { code: "I60.9", title: "Subarachnoid haemorrhage, unspecified" }
+  ]},
+  { code: "I61", chapter: "Ch09", block: "I60-I69 Cerebrovascular diseases", title: "Intracerebral haemorrhage", excludes: ["sequelae of intracerebral haemorrhage (I69.1)"], subcodes: [
+    { code: "I61.0", title: "Intracerebral haemorrhage in hemisphere, subcortical" },
+    { code: "I61.1", title: "Intracerebral haemorrhage in hemisphere, cortical" },
+    { code: "I61.2", title: "Intracerebral haemorrhage in hemisphere, unspecified" },
+    { code: "I61.3", title: "Intracerebral haemorrhage in brain stem" },
+    { code: "I61.4", title: "Intracerebral haemorrhage in cerebellum" },
+    { code: "I61.5", title: "Intracerebral haemorrhage, intraventricular" },
+    { code: "I61.6", title: "Intracerebral haemorrhage, multiple localized" },
+    { code: "I61.8", title: "Other intracerebral haemorrhage" },
+    { code: "I61.9", title: "Intracerebral haemorrhage, unspecified" }
+  ]},
+  { code: "I62", chapter: "Ch09", block: "I60-I69 Cerebrovascular diseases", title: "Other nontraumatic intracranial haemorrhage", excludes: ["sequelae of intracranial haemorrhage (I69.2)"], subcodes: [
+    { code: "I62.0", title: "Subdural haemorrhage (acute)(nontraumatic)" },
+    { code: "I62.1", title: "Nontraumatic extradural haemorrhage (Nontraumatic epidural haemorrhage)" },
+    { code: "I62.9", title: "Intracranial haemorrhage (nontraumatic), unspecified" }
+  ]},
+  { code: "I63", chapter: "Ch09", block: "I60-I69 Cerebrovascular diseases", title: "Cerebral infarction", excludes: ["sequelae of cerebral infarction (I69.3)"], subcodes: [
+    { code: "I63.0", title: "Cerebral infarction due to thrombosis of precerebral arteries" },
+    { code: "I63.1", title: "Cerebral infarction due to embolism of precerebral arteries" },
+    { code: "I63.2", title: "Cerebral infarction due to unspecified occlusion or stenosis of precerebral arteries" },
+    { code: "I63.3", title: "Cerebral infarction due to thrombosis of cerebral arteries" },
+    { code: "I63.4", title: "Cerebral infarction due to embolism of cerebral arteries" },
+    { code: "I63.5", title: "Cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries" },
+    { code: "I63.6", title: "Cerebral infarction due to cerebral venous thrombosis, nonpyogenic" },
+    { code: "I63.8", title: "Other cerebral infarction" },
+    { code: "I63.9", title: "Cerebral infarction, unspecified" }
+  ]},
+  { code: "I64", chapter: "Ch09", block: "I60-I69 Cerebrovascular diseases", title: "Stroke, not specified as haemorrhage or infarction (Cerebrovascular accident NOS)", excludes: ["sequelae of stroke (I69.4)"] },
+  { code: "I65", chapter: "Ch09", block: "I60-I69 Cerebrovascular diseases", title: "Occlusion and stenosis of precerebral arteries, not resulting in cerebral infarction", subcodes: [
+    { code: "I65.0", title: "Occlusion and stenosis of vertebral artery" },
+    { code: "I65.1", title: "Occlusion and stenosis of basilar artery" },
+    { code: "I65.2", title: "Occlusion and stenosis of carotid artery" },
+    { code: "I65.3", title: "Occlusion and stenosis of multiple and bilateral precerebral arteries" },
+    { code: "I65.8", title: "Occlusion and stenosis of other precerebral artery" },
+    { code: "I65.9", title: "Occlusion and stenosis of unspecified precerebral artery" }
+  ]},
+  { code: "I66", chapter: "Ch09", block: "I60-I69 Cerebrovascular diseases", title: "Occlusion and stenosis of cerebral arteries, not resulting in cerebral infarction", subcodes: [
+    { code: "I66.0", title: "Occlusion and stenosis of middle cerebral artery" },
+    { code: "I66.1", title: "Occlusion and stenosis of anterior cerebral artery" },
+    { code: "I66.2", title: "Occlusion and stenosis of posterior cerebral artery" },
+    { code: "I66.3", title: "Occlusion and stenosis of cerebellar arteries" },
+    { code: "I66.4", title: "Occlusion and stenosis of multiple and bilateral cerebral arteries" },
+    { code: "I66.8", title: "Occlusion and stenosis of other cerebral artery" },
+    { code: "I66.9", title: "Occlusion and stenosis of unspecified cerebral artery" }
+  ]},
+  { code: "I67", chapter: "Ch09", block: "I60-I69 Cerebrovascular diseases", title: "Other cerebrovascular diseases", subcodes: [
+    { code: "I67.0", title: "Dissection of cerebral arteries, nonruptured" },
+    { code: "I67.1", title: "Cerebral aneurysm, nonruptured" },
+    { code: "I67.2", title: "Cerebral atherosclerosis" },
+    { code: "I67.3", title: "Progressive vascular leukoencephalopathy (Binswanger disease)" },
+    { code: "I67.4", title: "Hypertensive encephalopathy" },
+    { code: "I67.5", title: "Moyamoya disease" },
+    { code: "I67.6", title: "Nonpyogenic thrombosis of intracranial venous system" },
+    { code: "I67.7", title: "Cerebral arteritis, not elsewhere classified" },
+    { code: "I67.8", title: "Other specified cerebrovascular diseases" },
+    { code: "I67.9", title: "Cerebrovascular disease, unspecified" }
+  ]},
+  { code: "I68*", chapter: "Ch09", block: "I60-I69 Cerebrovascular diseases", title: "Cerebrovascular disorders in diseases classified elsewhere", subcodes: [
+    { code: "I68.0*", title: "Cerebral amyloid angiopathy (E85.-†)" },
+    { code: "I68.1*", title: "Cerebral arteritis in infectious and parasitic diseases classified elsewhere (Cerebral arteritis in: listeriosis (A32.8†), syphilis (A52.0†), tuberculosis (A18.8†))" },
+    { code: "I68.2*", title: "Cerebral arteritis in other diseases classified elsewhere (Cerebral arteritis in systemic lupus erythematosus (M32.1†))" },
+    { code: "I68.8*", title: "Other cerebrovascular disorders in diseases classified elsewhere" }
+  ]},
+  { code: "I69", chapter: "Ch09", block: "I60-I69 Cerebrovascular diseases", title: "Sequelae of cerebrovascular disease", subcodes: [
+    { code: "I69.0", title: "Sequelae of subarachnoid haemorrhage" },
+    { code: "I69.1", title: "Sequelae of intracerebral haemorrhage" },
+    { code: "I69.2", title: "Sequelae of other nontraumatic intracranial haemorrhage" },
+    { code: "I69.3", title: "Sequelae of cerebral infarction" },
+    { code: "I69.4", title: "Sequelae of stroke, not specified as haemorrhage or infarction" },
+    { code: "I69.8", title: "Sequelae of other and unspecified cerebrovascular diseases" }
+  ]},
+
+  { code: "I70", chapter: "Ch09", block: "I70-I79 Diseases of arteries, arterioles and capillaries", title: "Atherosclerosis", excludes: ["cerebral, coronary and pulmonary atherosclerosis (I25.0-I25.1, I27.8, I67.2); mesenteric atherosclerosis (K55.1)"], subcodes: [
+    { code: "I70.0", title: "Atherosclerosis of aorta" },
+    { code: "I70.1", title: "Atherosclerosis of renal artery" },
+    { code: "I70.2", title: "Atherosclerosis of arteries of extremities (Atherosclerotic gangrene; Intermittent claudication due to atherosclerosis)" },
+    { code: "I70.8", title: "Atherosclerosis of other arteries" },
+    { code: "I70.9", title: "Generalized and unspecified atherosclerosis" }
+  ]},
+  { code: "I71", chapter: "Ch09", block: "I70-I79 Diseases of arteries, arterioles and capillaries", title: "Aortic aneurysm and dissection", excludes: ["syphilitic aortic aneurysm (A52.0)"], subcodes: [
+    { code: "I71.0", title: "Dissection of aorta [any part] (Dissecting aneurysm of aorta (ruptured))" },
+    { code: "I71.1", title: "Thoracic aortic aneurysm, ruptured" },
+    { code: "I71.2", title: "Thoracic aortic aneurysm, without mention of rupture" },
+    { code: "I71.3", title: "Abdominal aortic aneurysm, ruptured" },
+    { code: "I71.4", title: "Abdominal aortic aneurysm, without mention of rupture" },
+    { code: "I71.5", title: "Thoracoabdominal aortic aneurysm, ruptured" },
+    { code: "I71.6", title: "Thoracoabdominal aortic aneurysm, without mention of rupture" },
+    { code: "I71.8", title: "Aortic aneurysm of unspecified site, ruptured" },
+    { code: "I71.9", title: "Aortic aneurysm of unspecified site, without mention of rupture" }
+  ]},
+  { code: "I72", chapter: "Ch09", block: "I70-I79 Diseases of arteries, arterioles and capillaries", title: "Other aneurysm", excludes: ["coronary artery aneurysm (I25.4); retinal aneurysm (H35.0)"], subcodes: [
+    { code: "I72.0", title: "Aneurysm of carotid artery" },
+    { code: "I72.1", title: "Aneurysm of artery of upper extremity" },
+    { code: "I72.2", title: "Aneurysm of renal artery" },
+    { code: "I72.3", title: "Aneurysm of iliac artery" },
+    { code: "I72.4", title: "Aneurysm of artery of lower extremity" },
+    { code: "I72.8", title: "Aneurysm of other specified arteries" },
+    { code: "I72.9", title: "Aneurysm of unspecified site" }
+  ]},
+  { code: "I73", chapter: "Ch09", block: "I70-I79 Diseases of arteries, arterioles and capillaries", title: "Other peripheral vascular diseases", excludes: ["chilblains (T69.1); frostbite (T33-T35); immersion foot (T69.0)"], subcodes: [
+    { code: "I73.0", title: "Raynaud syndrome (Raynaud phenomenon)" },
+    { code: "I73.1", title: "Thromboangiitis obliterans [Buerger]" },
+    { code: "I73.8", title: "Other specified peripheral vascular diseases (Acrocyanosis; Acroparesthesia; Erythrocyanosis; Erythromelalgia)" },
+    { code: "I73.9", title: "Peripheral vascular disease, unspecified (Intermittent claudication NOS; Spasm of artery)" }
+  ]},
+  { code: "I74", chapter: "Ch09", block: "I70-I79 Diseases of arteries, arterioles and capillaries", title: "Arterial embolism and thrombosis", excludes: ["mesenteric (K55.0); retinal (H34.1-H34.2); coronary (I21-I25); cerebral (I63.-, I66.-)"], subcodes: [
+    { code: "I74.0", title: "Embolism and thrombosis of abdominal aorta" },
+    { code: "I74.1", title: "Embolism and thrombosis of other and unspecified parts of aorta" },
+    { code: "I74.2", title: "Embolism and thrombosis of arteries of upper extremities" },
+    { code: "I74.3", title: "Embolism and thrombosis of arteries of lower extremities" },
+    { code: "I74.4", title: "Embolism and thrombosis of extremities, unspecified" },
+    { code: "I74.5", title: "Embolism and thrombosis of iliac artery" },
+    { code: "I74.8", title: "Embolism and thrombosis of other arteries" },
+    { code: "I74.9", title: "Embolism and thrombosis of unspecified artery" }
+  ]},
+  { code: "I77", chapter: "Ch09", block: "I70-I79 Diseases of arteries, arterioles and capillaries", title: "Other disorders of arteries and arterioles", excludes: ["collagen [connective tissue] diseases (M30-M36); hypersensitivity angiitis (M31.0)"], subcodes: [
+    { code: "I77.0", title: "Arteriovenous fistula, acquired", excludes: ["coronary (I25.4); pulmonary (I28.0); traumatic (T14.5)"] },
+    { code: "I77.1", title: "Stricture of artery" },
+    { code: "I77.2", title: "Rupture of artery" },
+    { code: "I77.3", title: "Arterial fibromuscular dysplasia" },
+    { code: "I77.4", title: "Coeliac artery compression syndrome" },
+    { code: "I77.5", title: "Necrosis of artery" },
+    { code: "I77.6", title: "Arteritis, unspecified (Aortitis NOS; Endarteritis NOS)" },
+    { code: "I77.8", title: "Other specified disorders of arteries and arterioles" },
+    { code: "I77.9", title: "Disorder of arteries and arterioles, unspecified" }
+  ]},
+  { code: "I78", chapter: "Ch09", block: "I70-I79 Diseases of arteries, arterioles and capillaries", title: "Diseases of capillaries", subcodes: [
+    { code: "I78.0", title: "Hereditary haemorrhagic telangiectasia (Rendu-Osler-Weber disease)" },
+    { code: "I78.1", title: "Naevus, non-neoplastic (Spider naevus; Strawberry naevus)", excludes: ["naevus flammeus (Q82.5); port-wine stain (Q82.5)"] },
+    { code: "I78.8", title: "Other diseases of capillaries" },
+    { code: "I78.9", title: "Disease of capillaries, unspecified" }
+  ]},
+  { code: "I79*", chapter: "Ch09", block: "I70-I79 Diseases of arteries, arterioles and capillaries", title: "Disorders of arteries, arterioles and capillaries in diseases classified elsewhere", subcodes: [
+    { code: "I79.0*", title: "Aneurysm of aorta in diseases classified elsewhere (Syphilitic aneurysm of aorta (A52.0†))" },
+    { code: "I79.1*", title: "Aortitis in diseases classified elsewhere (Syphilitic aortitis (A52.0†))" },
+    { code: "I79.2*", title: "Peripheral angiopathy in diseases classified elsewhere (Diabetic peripheral angiopathy (E10-E14† with common fourth character .5))" },
+    { code: "I79.8*", title: "Other disorders of arteries, arterioles and capillaries in diseases classified elsewhere" }
+  ]},
+
+  { code: "I80", chapter: "Ch09", block: "I80-I89 Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified", title: "Phlebitis and thrombophlebitis", excludes: ["complicating: abortion, ectopic or molar pregnancy (O00-O07, O08.7); pregnancy, childbirth and the puerperium (O22.-, O87.-); postprocedural (T80-T88); portal vein thrombophlebitis (K75.1)"], subcodes: [
+    { code: "I80.0", title: "Phlebitis and thrombophlebitis of superficial vessels of lower extremities" },
+    { code: "I80.1", title: "Phlebitis and thrombophlebitis of femoral vein" },
+    { code: "I80.2", title: "Phlebitis and thrombophlebitis of other deep vessels of lower extremities (Deep vein thrombosis [DVT] NOS)" },
+    { code: "I80.3", title: "Phlebitis and thrombophlebitis of lower extremities, unspecified" },
+    { code: "I80.8", title: "Phlebitis and thrombophlebitis of other sites" },
+    { code: "I80.9", title: "Phlebitis and thrombophlebitis of unspecified site" }
+  ]},
+  { code: "I81", chapter: "Ch09", block: "I80-I89 Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified", title: "Portal vein thrombosis" },
+  { code: "I82", chapter: "Ch09", block: "I80-I89 Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified", title: "Other venous embolism and thrombosis", excludes: ["cerebral (I63.6, I67.6); coronary (I21-I25); mesenteric (K55.0); portal (I81); pulmonary (I26.-)"], subcodes: [
+    { code: "I82.0", title: "Budd-Chiari syndrome" },
+    { code: "I82.1", title: "Thrombophlebitis migrans" },
+    { code: "I82.2", title: "Embolism and thrombosis of vena cava" },
+    { code: "I82.3", title: "Embolism and thrombosis of renal vein" },
+    { code: "I82.8", title: "Embolism and thrombosis of other specified veins" },
+    { code: "I82.9", title: "Embolism and thrombosis of unspecified vein" }
+  ]},
+  { code: "I83", chapter: "Ch09", block: "I80-I89 Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified", title: "Varicose veins of lower extremities", excludes: ["complicating pregnancy (O22.0); complicating puerperium (O87.8)"], subcodes: [
+    { code: "I83.0", title: "Varicose veins of lower extremities with ulcer" },
+    { code: "I83.1", title: "Varicose veins of lower extremities with inflammation" },
+    { code: "I83.2", title: "Varicose veins of lower extremities with both ulcer and inflammation" },
+    { code: "I83.9", title: "Varicose veins of lower extremities without ulcer or inflammation" }
+  ]},
+  { code: "I84", chapter: "Ch09", block: "I80-I89 Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified", title: "Haemorrhoids", excludes: ["complicating childbirth and the puerperium (O87.2); complicating pregnancy (O22.4)"], subcodes: [
+    { code: "I84.0", title: "Internal thrombosed haemorrhoids" },
+    { code: "I84.1", title: "Other internal haemorrhoids" },
+    { code: "I84.2", title: "External thrombosed haemorrhoids" },
+    { code: "I84.3", title: "Other external haemorrhoids" },
+    { code: "I84.4", title: "Unspecified thrombosed haemorrhoids" },
+    { code: "I84.5", title: "Unspecified external haemorrhoids" },
+    { code: "I84.6", title: "Residual haemorrhoidal skin tags" },
+    { code: "I84.7", title: "Unspecified haemorrhoids with other complications" },
+    { code: "I84.8", title: "Other haemorrhoids" },
+    { code: "I84.9", title: "Unspecified haemorrhoids without complication" }
+  ]},
+  { code: "I85", chapter: "Ch09", block: "I80-I89 Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified", title: "Oesophageal varices", subcodes: [
+    { code: "I85.0", title: "Oesophageal varices with bleeding" },
+    { code: "I85.9", title: "Oesophageal varices without bleeding" }
+  ]},
+  { code: "I86", chapter: "Ch09", block: "I80-I89 Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified", title: "Varicose veins of other sites", subcodes: [
+    { code: "I86.0", title: "Sublingual varices" },
+    { code: "I86.1", title: "Scrotal varices (Varicocele)" },
+    { code: "I86.2", title: "Pelvic varices" },
+    { code: "I86.3", title: "Vulval varices", excludes: ["complicating pregnancy (O22.1)"] },
+    { code: "I86.4", title: "Gastric varices" },
+    { code: "I86.8", title: "Varicose veins of other specified sites (Varicose ulcer of nasal septum)" }
+  ]},
+  { code: "I87", chapter: "Ch09", block: "I80-I89 Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified", title: "Other disorders of veins", subcodes: [
+    { code: "I87.0", title: "Postphlebitic syndrome" },
+    { code: "I87.1", title: "Compression of vein (Superior vena cava syndrome)" },
+    { code: "I87.2", title: "Venous insufficiency (chronic)(peripheral)" },
+    { code: "I87.8", title: "Other specified disorders of veins" },
+    { code: "I87.9", title: "Disorder of vein, unspecified" }
+  ]},
+  { code: "I88", chapter: "Ch09", block: "I80-I89 Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified", title: "Nonspecific lymphadenitis", excludes: ["acute lymphadenitis (L04.-); enlarged lymph nodes NOS (R59.-); human immunodeficiency virus [HIV] disease resulting in generalized lymphadenopathy (B23.1)"], subcodes: [
+    { code: "I88.0", title: "Nonspecific mesenteric lymphadenitis (Mesenteric lymphadenitis (acute)(chronic))" },
+    { code: "I88.1", title: "Chronic lymphadenitis, except mesenteric" },
+    { code: "I88.8", title: "Other nonspecific lymphadenitis" },
+    { code: "I88.9", title: "Nonspecific lymphadenitis, unspecified (Lymphadenitis NOS)" }
+  ]},
+  { code: "I89", chapter: "Ch09", block: "I80-I89 Diseases of veins, lymphatic vessels and lymph nodes, not elsewhere classified", title: "Other noninfective disorders of lymphatic vessels and lymph nodes", excludes: ["chylocele: filarial (B74.-); tunica vaginalis NOS (N50.8); hereditary lymphoedema (Q82.0); postmastectomy lymphoedema syndrome (I97.2)"], subcodes: [
+    { code: "I89.0", title: "Lymphoedema, not elsewhere classified (Lymphangiectasis)" },
+    { code: "I89.1", title: "Lymphangitis", excludes: ["acute lymphangitis (L03.-)"] },
+    { code: "I89.8", title: "Other specified noninfective disorders of lymphatic vessels and lymph nodes (Chylocele (nonfilarial); Lymphadenopathy)" },
+    { code: "I89.9", title: "Noninfective disorder of lymphatic vessels and lymph nodes, unspecified" }
+  ]},
+
+  { code: "I95", chapter: "Ch09", block: "I95-I99 Other and unspecified disorders of the circulatory system", title: "Hypotension", excludes: ["cardiovascular collapse (R57.9); maternal hypotension syndrome (O26.5); nonspecific low blood pressure reading NOS (R03.1)"], subcodes: [
+    { code: "I95.0", title: "Idiopathic hypotension" },
+    { code: "I95.1", title: "Orthostatic hypotension (Hypotension, postural)", excludes: ["neurogenic orthostatic hypotension [Shy-Drager] (G90.3)"] },
+    { code: "I95.2", title: "Hypotension due to drugs" },
+    { code: "I95.8", title: "Other hypotension (Chronic hypotension)" },
+    { code: "I95.9", title: "Hypotension, unspecified" }
+  ]},
+  { code: "I97", chapter: "Ch09", block: "I95-I99 Other and unspecified disorders of the circulatory system", title: "Postprocedural disorders of circulatory system, not elsewhere classified", excludes: ["post-cardiotomy syndrome (I97.0)"], subcodes: [
+    { code: "I97.0", title: "Post-cardiotomy syndrome" },
+    { code: "I97.1", title: "Other functional disturbances following cardiac surgery (Post-valvulotomy heart failure)" },
+    { code: "I97.2", title: "Postmastectomy lymphoedema syndrome (Elephantiasis due to mastectomy)" },
+    { code: "I97.8", title: "Other postprocedural disorders of circulatory system" },
+    { code: "I97.9", title: "Postprocedural disorder of circulatory system, unspecified" }
+  ]},
+  { code: "I98*", chapter: "Ch09", block: "I95-I99 Other and unspecified disorders of the circulatory system", title: "Other disorders of circulatory system in diseases classified elsewhere", subcodes: [
+    { code: "I98.0*", title: "Cardiovascular syphilis (A52.0†)" },
+    { code: "I98.1*", title: "Cardiovascular disorders in other infectious and parasitic diseases classified elsewhere (Cardiovascular lesions in Chagas disease (chronic) (B57.4†))" },
+    { code: "I98.2*", title: "Oesophageal varices in diseases classified elsewhere (I85.0* excluded) (Oesophageal varices in: liver disorders (K70-K71†, K74.-†), schistosomiasis (B65.-†))" },
+    { code: "I98.8*", title: "Other specified disorders of circulatory system in diseases classified elsewhere (Beriberi heart disease (E51.1†))" }
+  ]},
+  { code: "I99", chapter: "Ch09", block: "I95-I99 Other and unspecified disorders of the circulatory system", title: "Other and unspecified disorders of circulatory system" },      { code: "J06", chapter: "Ch10", block: "J00–J06 Acute upper respiratory infections", title: "Acute upper respiratory infections of multiple and unspecified sites", subcodes: [{ code: "J06.9", title: "Acute upper respiratory infection, unspecified" }] },
+     
       { code: "J18", chapter: "Ch10", block: "J09–J18 Influenza and pneumonia", title: "Pneumonia, organism unspecified", subcodes: [{ code: "J18.9", title: "Pneumonia, unspecified" }] },
       { code: "J20", chapter: "Ch10", block: "J20–J22 Other acute lower respiratory infections", title: "Acute bronchitis", subcodes: [{ code: "J20.9", title: "Acute bronchitis, unspecified" }] },
       { code: "J44", chapter: "Ch10", block: "J40–J47 Chronic lower respiratory diseases", title: "Other chronic obstructive pulmonary disease", subcodes: [{ code: "J44.9", title: "Chronic obstructive pulmonary disease, unspecified" }] },
