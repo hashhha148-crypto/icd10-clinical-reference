@@ -3,21 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ICD-10 Clinical Reference & AI Coding Assistant</title>
+  <title>ICD-10 CLINICAL REFERENCE — International Statistical Classification of Diseases & AI Coding Assistant</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
   <style>
     body {
       font-family: 'Inter', 'Sarabun', sans-serif;
-      background-color: #f8fafc;
+      background-color: #f1f5f9;
       color: #0f172a;
     }
     .font-mono-code {
       font-family: 'JetBrains Mono', monospace;
     }
-    /* Custom scrollbar */
     ::-webkit-scrollbar {
       width: 6px;
       height: 6px;
@@ -45,25 +44,33 @@
 
   <!-- Top Header -->
   <header class="bg-slate-900 text-white border-b border-slate-800 sticky top-0 z-30 shadow-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <div class="w-9 h-9 rounded-lg bg-teal-500/20 border border-teal-400/30 flex items-center justify-center text-teal-300 font-mono-code font-bold text-sm">
-          ICD
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-9 h-9 rounded-lg bg-slate-800 border border-slate-700 flex items-center justify-center text-teal-400 shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+          </svg>
         </div>
-        <div>
-          <h1 class="text-base sm:text-lg font-bold tracking-tight text-white flex items-center gap-2">
-            ICD-10 Clinical Reference
-            <span class="hidden sm:inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-teal-500/20 text-teal-300 border border-teal-500/30">
-              AI Coding Assistant
-            </span>
+        <div class="truncate">
+          <h1 class="text-sm sm:text-base font-extrabold tracking-wide uppercase text-white truncate">
+            ICD-10 CLINICAL REFERENCE
           </h1>
-          <p class="text-xs text-slate-400 hidden sm:block">Tabular List (Vol. 1) & Clinical Diagnosis Coding Engine</p>
+          <p class="text-[11px] sm:text-xs text-slate-400 truncate">
+            International Statistical Classification of Diseases & AI Coding Assistant
+          </p>
         </div>
       </div>
 
-      <div class="flex items-center gap-2">
-        <span id="dbCountBadge" class="text-xs font-mono-code bg-slate-800 text-slate-300 px-2.5 py-1 rounded-md border border-slate-700">
-          Loading codes...
+      <div class="flex items-center gap-2 shrink-0">
+        <span id="dbCountBadge" class="inline-flex items-center gap-1.5 text-xs font-medium bg-emerald-500/15 text-emerald-300 px-3 py-1 rounded-full border border-emerald-500/30">
+          <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+          ฐานข้อมูลพร้อมใช้งาน (0 รหัส)
+        </span>
+        <span id="aiEnginePill" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium bg-slate-800 text-teal-300 px-3 py-1 rounded-full border border-slate-700">
+          <svg class="w-3.5 h-3.5 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+          </svg>
+          AI Engine: Auto
         </span>
       </div>
     </div>
@@ -72,125 +79,181 @@
   <!-- Main Content -->
   <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
 
-    <!-- AI Clinical Coding & Search Section -->
-    <section class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
-      <div class="bg-gradient-to-r from-slate-900 via-slate-800 to-teal-950 px-5 py-4 border-b border-slate-200 flex flex-wrap items-center justify-between gap-2">
-        <div class="flex items-center gap-2.5">
-          <svg class="w-5 h-5 text-teal-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-          </svg>
-          <h2 class="text-white font-semibold text-sm sm:text-base">AI Clinical Diagnosis Analyzer & Smart Search</h2>
+    <!-- Smart Clinical Search & AI Coder Card -->
+    <section class="rounded-2xl bg-gradient-to-br from-[#0d2240] via-[#102a4e] to-[#13355e] text-white shadow-md border border-slate-800 overflow-hidden">
+      <div class="p-5 sm:p-7 space-y-5">
+        <!-- Top Row of Dark Card -->
+        <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-3">
+          <div>
+            <span class="inline-block text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded bg-white/10 text-sky-200 border border-white/15 mb-2">
+              SMART CLINICAL SEARCH & AI CODER
+            </span>
+            <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-white">
+              ค้นหารหัสโรค & วิเคราะห์สรุปเวชระเบียน (Clinical Coding Analysis)
+            </h2>
+          </div>
+          <p class="text-xs text-sky-100/80 lg:text-right max-w-sm leading-relaxed">
+            พิมพ์คำวินิจฉัย อาการทางคลินิก หรือรหัส ICD-10 เพื่อกรองข้อมูลทันที หรือกดวิเคราะห์ด้วย AI เพื่อแยกกลุ่มรหัส PDx / SDx / Complications
+          </p>
         </div>
-        <span class="text-xs text-teal-200/80">วิเคราะห์สรุปเวชระเบียน • แยก PDx / SDx / Complications / External Cause</span>
-      </div>
 
-      <div class="p-5 space-y-4">
+        <!-- Input Box -->
         <div>
-          <label for="clinicalInput" class="block text-sm font-medium text-slate-700 mb-1.5">
-            ระบุคำวินิจฉัยโรค อาการทางคลินิก หรือสรุปประวัติการรักษา (Clinical Summary / Diagnosis)
+          <label for="clinicalInput" class="block text-xs font-semibold text-sky-100 mb-2">
+            ข้อมูลทางคลินิก / คำวินิจฉัยโรค / อาการแสดง (Diagnosis, Symptoms or Clinical Notes)
           </label>
           <textarea
             id="clinicalInput"
             rows="3"
-            class="w-full rounded-lg border border-slate-300 px-3.5 py-2.5 text-sm text-slate-900 placeholder-slate-400 focus:border-teal-600 focus:ring-2 focus:ring-teal-500/20 outline-none transition"
-            placeholder="ตัวอย่าง: ผู้ป่วยชายอายุ 58 ปี มาด้วยอาการไข้สูง หนาวสั่น ตรวจพบ E. coli sepsis ร่วมกับ Acute pyelonephritis และมีโรคประจำตัวเป็น Type 2 DM with nephropathy..."
+            oninput="handleLiveSearchSync()"
+            class="w-full rounded-xl bg-white text-slate-900 placeholder-slate-400 px-4 py-3 text-sm shadow-inner border border-slate-200 focus:ring-2 focus:ring-teal-400 outline-none transition"
+            placeholder="เช่น ผู้ป่วยเบาหวานชนิดที่ 2 มีภาวะคีโตแอซิโดซิส ร่วมกับติดเชื้อในกระแสเลือดจากเชื้อ Staphylococcus aureus และมีภาวะโพแทสเซียมในเลือดต่ำ หรือพิมพ์ A00, E11.1, Dengue..."
           ></textarea>
         </div>
 
-        <!-- Sample Clinical Cases & Action Buttons -->
-        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-          <div class="flex flex-wrap items-center gap-1.5">
-            <span class="text-xs font-medium text-slate-500 mr-1">ตัวอย่างเคส:</span>
-            <button type="button" onclick="loadSampleCase(1)" class="text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1 rounded-md border border-slate-200 transition">
-              1. Cholera & Severe Dehydration
-            </button>
-            <button type="button" onclick="loadSampleCase(2)" class="text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1 rounded-md border border-slate-200 transition">
-              2. Type 2 DM + Retinopathy & HTN
-            </button>
-            <button type="button" onclick="loadSampleCase(3)" class="text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1 rounded-md border border-slate-200 transition">
-              3. Tuberculous Meningitis + HIV
-            </button>
-          </div>
+        <!-- Sample Case Chips -->
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="inline-flex items-center gap-1 text-sky-200/90 font-medium mr-1">
+            <svg class="w-3.5 h-3.5 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+            </svg>
+            ตัวอย่างเคสทดสอบ AI:
+          </span>
+          <button
+            type="button"
+            onclick="loadSampleCase(1)"
+            class="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-sky-100 border border-white/15 transition cursor-pointer"
+          >
+            เคส 1: เบาหวานชนิดที่ 2 + DKA + Sepsis (S. aureus) + Hypokalemia
+          </button>
+          <button
+            type="button"
+            onclick="loadSampleCase(2)"
+            class="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-sky-100 border border-white/15 transition cursor-pointer"
+          >
+            เคส 2: ไข้เลือดออกมีสัญญาณเตือน + ภาวะขาดน้ำ
+          </button>
+          <button
+            type="button"
+            onclick="loadSampleCase(3)"
+            class="px-3 py-1 rounded-full bg-white/10 hover:bg-white/20 text-sky-100 border border-white/15 transition cursor-pointer"
+          >
+            เคส 3: เยื่อหุ้มสมองอักเสบจากเชื้อวัณโรค (Dagger/Asterisk)
+          </button>
+        </div>
 
-          <div class="flex items-center gap-2 self-end sm:self-auto">
-            <button
-              type="button"
-              onclick="clearClinicalAnalysis()"
-              class="px-3 py-2 text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-800 hover:bg-slate-100 rounded-lg transition"
-            >
-              ล้างข้อมูล
-            </button>
+        <!-- Bottom Action Bar inside Dark Card -->
+        <div class="pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div class="flex flex-wrap items-center gap-2.5">
             <button
               id="analyzeBtn"
               type="button"
               onclick="analyzeClinicalText()"
-              class="inline-flex items-center gap-2 px-4 py-2 bg-teal-600 hover:bg-teal-700 active:bg-teal-800 text-white text-xs sm:text-sm font-semibold rounded-lg shadow-sm transition cursor-pointer"
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-xs sm:text-sm shadow transition cursor-pointer"
             >
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
               </svg>
-              วิเคราะห์รหัสโรค (AI Coding)
+              วิเคราะห์ด้วย AI (AI Coding Analysis)
             </button>
+
+            <button
+              type="button"
+              onclick="filterInTabularNow()"
+              class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/15 text-white font-medium text-xs sm:text-sm border border-white/20 transition cursor-pointer"
+            >
+              <svg class="w-4 h-4 text-sky-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" />
+              </svg>
+              กรองคำใน Tabular List ทันที
+            </button>
+
+            <button
+              type="button"
+              onclick="clearAllSearch()"
+              class="px-3 py-2 rounded-lg text-xs text-sky-200/80 hover:text-white hover:bg-white/10 transition cursor-pointer"
+            >
+              ล้างคำค้นหา
+            </button>
+          </div>
+
+          <div class="flex items-center gap-1.5 text-xs text-sky-200/80">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span>คลิกที่รหัส ICD-10 เพื่อคัดลอกลงคลิปบอร์ดทันที</span>
           </div>
         </div>
 
-        <!-- AI Result Container -->
-        <div id="aiResultContainer" class="hidden pt-4 border-t border-slate-200 animate-fade-in">
-          <div class="flex items-center justify-between mb-3">
+        <!-- AI Coding Analysis Output Panel -->
+        <div id="aiResultContainer" class="hidden pt-5 mt-2 border-t border-white/15 animate-fade-in">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
             <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-teal-500"></span>
-              <h3 class="text-sm font-bold text-slate-800">ผลการวิเคราะห์รหัสโรคทางคลินิก (Suggested ICD-10 Coding)</h3>
+              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+              <h3 class="text-sm sm:text-base font-bold text-white">
+                ผลการวิเคราะห์เทียบฐานข้อมูลรหัสโรค (AI Matched ICD-10 Breakdown)
+              </h3>
             </div>
-            <span id="analysisEngineBadge" class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">
-              Clinical Engine
-            </span>
+            <div class="flex items-center gap-2">
+              <span id="analysisEngineBadge" class="text-[11px] font-medium px-2.5 py-0.5 rounded-full bg-white/10 text-sky-200 border border-white/15">
+                AI Database Matcher
+              </span>
+              <button
+                type="button"
+                onclick="document.getElementById('aiResultContainer').classList.add('hidden')"
+                class="text-xs text-sky-200 hover:text-white px-2 py-0.5 rounded hover:bg-white/10 cursor-pointer"
+              >
+                ซ่อนผลวิเคราะห์
+              </button>
+            </div>
           </div>
 
-          <!-- Clinical Reasoning Banner -->
-          <div id="aiReasoningBox" class="mb-4 p-3 rounded-lg bg-teal-50/70 border border-teal-200/80 text-xs sm:text-sm text-slate-700 leading-relaxed"></div>
+          <div id="aiReasoningBox" class="mb-4 p-3.5 rounded-xl bg-white/10 border border-white/15 text-xs sm:text-sm text-sky-50 leading-relaxed"></div>
 
-          <!-- 4 Categories Grid -->
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <!-- PDx -->
-            <div class="rounded-lg border border-rose-200 bg-rose-50/30 p-3.5">
-              <div class="flex items-center justify-between mb-2">
-                <span class="text-xs font-bold uppercase tracking-wider text-rose-700 flex items-center gap-1.5">
-                  <span class="px-1.5 py-0.5 rounded bg-rose-600 text-white text-[10px]">PDx</span>
-                  Principal Diagnosis (โรคหลัก)
+          <!-- 4 Categories Required: รหัสโรคหลัก / โรคร่วม / โรคแทรก / สาเหตุอื่นๆ -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-slate-900">
+            <!-- 1. รหัสโรคหลัก -->
+            <div class="rounded-xl bg-white border border-rose-200 p-4 shadow-sm">
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="text-xs font-extrabold text-rose-700 flex items-center gap-1.5">
+                  <span class="px-2 py-0.5 rounded bg-rose-600 text-white text-[11px]">หลัก</span>
+                  รหัสโรคหลัก (Principal Diagnosis)
                 </span>
+                <span id="pdxCount" class="text-[11px] font-mono-code text-rose-600 font-semibold">0 รหัส</span>
               </div>
               <div id="pdxList" class="space-y-2"></div>
             </div>
 
-            <!-- SDx -->
-            <div class="rounded-lg border border-blue-200 bg-blue-50/30 p-3.5">
-              <div class="flex items-center justify-between mb-2">
-                <span class="text-xs font-bold uppercase tracking-wider text-blue-700 flex items-center gap-1.5">
-                  <span class="px-1.5 py-0.5 rounded bg-blue-600 text-white text-[10px]">SDx</span>
-                  Secondary Diagnosis / Comorbidities (โรคร่วม)
+            <!-- 2. โรคร่วม -->
+            <div class="rounded-xl bg-white border border-blue-200 p-4 shadow-sm">
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="text-xs font-extrabold text-blue-700 flex items-center gap-1.5">
+                  <span class="px-2 py-0.5 rounded bg-blue-600 text-white text-[11px]">ร่วม</span>
+                  โรคร่วม (Comorbidities / Secondary)
                 </span>
+                <span id="sdxCount" class="text-[11px] font-mono-code text-blue-600 font-semibold">0 รหัส</span>
               </div>
               <div id="sdxList" class="space-y-2"></div>
             </div>
 
-            <!-- Complications -->
-            <div class="rounded-lg border border-amber-200 bg-amber-50/30 p-3.5">
-              <div class="flex items-center justify-between mb-2">
-                <span class="text-xs font-bold uppercase tracking-wider text-amber-800 flex items-center gap-1.5">
-                  <span class="px-1.5 py-0.5 rounded bg-amber-600 text-white text-[10px]">Comp</span>
-                  Complications (ภาวะแทรกซ้อน)
+            <!-- 3. โรคแทรก -->
+            <div class="rounded-xl bg-white border border-amber-200 p-4 shadow-sm">
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="text-xs font-extrabold text-amber-800 flex items-center gap-1.5">
+                  <span class="px-2 py-0.5 rounded bg-amber-600 text-white text-[11px]">แทรก</span>
+                  โรคแทรก (Complications / Manifestations)
                 </span>
+                <span id="compCount" class="text-[11px] font-mono-code text-amber-700 font-semibold">0 รหัส</span>
               </div>
               <div id="compList" class="space-y-2"></div>
             </div>
 
-            <!-- External Causes / Organisms -->
-            <div class="rounded-lg border border-purple-200 bg-purple-50/30 p-3.5">
-              <div class="flex items-center justify-between mb-2">
-                <span class="text-xs font-bold uppercase tracking-wider text-purple-800 flex items-center gap-1.5">
-                  <span class="px-1.5 py-0.5 rounded bg-purple-600 text-white text-[10px]">Ext/Org</span>
-                  External Causes / Infectious Agents (สาเหตุภายนอก/เชื้อก่อโรค)
+            <!-- 4. สาเหตุอื่นๆ -->
+            <div class="rounded-xl bg-white border border-purple-200 p-4 shadow-sm">
+              <div class="flex items-center justify-between mb-2.5">
+                <span class="text-xs font-extrabold text-purple-800 flex items-center gap-1.5">
+                  <span class="px-2 py-0.5 rounded bg-purple-600 text-white text-[11px]">สาเหตุ</span>
+                  สาเหตุอื่นๆ (External Causes / Organisms / Contributing)
                 </span>
+                <span id="extCount" class="text-[11px] font-mono-code text-purple-700 font-semibold">0 รหัส</span>
               </div>
               <div id="extList" class="space-y-2"></div>
             </div>
@@ -199,58 +262,58 @@
       </div>
     </section>
 
-    <!-- Tabular List Section -->
-    <section class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+    <!-- Tabular List Section (Keep layout & ability to select code ranges) -->
+    <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-200 bg-slate-50/70 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-        <div>
-          <h2 class="text-base font-bold text-slate-900">ICD-10 Tabular List of Diseases (Volume 1)</h2>
-          <p class="text-xs text-slate-500 mt-0.5">คลิกที่รหัสโรคเพื่อคัดลอก • ตรวจสอบเครื่องหมาย Dagger (†) / Asterisk (*) และหมายเหตุ Includes / Excludes</p>
+        <div class="flex flex-wrap items-center gap-2.5">
+          <h2 class="text-base sm:text-lg font-extrabold tracking-tight text-slate-900">
+            TABULAR LIST (คู่มือตามเล่ม)
+          </h2>
+          <span class="text-xs font-semibold px-2.5 py-0.5 rounded-md bg-slate-200/80 text-slate-700">
+            Volume 1
+          </span>
+          <p class="w-full text-xs text-slate-500 mt-0.5">
+            โครงสร้างหมวดหมู่โรคมาตรฐานสากล พร้อมคำอธิบาย Inclusion, Exclusion และระบบ Dagger (†) / Asterisk (*)
+          </p>
         </div>
 
-        <!-- Filter Controls -->
-        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
-          <div class="relative min-w-[240px]">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="font-medium text-slate-500">สัญลักษณ์:</span>
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-rose-50 text-rose-700 border border-rose-200 font-medium">
+            <span class="font-mono-code font-bold">†</span> Dagger (สาเหตุหลัก)
+          </span>
+          <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-indigo-50 text-indigo-700 border border-indigo-200 font-medium">
+            <span class="font-mono-code font-bold">*</span> Asterisk (อาการแสดงเฉพาะอวัยวะ)
+          </span>
+        </div>
+      </div>
+
+      <!-- Range / Chapter & Search Filter Bar -->
+      <div class="px-5 py-3 bg-white border-b border-slate-200 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 flex-1">
+          <select
+            id="chapterFilter"
+            onchange="renderTabularList()"
+            class="px-3 py-2 text-xs sm:text-sm rounded-lg border border-slate-300 bg-slate-50 text-slate-800 font-medium focus:border-slate-700 focus:ring-2 focus:ring-slate-200 outline-none max-w-full sm:max-w-md"
+          >
+            <option value="ALL">ทุกหมวดหมู่ / ช่วงรหัส (All Chapters A00–Z99)</option>
+          </select>
+
+          <div class="relative flex-1 max-w-md">
             <input
               id="tabularSearchInput"
               type="text"
               oninput="renderTabularList()"
-              placeholder="ค้นหารหัสหรือชื่อโรคในเล่ม (เช่น A00, Cholera, E11)..."
-              class="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-lg border border-slate-300 bg-white focus:border-teal-600 focus:ring-2 focus:ring-teal-500/20 outline-none"
+              placeholder="กรองรหัสหรือชื่อโรคใน Tabular List (เช่น A00, E11, Cholera)..."
+              class="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-lg border border-slate-300 bg-white focus:border-slate-700 focus:ring-2 focus:ring-slate-200 outline-none"
             />
             <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
             </svg>
           </div>
-
-          <select
-            id="chapterFilter"
-            onchange="renderTabularList()"
-            class="px-3 py-2 text-xs sm:text-sm rounded-lg border border-slate-300 bg-white text-slate-700 focus:border-teal-600 focus:ring-2 focus:ring-teal-500/20 outline-none max-w-xs sm:max-w-sm"
-          >
-            <option value="ALL">ทุกหมวดหมู่ (All Chapters I – XXII)</option>
-          </select>
         </div>
-      </div>
 
-      <!-- Legend Bar -->
-      <div class="px-5 py-2.5 bg-slate-100/70 border-b border-slate-200 flex flex-wrap items-center gap-4 text-xs text-slate-600">
-        <span class="font-medium text-slate-700">สัญลักษณ์สำคัญ:</span>
-        <span class="inline-flex items-center gap-1">
-          <span class="px-1.5 py-0.5 rounded bg-rose-100 text-rose-700 font-mono-code font-semibold">† Dagger</span>
-          <span>รหัสสาเหตุของโรค (Etiology)</span>
-        </span>
-        <span class="inline-flex items-center gap-1">
-          <span class="px-1.5 py-0.5 rounded bg-indigo-100 text-indigo-700 font-mono-code font-semibold">* Asterisk</span>
-          <span>รหัสอาการแสดงตามอวัยวะ (Manifestation)</span>
-        </span>
-        <span class="inline-flex items-center gap-1">
-          <span class="px-1.5 py-0.5 rounded bg-emerald-100 text-emerald-800 font-semibold">Incl.</span>
-          <span>รวมถึง (Includes)</span>
-        </span>
-        <span class="inline-flex items-center gap-1">
-          <span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 font-semibold">Excl.</span>
-          <span>ไม่รวมถึง (Excludes)</span>
-        </span>
+        <span id="tabularResultMeta" class="text-xs text-slate-500 font-mono-code"></span>
       </div>
 
       <!-- Tabular List Items -->
@@ -264,7 +327,7 @@
   <!-- Toast Notification -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
     <div class="bg-slate-900 text-white px-4 py-2.5 rounded-lg shadow-lg border border-slate-700 flex items-center gap-2.5 text-sm">
-      <svg class="w-4 h-4 text-teal-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <svg class="w-4 h-4 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
       </svg>
       <span id="toastMessage">คัดลอกรหัสเรียบร้อยแล้ว</span>
@@ -301,7 +364,7 @@
     ];
 
     // =========================================================================
-    // 2. ICD-10 TABULAR DATABASE (COMPREHENSIVE CLINICAL REFERENCE)
+    // 2. ICD-10 TABULAR DATABASE
     // =========================================================================
     const ICD10_DATABASE = [
       // CHAPTER I (A00 - B99)
@@ -325,7 +388,23 @@
         subcodes: [
           { code: "A01.0", title: "Typhoid fever (Infection due to Salmonella typhi)" },
           { code: "A01.1", title: "Paratyphoid fever A" },
-          { code: "A01.4", title: "Paratyphoid fever, unspecified" }
+          { code: "A01.2", title: "Paratyphoid fever B" },
+          { code: "A01.3", title: "Paratyphoid fever C" },
+          { code: "A01.4", title: "Paratyphoid fever, unspecified (Infection due to Salmonella paratyphi NOS)" }
+        ]
+      },
+      {
+        code: "A02",
+        chapter: "Ch01",
+        block: "A00–A09 Intestinal infectious diseases",
+        title: "Other Salmonella infections",
+        includes: ["Infection or foodborne intoxication due to any Salmonella species other than S. typhi and S. paratyphi"],
+        subcodes: [
+          { code: "A02.0", title: "Salmonella enteritis (Salmonellosis)" },
+          { code: "A02.1", title: "Salmonella sepsis" },
+          { code: "A02.2", title: "Localized Salmonella infections — Salmonella: arthritis† (M01.3*), meningitis† (G01*), osteomyelitis† (M90.2*), pneumonia† (J17.0*), renal tubulo-interstitial disease† (N16.0*)" },
+          { code: "A02.8", title: "Other specified Salmonella infections" },
+          { code: "A02.9", title: "Salmonella infection, unspecified" }
         ]
       },
       {
@@ -338,16 +417,6 @@
         subcodes: [
           { code: "A09.0", title: "Other and unspecified gastroenteritis and colitis of infectious origin" },
           { code: "A09.9", title: "Gastroenteritis and colitis of unspecified origin" }
-        ]
-      },
-      {
-        code: "A15",
-        chapter: "Ch01",
-        block: "A15–A19 Tuberculosis",
-        title: "Respiratory tuberculosis, bacteriologically and histologically confirmed",
-        subcodes: [
-          { code: "A15.0", title: "Tuberculosis of lung, confirmed by sputum microscopy with or without culture" },
-          { code: "A15.3", title: "Tuberculosis of lung, confirmed by unspecified means" }
         ]
       },
       {
@@ -368,6 +437,7 @@
         title: "Other sepsis",
         excludes: ["Bacteraemia NOS (A49.9)", "During labour (O75.3)", "Neonatal (P36.-)", "Postprocedural (T81.4)"],
         subcodes: [
+          { code: "A41.0", title: "Sepsis due to Staphylococcus aureus" },
           { code: "A41.5", title: "Sepsis due to other Gram-negative organisms (e.g. Escherichia coli sepsis)" },
           { code: "A41.9", title: "Sepsis, unspecified (Septic shock)" }
         ]
@@ -376,7 +446,7 @@
         code: "A90",
         chapter: "Ch01",
         block: "A90–A99 Arthropod-borne viral fevers and viral haemorrhagic fevers",
-        title: "Dengue fever [classical dengue]",
+        title: "Dengue fever [classical dengue] & Dengue with warning signs",
         excludes: ["Dengue haemorrhagic fever (A91)"]
       },
       {
@@ -410,52 +480,8 @@
           { code: "C50.9", title: "Breast, unspecified" }
         ]
       },
-      {
-        code: "C34",
-        chapter: "Ch02",
-        block: "C30–C39 Malignant neoplasms of respiratory and intrathoracic organs",
-        title: "Malignant neoplasm of bronchus and lung",
-        subcodes: [
-          { code: "C34.1", title: "Upper lobe, bronchus or lung" },
-          { code: "C34.9", title: "Bronchus or lung, unspecified" }
-        ]
-      },
-
-      // CHAPTER III (D50 - D89)
-      {
-        code: "D50",
-        chapter: "Ch03",
-        block: "D50–D53 Nutritional anaemias",
-        title: "Iron deficiency anaemia",
-        subcodes: [
-          { code: "D50.0", title: "Iron deficiency anaemia secondary to blood loss (chronic)" },
-          { code: "D50.9", title: "Iron deficiency anaemia, unspecified" }
-        ]
-      },
-      {
-        code: "D56",
-        chapter: "Ch03",
-        block: "D55–D59 Haemolytic anaemias",
-        title: "Thalassaemia",
-        subcodes: [
-          { code: "D56.0", title: "Alpha thalassaemia" },
-          { code: "D56.1", title: "Beta thalassaemia (Cooley anaemia)" },
-          { code: "D56.9", title: "Thalassaemia, unspecified" }
-        ]
-      },
 
       // CHAPTER IV (E00 - E90)
-      {
-        code: "E10",
-        chapter: "Ch04",
-        block: "E10–E14 Diabetes mellitus",
-        title: "Type 1 diabetes mellitus",
-        includes: ["Juvenile-onset diabetes", "Ketosis-prone diabetes"],
-        subcodes: [
-          { code: "E10.1", title: "Type 1 diabetes mellitus with ketoacidosis" },
-          { code: "E10.9", title: "Type 1 diabetes mellitus without complications" }
-        ]
-      },
       {
         code: "E11",
         chapter: "Ch04",
@@ -464,6 +490,7 @@
         includes: ["Adult-onset diabetes", "Non-insulin-dependent diabetes"],
         excludes: ["Gestational diabetes mellitus (O24.4)"],
         subcodes: [
+          { code: "E11.1", title: "Type 2 diabetes mellitus with ketoacidosis (DKA)" },
           { code: "E11.2†", title: "Type 2 diabetes mellitus with renal complications (Diabetic nephropathy N08.3*)", pairCode: "N08.3*" },
           { code: "E11.3†", title: "Type 2 diabetes mellitus with ophthalmic complications (Diabetic retinopathy H36.0*)", pairCode: "H36.0*" },
           { code: "E11.4†", title: "Type 2 diabetes mellitus with neurological complications (Diabetic polyneuropathy G63.2*)", pairCode: "G63.2*" },
@@ -478,33 +505,17 @@
         includes: ["Dehydration", "Depletion of volume of plasma or extracellular fluid", "Hypovolaemia"],
         excludes: ["Hypovolaemic shock: NOS (R57.1), postprocedural (T81.1), traumatic (T79.4)"]
       },
-
-      // CHAPTER V (F00 - F99)
       {
-        code: "F32",
-        chapter: "Ch05",
-        block: "F30–F39 Mood [affective] disorders",
-        title: "Depressive episode",
+        code: "E87",
+        chapter: "Ch04",
+        block: "E70–E90 Metabolic disorders",
+        title: "Other disorders of fluid, electrolyte and acid-base balance",
         subcodes: [
-          { code: "F32.0", title: "Mild depressive episode" },
-          { code: "F32.1", title: "Moderate depressive episode" },
-          { code: "F32.2", title: "Severe depressive episode without psychotic symptoms" }
+          { code: "E87.6", title: "Hypokalaemia (ภาวะโพแทสเซียมในเลือดต่ำ)" }
         ]
       },
 
       // CHAPTER VI (G00 - G99)
-      {
-        code: "G00",
-        chapter: "Ch06",
-        block: "G00–G09 Inflammatory diseases of the central nervous system",
-        title: "Bacterial meningitis, not elsewhere classified",
-        includes: ["Bacterial arachnoiditis, leptomeningitis, meningitis, pachymeningitis"],
-        excludes: ["Tuberculous meningitis (A17.0† G01*)"],
-        subcodes: [
-          { code: "G00.1", title: "Pneumococcal meningitis" },
-          { code: "G00.9", title: "Bacterial meningitis, unspecified" }
-        ]
-      },
       {
         code: "G01*",
         chapter: "Ch06",
@@ -513,28 +524,8 @@
         asterisk: true,
         includes: ["Meningitis (in): tuberculosis (A17.0†), typhoid fever (A01.0†)"]
       },
-      {
-        code: "G30",
-        chapter: "Ch06",
-        block: "G30–G32 Other degenerative diseases of the nervous system",
-        title: "Alzheimer disease",
-        subcodes: [
-          { code: "G30.0†", title: "Alzheimer disease with early onset (F00.0*)", pairCode: "F00.0*" },
-          { code: "G30.9†", title: "Alzheimer disease, unspecified (F00.9*)", pairCode: "F00.9*" }
-        ]
-      },
-      {
-        code: "G32*",
-        chapter: "Ch06",
-        block: "G30–G32 Other degenerative diseases of the nervous system",
-        title: "Other degenerative disorders of nervous system in diseases classified elsewhere",
-        asterisk: true,
-        subcodes: [
-          { code: "G32.0*", title: "Subacute combined degeneration of spinal cord in diseases classified elsewhere (Vitamin B12 deficiency E53.8†)" }
-        ]
-      },
 
-      // ADDITIONAL KEY CLINICAL CODES (Ch07 - Ch20)
+      // CHAPTER VII (H00 - H59)
       {
         code: "H36.0*",
         chapter: "Ch07",
@@ -542,6 +533,8 @@
         title: "Diabetic retinopathy (E10–E14† with common fourth character .3)",
         asterisk: true
       },
+
+      // CHAPTER IX (I00 - I99)
       {
         code: "I10",
         chapter: "Ch09",
@@ -550,36 +543,8 @@
         includes: ["High blood pressure", "Hypertension (arterial)(benign)(essential)(malignant)(primary)(systemic)"],
         excludes: ["Involving vessels of: brain (I60–I69), eye (H35.0)"]
       },
-      {
-        code: "I21",
-        chapter: "Ch09",
-        block: "I20–I25 Ischaemic heart diseases",
-        title: "Acute myocardial infarction",
-        subcodes: [
-          { code: "I21.0", title: "Acute transmural myocardial infarction of anterior wall (STEMI)" },
-          { code: "I21.4", title: "Acute subendocardial myocardial infarction (NSTEMI)" }
-        ]
-      },
-      {
-        code: "J18",
-        chapter: "Ch10",
-        block: "J09–J18 Influenza and pneumonia",
-        title: "Pneumonia, organism unspecified",
-        subcodes: [
-          { code: "J18.0", title: "Bronchopneumonia, unspecified" },
-          { code: "J18.9", title: "Pneumonia, unspecified" }
-        ]
-      },
-      {
-        code: "K35",
-        chapter: "Ch11",
-        block: "K35–K38 Diseases of appendix",
-        title: "Acute appendicitis",
-        subcodes: [
-          { code: "K35.2", title: "Acute appendicitis with generalized peritonitis" },
-          { code: "K35.8", title: "Acute appendicitis, other and unspecified" }
-        ]
-      },
+
+      // CHAPTER XIV (N00 - N99)
       {
         code: "N10",
         chapter: "Ch14",
@@ -593,33 +558,53 @@
         block: "N00–N08 Glomerular diseases",
         title: "Glomerular disorders in diabetes mellitus (E10–E14† with common fourth character .2)",
         asterisk: true
-      },
-      {
-        code: "V01",
-        chapter: "Ch20",
-        block: "V01–V09 Pedestrian injured in transport accident",
-        title: "Pedestrian injured in collision with pedal cycle"
-      },
-      {
-        code: "W19",
-        chapter: "Ch20",
-        block: "W00–W19 Falls",
-        title: "Unspecified fall",
-        includes: ["Accidental fall NOS"]
       }
     ];
 
-    // Normalize Chapter ID helper (supports Ch1 -> Ch01)
     function normalizeChapterId(ch) {
       if (!ch) return "Ch01";
-      const match = ch.match(/^Ch(\d+)$/i);
-      if (match) {
-        return "Ch" + match[1].padStart(2, "0");
-      }
+      const match = String(ch).match(/^Ch(\d+)$/i);
+      if (match) return "Ch" + match[1].padStart(2, "0");
       return ch;
     }
 
-    // Check if code exists in local Tabular List
+    // Flatten database into searchable individual code entries
+    function getFlattenedCodes() {
+      const list = [];
+      ICD10_DATABASE.forEach(item => {
+        list.push({
+          code: item.code,
+          title: item.title,
+          chapter: normalizeChapterId(item.chapter),
+          block: item.block || "",
+          includes: item.includes || [],
+          excludes: item.excludes || [],
+          dagger: !!item.dagger,
+          asterisk: !!item.asterisk,
+          isSubcode: false,
+          parentCode: item.code
+        });
+        if (item.subcodes && item.subcodes.length) {
+          item.subcodes.forEach(sub => {
+            list.push({
+              code: sub.code,
+              title: sub.title,
+              chapter: normalizeChapterId(item.chapter),
+              block: item.block || "",
+              includes: item.includes || [],
+              excludes: item.excludes || [],
+              dagger: sub.code.includes("†") || !!item.dagger,
+              asterisk: sub.code.includes("*") || !!item.asterisk,
+              pairCode: sub.pairCode || null,
+              isSubcode: true,
+              parentCode: item.code
+            });
+          });
+        }
+      });
+      return list;
+    }
+
     function findInTabular(codeStr) {
       const clean = codeStr.replace(/[†*]/g, "").trim().toUpperCase();
       for (const item of ICD10_DATABASE) {
@@ -633,7 +618,7 @@
     }
 
     // =========================================================================
-    // 3. INITIALIZE UI & TABULAR LIST
+    // 3. INITIALIZE & RENDER TABULAR LIST
     // =========================================================================
     function initApp() {
       const select = document.getElementById("chapterFilter");
@@ -644,12 +629,11 @@
         select.appendChild(opt);
       });
 
-      // Count total codes including subcodes
-      let totalCodes = 0;
-      ICD10_DATABASE.forEach(item => {
-        totalCodes += 1 + (item.subcodes ? item.subcodes.length : 0);
-      });
-      document.getElementById("dbCountBadge").textContent = `${totalCodes} Codes Indexed`;
+      const flat = getFlattenedCodes();
+      document.getElementById("dbCountBadge").innerHTML = `
+        <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+        ฐานข้อมูลพร้อมใช้งาน ( ${flat.length} รหัส )
+      `;
 
       renderTabularList();
     }
@@ -663,23 +647,28 @@
         const itemCh = normalizeChapterId(item.chapter);
         const matchesChapter = selectedChapter === "ALL" || itemCh === selectedChapter;
         if (!matchesChapter) return false;
-
         if (!searchQuery) return true;
 
         const inMain = item.code.toLowerCase().includes(searchQuery) ||
                        item.title.toLowerCase().includes(searchQuery) ||
-                       (item.block && item.block.toLowerCase().includes(searchQuery));
+                       (item.block && item.block.toLowerCase().includes(searchQuery)) ||
+                       (item.includes && item.includes.some(x => x.toLowerCase().includes(searchQuery))) ||
+                       (item.excludes && item.excludes.some(x => x.toLowerCase().includes(searchQuery)));
+
         const inSub = item.subcodes && item.subcodes.some(s =>
           s.code.toLowerCase().includes(searchQuery) || s.title.toLowerCase().includes(searchQuery)
         );
         return inMain || inSub;
       });
 
+      document.getElementById("tabularResultMeta").textContent =
+        `แสดง ${filtered.length} หมวดรหัสหลัก`;
+
       if (filtered.length === 0) {
         container.innerHTML = `
           <div class="p-10 text-center text-slate-500">
             <p class="text-sm font-medium">ไม่พบรหัสโรคที่ตรงกับคำค้นหาในหมวดหมู่ที่เลือก</p>
-            <p class="text-xs mt-1">ลองเปลี่ยนหมวดหมู่เป็น "ทุกหมวดหมู่ (All Chapters)" หรือค้นหาด้วยคำสำคัญอื่น</p>
+            <p class="text-xs mt-1">ลองเปลี่ยนหมวดหมู่/ช่วงรหัส หรือใช้คำค้นหาอื่น</p>
           </div>
         `;
         return;
@@ -709,7 +698,7 @@
         const subcodesHtml = item.subcodes && item.subcodes.length
           ? `<div class="mt-3 pl-3 sm:pl-4 border-l-2 border-slate-200 space-y-1.5">
               ${item.subcodes.map(sub => `
-                <div class="flex items-start justify-between gap-2 py-1 px-2 rounded hover:bg-slate-50 group">
+                <div class="flex items-start justify-between gap-2 py-1 px-2 rounded hover:bg-slate-50">
                   <div class="flex items-baseline gap-2.5">
                     <button
                       type="button"
@@ -732,7 +721,7 @@
             <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
               <div class="flex items-center gap-2">
                 <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">
-                  ${chObj ? chObj.code : item.chapter}
+                  ${chObj ? `${chObj.code} (${chObj.range})` : item.chapter}
                 </span>
                 <span class="text-xs text-slate-400 hidden sm:inline">${item.block || ""}</span>
               </div>
@@ -747,7 +736,7 @@
                 type="button"
                 onclick="copyCode('${item.code}')"
                 title="คลิกเพื่อคัดลอกรหัส ${item.code}"
-                class="font-mono-code text-sm sm:text-base font-bold text-slate-900 bg-slate-100 hover:bg-teal-600 hover:text-white border border-slate-300 hover:border-teal-600 px-2.5 py-0.5 rounded-md transition shrink-0 cursor-pointer"
+                class="font-mono-code text-sm sm:text-base font-bold text-slate-900 bg-slate-100 hover:bg-slate-900 hover:text-white border border-slate-300 hover:border-slate-900 px-2.5 py-0.5 rounded-md transition shrink-0 cursor-pointer"
               >
                 ${item.code}
               </button>
@@ -763,208 +752,240 @@
     }
 
     // =========================================================================
-    // 4. SAMPLE CLINICAL CASES
+    // 4. SAMPLE CASES & LIVE FILTER SYNC
     // =========================================================================
     const SAMPLE_CASES = {
-      1: "ผู้ป่วยหญิงอายุ 34 ปี มาโรงพยาบาลด้วยอาการถ่ายเหลวเป็นน้ำซาวข้าวรุนแรง ตรวจอุจจาระพบเชื้อ Vibrio cholerae 01, biovar eltor ร่วมกับมีภาวะขาดน้ำรุนแรง (Severe dehydration / Volume depletion)",
-      2: "ผู้ป่วยชายอายุ 62 ปี เข้ารับการรักษาด้วยภาวะเบาหวานชนิดที่ 2 ที่มีภาวะแทรกซ้อนทางจอประสาทตา (Type 2 Diabetes Mellitus with Diabetic Retinopathy) และมีโรคความดันโลหิตสูง (Essential Hypertension)",
-      3: "ผู้ป่วยชายอายุ 41 ปี ติดเชื้อ HIV มาด้วยอาการปวดศีรษะรุนแรงและคอแข็ง ตรวจน้ำไขสันหลังยืนยันพบเยื่อหุ้มสมองอักเสบจากเชื้อวัณโรค (Tuberculous meningitis)"
+      1: "ผู้ป่วยเบาหวานชนิดที่ 2 มีภาวะคีโตแอซิโดซิส (E11.1 / DKA) ร่วมกับติดเชื้อในกระแสเลือดจากเชื้อ Staphylococcus aureus (A41.0) และมีภาวะโพแทสเซียมในเลือดต่ำ (Hypokalemia E87.6)",
+      2: "ผู้ป่วยไข้เลือดออกมีสัญญาณเตือน (Dengue with warning signs A90) ร่วมกับภาวะขาดน้ำ (Dehydration / Volume depletion E86)",
+      3: "ผู้ป่วยเยื่อหุ้มสมองอักเสบจากเชื้อวัณโรค (Tuberculous meningitis A17.0† / G01*) ในผู้ติดเชื้อ HIV (B20.0)"
     };
 
     function loadSampleCase(num) {
       document.getElementById("clinicalInput").value = SAMPLE_CASES[num];
+      handleLiveSearchSync();
       analyzeClinicalText();
     }
 
-    function clearClinicalAnalysis() {
+    function handleLiveSearchSync() {
+      const q = document.getElementById("clinicalInput").value.trim();
+      const tokens = q.split(/[,+และ/]+/).map(s => s.trim()).filter(Boolean);
+      const firstToken = tokens.length === 1 && tokens[0].length <= 12 ? tokens[0] : "";
+      if (firstToken) {
+        document.getElementById("tabularSearchInput").value = firstToken;
+        renderTabularList();
+      }
+    }
+
+    function filterInTabularNow() {
+      const q = document.getElementById("clinicalInput").value.trim();
+      const codeMatch = q.match(/\b([A-Z]\d{2}(?:\.\d+)?)\b/i);
+      document.getElementById("tabularSearchInput").value = codeMatch ? codeMatch[1] : q;
+      renderTabularList();
+      document.getElementById("tabularListContainer").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function clearAllSearch() {
       document.getElementById("clinicalInput").value = "";
+      document.getElementById("tabularSearchInput").value = "";
       document.getElementById("aiResultContainer").classList.add("hidden");
+      renderTabularList();
     }
 
     // =========================================================================
-    // 5. AI CODING & SMART LOCAL CLINICAL ANALYZER
+    // 5. AI CODING ANALYZER MATCHED AGAINST ICD10_DATABASE
     // =========================================================================
-    const GEMINI_API_KEY = ""; // ใส่ Gemini API Key หากต้องการเชื่อมต่อ API ออนไลน์
+    const GEMINI_API_KEY = ""; // ใส่ Gemini API Key หากต้องการให้ Gemini วิเคราะห์เพิ่มเติม
 
     async function analyzeClinicalText() {
       const input = document.getElementById("clinicalInput").value.trim();
       if (!input) {
-        showToast("กรุณาระบุข้อมูลทางคลินิกหรือคำวินิจฉัยก่อนวิเคราะห์");
+        showToast("กรุณาระบุคำวินิจฉัย รหัสโรค หรืออาการก่อนวิเคราะห์");
         return;
       }
 
       const btn = document.getElementById("analyzeBtn");
-      const originalBtnHtml = btn.innerHTML;
+      const originalHtml = btn.innerHTML;
       btn.disabled = true;
-      btn.innerHTML = `<span class="animate-spin inline-block w-4 h-4 border-2 border-white border-t-transparent rounded-full"></span> กำลังวิเคราะห์...`;
+      btn.innerHTML = `<span class="animate-spin inline-block w-4 h-4 border-2 border-slate-950 border-t-transparent rounded-full"></span> กำลังวิเคราะห์...`;
 
-      let result = null;
-      let engineUsed = "Smart Local Clinical Engine";
+      let parsed = null;
+      let engineLabel = "AI Database Matcher";
 
-      // Try Gemini API if API Key is provided
       if (GEMINI_API_KEY) {
         try {
-          const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
+          const catalogSummary = getFlattenedCodes().map(c => `${c.code}: ${c.title}`).join(" | ");
+          const prompt = `คุณเป็นผู้เชี่ยวชาญการให้รหัสโรค ICD-10 ให้จับคู่คำค้นหาหรือสรุปทางคลินิกกับรหัสที่มีอยู่ในฐานข้อมูลนี้เท่านั้น: [${catalogSummary}]
+คำค้นหา/ข้อมูลผู้ใช้: "${input}"
+ตอบเป็น JSON เท่านั้น โดยมีโครงสร้าง:
+{
+  "reasoning": "คำอธิบายสั้นๆ ว่าจับคู่กับรหัสใดในฐานข้อมูลเพราะเหตุใด",
+  "primary": [{"code":"...","title":"...","note":"..."}],
+  "comorbid": [{"code":"...","title":"...","note":"..."}],
+  "complication": [{"code":"...","title":"...","note":"..."}],
+  "external": [{"code":"...","title":"...","note":"..."}]
+}`;
+          const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${GEMINI_API_KEY}`, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
-              contents: [{
-                parts: [{
-                  text: `You are a certified medical coder (ICD-10 WHO). Analyze this clinical text and return strictly valid JSON with keys: "reasoning" (Thai explanation of coding rules used), "pdx" (array of {code, title, note}), "sdx" (array), "complications" (array), "external" (array). Clinical text: "${input}"`
-                }]
-              }],
+              contents: [{ parts: [{ text: prompt }] }],
               generationConfig: { responseMimeType: "application/json" }
             })
           });
-          if (response.ok) {
-            const data = await response.json();
-            const text = data.candidates?.[0]?.content?.parts?.[0]?.text;
-            if (text) {
-              result = JSON.parse(text);
-              engineUsed = "Gemini AI Clinical Coder";
+          if (res.ok) {
+            const json = await res.json();
+            const rawText = json.candidates?.[0]?.content?.parts?.[0]?.text;
+            if (rawText) {
+              parsed = JSON.parse(rawText);
+              engineLabel = "Gemini AI + Database";
             }
           }
         } catch (err) {
-          console.warn("Falling back to Smart Local Clinical Engine:", err);
+          console.warn("Using local database analyzer:", err);
         }
       }
 
-      // Fallback / Built-in Smart Local Clinical Engine
-      if (!result) {
-        await new Promise(r => setTimeout(r, 350)); // Smooth UX delay
-        result = runLocalClinicalEngine(input);
+      if (!parsed) {
+        await new Promise(r => setTimeout(r, 250));
+        parsed = matchQueryAgainstDatabase(input);
       }
 
-      renderAnalysisResult(result, engineUsed);
+      renderStructuredAnalysis(parsed, engineLabel);
       btn.disabled = false;
-      btn.innerHTML = originalBtnHtml;
+      btn.innerHTML = originalHtml;
     }
 
-    function runLocalClinicalEngine(text) {
-      const t = text.toLowerCase();
-      const pdx = [];
-      const sdx = [];
-      const complications = [];
+    function matchQueryAgainstDatabase(query) {
+      const q = query.toLowerCase();
+      const flat = getFlattenedCodes();
+
+      const primary = [];
+      const comorbid = [];
+      const complication = [];
       const external = [];
-      let reasoning = "วิเคราะห์ตามหลักเกณฑ์การให้รหัสโรค ICD-10 (WHO) โดยแยกโรคหลัก (PDx) ที่เป็นสาเหตุสำคัญของการรับไว้รักษา ออกจากโรคร่วม (SDx) และภาวะแทรกซ้อน (Complications):";
 
-      // Pattern 1: Cholera / El tor + Dehydration
-      if (t.includes("cholera") || t.includes("eltor") || t.includes("อหิวาต์") || t.includes("น้ำซาวข้าว")) {
-        if (t.includes("eltor")) {
-          pdx.push({ code: "A00.1", title: "Cholera due to Vibrio cholerae 01, biovar eltor", note: "ระบุชนิดเชื้อ biovar eltor ชัดเจน" });
+      const addUnique = (targetArr, entry, note) => {
+        if (!entry) return;
+        if (!targetArr.some(x => x.code === entry.code)) {
+          targetArr.push({
+            code: entry.code,
+            title: entry.title,
+            note
+          });
+        }
+      };
+
+      // 1. Direct code or keyword matching against every code in ICD10_DATABASE
+      flat.forEach(entry => {
+        const cleanCode = entry.code.replace(/[†*]/g, "").toLowerCase();
+        const titleLower = entry.title.toLowerCase();
+        const incLower = entry.includes.join(" ").toLowerCase();
+
+        const codeHit = new RegExp(`\\b${cleanCode.replace(".", "\\.")}\\b`, "i").test(query);
+        const titleWords = titleLower
+          .replace(/[†*()\[\],]/g, " ")
+          .split(/\s+/)
+          .filter(w => w.length >= 4 && !["with", "and", "other", "unspecified", "due", "to", "in", "of", "diseases"].includes(w));
+        const keywordHit = titleWords.some(w => q.includes(w)) || (incLower && titleWords.some(w => incLower.includes(w) && q.includes(w)));
+
+        if (!codeHit && !keywordHit) return;
+
+        // Classify role: โรคแทรก / โรคร่วม / สาเหตุอื่นๆ / โรคหลัก
+        if (entry.asterisk || entry.code === "E86" || entry.code === "E87.6" || entry.code === "E11.1" || q.includes("แทรก") || q.includes("complication") || q.includes("ขาดน้ำ") || q.includes("โพแทสเซียม") || q.includes("คีโต")) {
+          addUnique(complication, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับภาวะแทรกซ้อน/อาการแสดงที่ระบุ");
+        } else if (entry.code === "I10" || q.includes("ร่วม") || q.includes("comorbid") || q.includes("ความดัน")) {
+          addUnique(comorbid, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับโรคร่วมในฐานข้อมูล");
+        } else if (q.includes("สาเหตุ") || q.includes("เชื้อ") || q.includes("staphylococcus") || q.includes("aureus") || q.includes("salmonella") || q.includes("vibrio") || q.includes("e. coli")) {
+          addUnique(external, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับเชื้อก่อโรค/สาเหตุที่ระบุในฐานข้อมูล");
         } else {
-          pdx.push({ code: "A00.9", title: "Cholera, unspecified", note: "โรคหลักที่เป็นสาเหตุการเข้ารับการรักษา" });
+          addUnique(primary, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับคำวินิจฉัย/อาการหลักในฐานข้อมูล");
         }
-        if (t.includes("dehydration") || t.includes("ขาดน้ำ") || t.includes("volume depletion")) {
-          complications.push({ code: "E86", title: "Volume depletion (Dehydration)", note: "ภาวะแทรกซ้อนจากการสูญเสียน้ำและเกลือแร่" });
-        }
-        reasoning = "ผู้ป่วยเข้ารับการรักษาด้วยโรคอหิวาตกโรค (Cholera) จึงให้รหัสกลุ่ม A00.- เป็นโรคหลัก (PDx) และให้รหัส E86 (Volume depletion) เป็นภาวะแทรกซ้อนจากภาวะขาดน้ำรุนแรง";
-      }
+      });
 
-      // Pattern 2: Tuberculous Meningitis + HIV (Dagger / Asterisk & HIV sequencing)
-      else if ((t.includes("tuberculous meningitis") || t.includes("เยื่อหุ้มสมองอักเสบจากเชื้อวัณโรค")) || (t.includes("hiv") && t.includes("meningitis"))) {
-        if (t.includes("hiv")) {
-          pdx.push({ code: "B20.0", title: "HIV disease resulting in mycobacterial infection", note: "ตามกฎการให้รหัส HIV เมื่อติดเชื้อฉวยโอกาส (TB) ให้ B20.0 เป็น PDx" });
-          sdx.push({ code: "A17.0†", title: "Tuberculous meningitis", note: "รหัสสาเหตุ (Dagger) คู่กับ G01*" });
-          complications.push({ code: "G01*", title: "Meningitis in bacterial diseases classified elsewhere", note: "รหัสอาการแสดงทางระบบประสาท (Asterisk)" });
-          reasoning = "ตามหลักเกณฑ์ ICD-10 กรณีผู้ป่วยติดเชื้อ HIV และมาด้วยโรคติดเชื้อฉวยโอกาส (วัณโรคเยื่อหุ้มสมอง) ให้เลือก B20.0 เป็นโรคหลัก (PDx) ร่วมกับระบบคู่รหัส Dagger/Asterisk (A17.0† และ G01*)";
+      // 2. Domain-specific clinical refinements using codes present in ICD10_DATABASE
+      if (q.includes("dka") || q.includes("คีโต")) {
+        const dka = flat.find(c => c.code === "E11.1");
+        if (dka) addUnique(complication, dka, "เบาหวานชนิดที่ 2 ร่วมกับภาวะคีโตแอซิโดซิส");
+      }
+      if (q.includes("hypokalemia") || q.includes("โพแทสเซียม")) {
+        const hypo = flat.find(c => c.code === "E87.6");
+        if (hypo) addUnique(complication, hypo, "ภาวะโพแทสเซียมในเลือดต่ำ");
+      }
+      if (q.includes("s. aureus") || q.includes("staphylococcus")) {
+        const staph = flat.find(c => c.code === "A41.0");
+        if (staph) addUnique(external, staph, "ระบุเชื้อก่อโรค Staphylococcus aureus");
+      }
+      if (q.includes("เบาหวาน") || q.includes("diabetes") || q.includes("dm")) {
+        const dmMain = flat.find(c => c.code === "E11");
+        if (dmMain && primary.length === 0) addUnique(primary, dmMain, "เบาหวานชนิดที่ 2 ในฐานข้อมูล");
+      }
+      if (q.includes("ไข้เลือดออก") || q.includes("dengue")) {
+        const deng = flat.find(c => q.includes("haemorrhagic") || q.includes("เลือดออก") ? c.code === "A91" : c.code === "A90");
+        if (deng) addUnique(primary, deng, "จับคู่รหัสไข้เลือดออกในฐานข้อมูล");
+      }
+      if (q.includes("วัณโรค") || q.includes("tuberculous") || q.includes("meningitis")) {
+        const tbM = flat.find(c => c.code === "A17.0†");
+        const g01 = flat.find(c => c.code === "G01*");
+        const hiv = flat.find(c => c.code === "B20.0");
+        if (q.includes("hiv") && hiv) {
+          addUnique(primary, hiv, "กรณี HIV ร่วมกับวัณโรค ให้รหัสกลุ่ม HIV เป็นโรคหลัก");
+          if (tbM) addUnique(comorbid, tbM, "รหัสสาเหตุวัณโรคเยื่อหุ้มสมองอักเสบ (†)");
+          if (g01) addUnique(complication, g01, "รหัสอาการแสดงเยื่อหุ้มสมองอักเสบ (*)");
         } else {
-          pdx.push({ code: "A17.0†", title: "Tuberculous meningitis", note: "รหัสสาเหตุ (Dagger) เป็นโรคหลัก" });
-          complications.push({ code: "G01*", title: "Meningitis in bacterial diseases classified elsewhere", note: "รหัสอาการแสดง (Asterisk) ห้ามใช้เป็น PDx เดี่ยว" });
-          reasoning = "ใช้ระบบคู่รหัส Dagger และ Asterisk โดยให้รหัสสาเหตุ A17.0† เป็นโรคหลัก (PDx) และตามด้วยรหัสอาการแสดง G01*";
+          if (tbM) addUnique(primary, tbM, "รหัสสาเหตุ Dagger (†)");
+          if (g01) addUnique(complication, g01, "รหัสอาการแสดง Asterisk (*)");
         }
       }
 
-      // Pattern 3: Diabetes Mellitus + Complications + HTN
-      else if (t.includes("diabetes") || t.includes("dm") || t.includes("เบาหวาน")) {
-        if (t.includes("retinopathy") || t.includes("จอประสาทตา")) {
-          pdx.push({ code: "E11.3†", title: "Type 2 diabetes mellitus with ophthalmic complications", note: "รหัสสาเหตุ (Dagger) ของเบาหวานขึ้นจอตา" });
-          complications.push({ code: "H36.0*", title: "Diabetic retinopathy", note: "รหัสอาการแสดงทางตา (Asterisk) คู่กับ E11.3†" });
-        } else if (t.includes("nephropathy") || t.includes("ไต") || t.includes("renal")) {
-          pdx.push({ code: "E11.2†", title: "Type 2 diabetes mellitus with renal complications", note: "รหัสสาเหตุ (Dagger) ของเบาหวานลงไต" });
-          complications.push({ code: "N08.3*", title: "Glomerular disorders in diabetes mellitus", note: "รหัสอาการแสดงทางไต (Asterisk) คู่กับ E11.2†" });
-        } else {
-          pdx.push({ code: "E11.9", title: "Type 2 diabetes mellitus without complications", note: "เบาหวานชนิดที่ 2 ไม่ระบุภาวะแทรกซ้อน" });
-        }
+      const matchedTotal = primary.length + comorbid.length + complication.length + external.length;
+      const reasoning = matchedTotal > 0
+        ? `วิเคราะห์คำค้นหา "${query}" และเทียบกับฐานข้อมูล ${flat.length} รหัส พบรายการที่สอดคล้องรวม ${matchedTotal} รหัส โดยแยกเป็น รหัสโรคหลัก (${primary.length}), โรคร่วม (${comorbid.length}), โรคแทรก (${complication.length}) และสาเหตุอื่นๆ (${external.length})`
+        : `ไม่พบรหัสที่ตรงกับ "${query}" โดยตรงในฐานข้อมูลปัจจุบัน — แนะนำให้ตรวจสอบใน Tabular List ด้านล่าง หรือเพิ่มรหัสเข้าฐานข้อมูล`;
 
-        if (t.includes("hypertension") || t.includes("htn") || t.includes("ความดัน")) {
-          sdx.push({ code: "I10", title: "Essential (primary) hypertension", note: "โรคร่วมประจำตัว (Comorbidity)" });
-        }
-        reasoning = "ใช้หลักการลงรหัสโรคเบาหวานที่มีภาวะแทรกซ้อนจำเพาะ (Dagger †) คู่กับรหัสอาการแสดงตามอวัยวะ (Asterisk *) และบันทึกโรคความดันโลหิตสูง (I10) เป็นโรคร่วม (SDx)";
-      }
-
-      // General Keyword Matching Fallback for any custom query
-      else {
-        if (t.includes("sepsis") || t.includes("ติดเชื้อในกระแสเลือด")) {
-          pdx.push({ code: t.includes("coli") ? "A41.5" : "A41.9", title: t.includes("coli") ? "Sepsis due to other Gram-negative organisms" : "Sepsis, unspecified", note: "ภาวะติดเชื้อในกระแสเลือด" });
-        }
-        if (t.includes("pyelonephritis") || t.includes("กรวยไตอักเสบ")) {
-          (pdx.length === 0 ? pdx : sdx).push({ code: "N10", title: "Acute tubulo-interstitial nephritis (Acute pyelonephritis)", note: "กรวยไตอักเสบเฉียบพลัน" });
-        }
-        if (t.includes("dengue") || t.includes("ไข้เลือดออก")) {
-          pdx.push({ code: t.includes("haemorrhagic") || t.includes("hemorrhagic") ? "A91" : "A90", title: "Dengue fever / Dengue haemorrhagic fever", note: "โรคไข้เลือดออกเดงกี" });
-        }
-        if (t.includes("pneumonia") || t.includes("ปอดอักเสบ") || t.includes("ปอดบวม")) {
-          (pdx.length === 0 ? pdx : sdx).push({ code: "J18.9", title: "Pneumonia, unspecified", note: "ปอดอักเสบไม่ระบุเชื้อก่อโรค" });
-        }
-        if (t.includes("appendicitis") || t.includes("ไส้ติ่ง")) {
-          pdx.push({ code: "K35.8", title: "Acute appendicitis, other and unspecified", note: "ไส้ติ่งอักเสบเฉียบพลัน" });
-        }
-        if (t.includes("hypertension") || t.includes("htn") || t.includes("ความดัน")) {
-          (pdx.length === 0 ? pdx : sdx).push({ code: "I10", title: "Essential (primary) hypertension", note: "โรคความดันโลหิตสูง" });
-        }
-        if (t.includes("fall") || t.includes("หกล้ม") || t.includes("ตก")) {
-          external.push({ code: "W19", title: "Unspecified fall", note: "รหัสสาเหตุภายนอก (Chapter XX)" });
-        }
-        if (pdx.length === 0) {
-          pdx.push({ code: "A09.9", title: "Gastroenteritis and colitis of unspecified origin", note: "ไม่พบคำสำคัญเฉพาะในฐานข้อมูลจำลอง กรุณาลองระบุชื่อโรคภาษาอังกฤษหรือกดตัวอย่างเคส" });
-        }
-      }
-
-      return { reasoning, pdx, sdx, complications, external };
+      return { reasoning, primary, comorbid, complication, external };
     }
 
-    function renderAnalysisResult(data, engineUsed) {
-      const container = document.getElementById("aiResultContainer");
-      container.classList.remove("hidden");
-      document.getElementById("analysisEngineBadge").textContent = engineUsed;
-      document.getElementById("aiReasoningBox").innerHTML = `<strong class="text-teal-900">หลักการให้รหัส:</strong> ${data.reasoning}`;
+    function renderStructuredAnalysis(data, engineLabel) {
+      document.getElementById("aiResultContainer").classList.remove("hidden");
+      document.getElementById("analysisEngineBadge").textContent = engineLabel;
+      document.getElementById("aiReasoningBox").innerHTML =
+        `<strong class="text-white">สรุปการวิเคราะห์:</strong> ${data.reasoning}`;
 
-      renderCategoryCards("pdxList", data.pdx, "rose");
-      renderCategoryCards("sdxList", data.sdx, "blue");
-      renderCategoryCards("compList", data.complications, "amber");
-      renderCategoryCards("extList", data.external, "purple");
+      renderGroupList("pdxList", "pdxCount", data.primary, "rose", "ไม่พบรหัสโรคหลักที่ตรงกับคำค้นหา");
+      renderGroupList("sdxList", "sdxCount", data.comorbid, "blue", "ไม่พบรหัสโรคร่วมที่ตรงกับคำค้นหา");
+      renderGroupList("compList", "compCount", data.complication, "amber", "ไม่พบรหัสโรคแทรกที่ตรงกับคำค้นหา");
+      renderGroupList("extList", "extCount", data.external, "purple", "ไม่พบรหัสสาเหตุอื่นๆ ที่ตรงกับคำค้นหา");
     }
 
-    function renderCategoryCards(elementId, items, colorTheme) {
-      const el = document.getElementById(elementId);
-      if (!items || items.length === 0) {
-        el.innerHTML = `<p class="text-xs text-slate-400 italic py-1">ไม่มีรหัสในหมวดหมู่นี้</p>`;
+    function renderGroupList(containerId, countId, items, theme, emptyMsg) {
+      const list = items || [];
+      document.getElementById(countId).textContent = `${list.length} รหัส`;
+      const el = document.getElementById(containerId);
+
+      if (!list.length) {
+        el.innerHTML = `<p class="text-xs text-slate-400 italic py-1">${emptyMsg}</p>`;
         return;
       }
 
-      el.innerHTML = items.map(item => {
-        const inTabular = findInTabular(item.code);
-        const statusBadge = inTabular
-          ? `<button type="button" onclick="jumpToTabular('${item.code}')" class="text-[11px] font-medium text-teal-700 hover:underline flex items-center gap-1 cursor-pointer">
-               <span>✓ อยู่ใน Tabular List</span>
-             </button>`
-          : `<span class="text-[11px] text-slate-400">รหัสอ้างอิงเพิ่มเติม</span>`;
-
+      el.innerHTML = list.map(item => {
+        const exists = !!findInTabular(item.code);
         return `
-          <div class="bg-white rounded-md border border-slate-200 p-2.5 shadow-2xs">
+          <div class="rounded-lg border border-slate-200 bg-slate-50/70 p-2.5">
             <div class="flex items-center justify-between gap-2 mb-1">
               <button
                 type="button"
                 onclick="copyCode('${item.code}')"
-                title="คลิกเพื่อคัดลอกรหัส"
-                class="font-mono-code text-xs font-bold px-2 py-0.5 rounded bg-${colorTheme}-100 text-${colorTheme}-800 border border-${colorTheme}-200 hover:opacity-80 transition cursor-pointer"
+                title="คลิกเพื่อคัดลอกรหัส ${item.code}"
+                class="font-mono-code text-xs font-bold px-2 py-0.5 rounded bg-${theme}-100 text-${theme}-800 border border-${theme}-200 hover:opacity-80 transition cursor-pointer"
               >
                 ${item.code}
               </button>
-              ${statusBadge}
+              ${exists
+                ? `<button type="button" onclick="jumpToTabular('${item.code}')" class="text-[11px] font-medium text-teal-700 hover:underline cursor-pointer">ดูใน Tabular List →</button>`
+                : `<span class="text-[11px] text-slate-400">รหัสอ้างอิง</span>`
+              }
             </div>
-            <p class="text-xs font-semibold text-slate-800">${item.title}</p>
+            <p class="text-xs font-semibold text-slate-900">${item.title}</p>
             ${item.note ? `<p class="text-[11px] text-slate-500 mt-0.5">${item.note}</p>` : ""}
           </div>
         `;
@@ -972,11 +993,11 @@
     }
 
     // =========================================================================
-    // 6. UTILITY FUNCTIONS (COPY & JUMP TO TABULAR)
+    // 6. UTILITIES
     // =========================================================================
     function copyCode(code) {
       navigator.clipboard?.writeText(code).catch(() => {});
-      showToast(`คัดลอกรหัส ${code} ไปยังคลิปบอร์ดแล้ว`);
+      showToast(`คัดลอกรหัส ${code} แล้ว`);
     }
 
     function jumpToTabular(code) {
@@ -984,28 +1005,26 @@
       document.getElementById("chapterFilter").value = "ALL";
       document.getElementById("tabularSearchInput").value = clean;
       renderTabularList();
-
       const card = document.getElementById(`code-card-${clean}`);
       if (card) {
         card.scrollIntoView({ behavior: "smooth", block: "center" });
-        card.classList.add("bg-teal-50");
-        setTimeout(() => card.classList.remove("bg-teal-50"), 1800);
+        card.classList.add("bg-teal-50/70");
+        setTimeout(() => card.classList.remove("bg-teal-50/70"), 1800);
       }
     }
 
-    let toastTimeout;
+    let toastTimer;
     function showToast(msg) {
       const toast = document.getElementById("toast");
       document.getElementById("toastMessage").textContent = msg;
       toast.classList.remove("translate-y-20", "opacity-0");
-      clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => {
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
         toast.classList.add("translate-y-20", "opacity-0");
-      }, 2400);
+      }, 2300);
     }
 
-    // Boot application
-    initApp();
+    document.addEventListener("DOMContentLoaded", initApp);
   </script>
 </body>
 </html>
