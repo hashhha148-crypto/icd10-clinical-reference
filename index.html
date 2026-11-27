@@ -5083,12 +5083,543 @@
     { code: "E89.9", title: "Postprocedural endocrine and metabolic disorder, unspecified" }
   ]},
   { code: "E90*", chapter: "Ch04", block: "E70-E90 Metabolic disorders", title: "Nutritional and metabolic disorders in diseases classified elsewhere" },
-      { code: "F10", chapter: "Ch05", block: "F10–F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of alcohol", subcodes: [{ code: "F10.2", title: "Dependence syndrome" }] },
-      { code: "F20", chapter: "Ch05", block: "F20–F29 Schizophrenia, schizotypal and delusional disorders", title: "Schizophrenia", subcodes: [{ code: "F20.9", title: "Schizophrenia, unspecified" }] },
-      { code: "F32", chapter: "Ch05", block: "F30–F39 Mood [affective] disorders", title: "Depressive episode", subcodes: [{ code: "F32.9", title: "Depressive episode, unspecified" }] },
-      { code: "F41", chapter: "Ch05", block: "F40–F48 Neurotic, stress-related and somatoform disorders", title: "Other anxiety disorders", subcodes: [{ code: "F41.1", title: "Generalized anxiety disorder" }] },
+     
+    { code: "F00*", chapter: "Ch05", block: "F00-F09 Organic, including symptomatic, mental disorders", title: "Dementia in Alzheimer disease", subcodes: [
+    { code: "F00.0*", title: "Dementia in Alzheimer disease with early onset (Type 2 Alzheimer disease; Presenile dementia, Alzheimer type)" },
+    { code: "F00.1*", title: "Dementia in Alzheimer disease with late onset (Type 1 Alzheimer disease; Senile dementia, Alzheimer type)" },
+    { code: "F00.2*", title: "Dementia in Alzheimer disease, atypical or mixed type (Atypical dementia, Alzheimer type)" },
+    { code: "F00.9*", title: "Dementia in Alzheimer disease, unspecified" }
+  ]},
+  { code: "F01", chapter: "Ch05", block: "F00-F09 Organic, including symptomatic, mental disorders", title: "Vascular dementia", excludes: ["post-traumatic dementia (F07.2)"], subcodes: [
+    { code: "F01.0", title: "Vascular dementia of acute onset" },
+    { code: "F01.1", title: "Multi-infarct dementia (Predominantly cortical dementia)" },
+    { code: "F01.2", title: "Subcortical vascular dementia (Binswanger disease; Subcortical arteriosclerotic encephalopathy)" },
+    { code: "F01.3", title: "Mixed cortical and subcortical vascular dementia" },
+    { code: "F01.8", title: "Other vascular dementia" },
+    { code: "F01.9", title: "Vascular dementia, unspecified" }
+  ]},
+  { code: "F02*", chapter: "Ch05", block: "F00-F09 Organic, including symptomatic, mental disorders", title: "Dementia in other diseases classified elsewhere", subcodes: [
+    { code: "F02.0*", title: "Dementia in Pick disease" },
+    { code: "F02.1*", title: "Dementia in Creutzfeldt-Jakob disease" },
+    { code: "F02.2*", title: "Dementia in Huntington disease" },
+    { code: "F02.3*", title: "Dementia in Parkinson disease" },
+    { code: "F02.4*", title: "Dementia in human immunodeficiency virus [HIV] disease" },
+    { code: "F02.8*", title: "Dementia in other specified diseases classified elsewhere" }
+  ]},
+  { code: "F03", chapter: "Ch05", block: "F00-F09 Organic, including symptomatic, mental disorders", title: "Unspecified dementia (Presenile dementia NOS; Senile dementia NOS)", excludes: ["senile dementia with delirium or acute confusional state (F05.1)"] },
+  { code: "F04", chapter: "Ch05", block: "F00-F09 Organic, including symptomatic, mental disorders", title: "Organic amnesic syndrome, not induced by alcohol and other psychoactive substances", excludes: ["Korsakov syndrome: alcohol-induced or unspecified (F10.6); induced by other psychoactive substances (F11-F19 with .6)"] },
+  { code: "F05", chapter: "Ch05", block: "F00-F09 Organic, including symptomatic, mental disorders", title: "Delirium, not induced by alcohol and other psychoactive substances", excludes: ["delirium tremens, alcohol-induced (F10.4)"], subcodes: [
+    { code: "F05.0", title: "Delirium not superimposed on dementia, so described" },
+    { code: "F05.1", title: "Delirium superimposed on dementia" },
+    { code: "F05.8", title: "Other delirium" },
+    { code: "F05.9", title: "Delirium, unspecified" }
+  ]},
+  { code: "F06", chapter: "Ch05", block: "F00-F09 Organic, including symptomatic, mental disorders", title: "Other mental disorders due to brain damage and dysfunction and to physical disease", subcodes: [
+    { code: "F06.0", title: "Organic hallucinosis", excludes: ["alcoholic hallucinosis (F10.5)", "hallucinosis in schizophrenia (F20.-)"] },
+    { code: "F06.1", title: "Organic catatonia" },
+    { code: "F06.2", title: "Organic delusional [schizophrenia-like] disorder" },
+    { code: "F06.3", title: "Organic mood [affective] disorders" },
+    { code: "F06.4", title: "Organic anxiety disorder" },
+    { code: "F06.5", title: "Organic dissociative disorder" },
+    { code: "F06.6", title: "Organic emotionally labile [asthenic] disorder" },
+    { code: "F06.7", title: "Mild cognitive disorder" },
+    { code: "F06.8", title: "Other specified mental disorders due to brain damage and dysfunction and to physical disease" },
+    { code: "F06.9", title: "Unspecified mental disorder due to brain damage and dysfunction and to physical disease (Organic brain syndrome NOS)" }
+  ]},
+  { code: "F07", chapter: "Ch05", block: "F00-F09 Organic, including symptomatic, mental disorders", title: "Personality and behavioural disorders due to brain disease, damage and dysfunction", subcodes: [
+    { code: "F07.0", title: "Organic personality disorder" },
+    { code: "F07.1", title: "Postencephalitic syndrome" },
+    { code: "F07.2", title: "Postconcussion syndrome" },
+    { code: "F07.8", title: "Other organic personality and behavioural disorders due to brain disease, damage and dysfunction" },
+    { code: "F07.9", title: "Unspecified organic personality and behavioural disorder due to brain disease, damage and dysfunction" }
+  ]},
+  { code: "F09", chapter: "Ch05", block: "F00-F09 Organic, including symptomatic, mental disorders", title: "Unspecified organic or symptomatic mental disorder (Organic psychosis NOS)" },
 
-      { code: "G00", chapter: "Ch06", block: "G00–G09 Inflammatory diseases of the central nervous system", title: "Bacterial meningitis, not elsewhere classified", subcodes: [{ code: "G00.9", title: "Bacterial meningitis, unspecified" }] },
+  { code: "F10", chapter: "Ch05", block: "F10-F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of alcohol", subcodes: [
+    { code: "F10.0", title: "Acute intoxication" },
+    { code: "F10.1", title: "Harmful use" },
+    { code: "F10.2", title: "Dependence syndrome" },
+    { code: "F10.3", title: "Withdrawal state" },
+    { code: "F10.4", title: "Withdrawal state with delirium" },
+    { code: "F10.5", title: "Psychotic disorder" },
+    { code: "F10.6", title: "Amnesic syndrome" },
+    { code: "F10.7", title: "Residual and late-onset psychotic disorder" },
+    { code: "F10.8", title: "Other mental and behavioural disorders" },
+    { code: "F10.9", title: "Unspecified mental and behavioural disorder" }
+  ]},
+  { code: "F11", chapter: "Ch05", block: "F10-F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of opioids", subcodes: [
+    { code: "F11.0", title: "Acute intoxication" },
+    { code: "F11.1", title: "Harmful use" },
+    { code: "F11.2", title: "Dependence syndrome" },
+    { code: "F11.3", title: "Withdrawal state" },
+    { code: "F11.4", title: "Withdrawal state with delirium" },
+    { code: "F11.5", title: "Psychotic disorder" },
+    { code: "F11.6", title: "Amnesic syndrome" },
+    { code: "F11.7", title: "Residual and late-onset psychotic disorder" },
+    { code: "F11.8", title: "Other mental and behavioural disorders" },
+    { code: "F11.9", title: "Unspecified mental and behavioural disorder" }
+  ]},
+  { code: "F12", chapter: "Ch05", block: "F10-F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of cannabinoids", subcodes: [
+    { code: "F12.0", title: "Acute intoxication" },
+    { code: "F12.1", title: "Harmful use" },
+    { code: "F12.2", title: "Dependence syndrome" },
+    { code: "F12.3", title: "Withdrawal state" },
+    { code: "F12.4", title: "Withdrawal state with delirium" },
+    { code: "F12.5", title: "Psychotic disorder" },
+    { code: "F12.6", title: "Amnesic syndrome" },
+    { code: "F12.7", title: "Residual and late-onset psychotic disorder" },
+    { code: "F12.8", title: "Other mental and behavioural disorders" },
+    { code: "F12.9", title: "Unspecified mental and behavioural disorder" }
+  ]},
+  { code: "F13", chapter: "Ch05", block: "F10-F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of sedatives or hypnotics", subcodes: [
+    { code: "F13.0", title: "Acute intoxication" },
+    { code: "F13.1", title: "Harmful use" },
+    { code: "F13.2", title: "Dependence syndrome" },
+    { code: "F13.3", title: "Withdrawal state" },
+    { code: "F13.4", title: "Withdrawal state with delirium" },
+    { code: "F13.5", title: "Psychotic disorder" },
+    { code: "F13.6", title: "Amnesic syndrome" },
+    { code: "F13.7", title: "Residual and late-onset psychotic disorder" },
+    { code: "F13.8", title: "Other mental and behavioural disorders" },
+    { code: "F13.9", title: "Unspecified mental and behavioural disorder" }
+  ]},
+  { code: "F14", chapter: "Ch05", block: "F10-F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of cocaine", subcodes: [
+    { code: "F14.0", title: "Acute intoxication" },
+    { code: "F14.1", title: "Harmful use" },
+    { code: "F14.2", title: "Dependence syndrome" },
+    { code: "F14.3", title: "Withdrawal state" },
+    { code: "F14.4", title: "Withdrawal state with delirium" },
+    { code: "F14.5", title: "Psychotic disorder" },
+    { code: "F14.6", title: "Amnesic syndrome" },
+    { code: "F14.7", title: "Residual and late-onset psychotic disorder" },
+    { code: "F14.8", title: "Other mental and behavioural disorders" },
+    { code: "F14.9", title: "Unspecified mental and behavioural disorder" }
+  ]},
+  { code: "F15", chapter: "Ch05", block: "F10-F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of other stimulants, including caffeine", subcodes: [
+    { code: "F15.0", title: "Acute intoxication" },
+    { code: "F15.1", title: "Harmful use" },
+    { code: "F15.2", title: "Dependence syndrome" },
+    { code: "F15.3", title: "Withdrawal state" },
+    { code: "F15.4", title: "Withdrawal state with delirium" },
+    { code: "F15.5", title: "Psychotic disorder" },
+    { code: "F15.6", title: "Amnesic syndrome" },
+    { code: "F15.7", title: "Residual and late-onset psychotic disorder" },
+    { code: "F15.8", title: "Other mental and behavioural disorders" },
+    { code: "F15.9", title: "Unspecified mental and behavioural disorder" }
+  ]},
+  { code: "F16", chapter: "Ch05", block: "F10-F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of hallucinogens", subcodes: [
+    { code: "F16.0", title: "Acute intoxication" },
+    { code: "F16.1", title: "Harmful use" },
+    { code: "F16.2", title: "Dependence syndrome" },
+    { code: "F16.3", title: "Withdrawal state" },
+    { code: "F16.4", title: "Withdrawal state with delirium" },
+    { code: "F16.5", title: "Psychotic disorder" },
+    { code: "F16.6", title: "Amnesic syndrome" },
+    { code: "F16.7", title: "Residual and late-onset psychotic disorder" },
+    { code: "F16.8", title: "Other mental and behavioural disorders" },
+    { code: "F16.9", title: "Unspecified mental and behavioural disorder" }
+  ]},
+  { code: "F17", chapter: "Ch05", block: "F10-F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of tobacco", subcodes: [
+    { code: "F17.0", title: "Acute intoxication" },
+    { code: "F17.1", title: "Harmful use" },
+    { code: "F17.2", title: "Dependence syndrome" },
+    { code: "F17.3", title: "Withdrawal state" },
+    { code: "F17.4", title: "Withdrawal state with delirium" },
+    { code: "F17.5", title: "Psychotic disorder" },
+    { code: "F17.6", title: "Amnesic syndrome" },
+    { code: "F17.7", title: "Residual and late-onset psychotic disorder" },
+    { code: "F17.8", title: "Other mental and behavioural disorders" },
+    { code: "F17.9", title: "Unspecified mental and behavioural disorder" }
+  ]},
+  { code: "F18", chapter: "Ch05", block: "F10-F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of volatile solvents", subcodes: [
+    { code: "F18.0", title: "Acute intoxication" },
+    { code: "F18.1", title: "Harmful use" },
+    { code: "F18.2", title: "Dependence syndrome" },
+    { code: "F18.3", title: "Withdrawal state" },
+    { code: "F18.4", title: "Withdrawal state with delirium" },
+    { code: "F18.5", title: "Psychotic disorder" },
+    { code: "F18.6", title: "Amnesic syndrome" },
+    { code: "F18.7", title: "Residual and late-onset psychotic disorder" },
+    { code: "F18.8", title: "Other mental and behavioural disorders" },
+    { code: "F18.9", title: "Unspecified mental and behavioural disorder" }
+  ]},
+  { code: "F19", chapter: "Ch05", block: "F10-F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to multiple drug use and use of other psychoactive substances", subcodes: [
+    { code: "F19.0", title: "Acute intoxication" },
+    { code: "F19.1", title: "Harmful use" },
+    { code: "F19.2", title: "Dependence syndrome" },
+    { code: "F19.3", title: "Withdrawal state" },
+    { code: "F19.4", title: "Withdrawal state with delirium" },
+    { code: "F19.5", title: "Psychotic disorder" },
+    { code: "F19.6", title: "Amnesic syndrome" },
+    { code: "F19.7", title: "Residual and late-onset psychotic disorder" },
+    { code: "F19.8", title: "Other mental and behavioural disorders" },
+    { code: "F19.9", title: "Unspecified mental and behavioural disorder" }
+  ]},
+
+  { code: "F20", chapter: "Ch05", block: "F20-F29 Schizophrenia, schizotypal and delusional disorders", title: "Schizophrenia", excludes: ["acute (undifferentiated) schizophrenia (F23.2)", "schizophrenic reaction (F23.2)"], subcodes: [
+    { code: "F20.0", title: "Paranoid schizophrenia" },
+    { code: "F20.1", title: "Hebephrenic schizophrenia" },
+    { code: "F20.2", title: "Catatonic schizophrenia" },
+    { code: "F20.3", title: "Undifferentiated schizophrenia" },
+    { code: "F20.4", title: "Post-schizophrenic depression" },
+    { code: "F20.5", title: "Residual schizophrenia" },
+    { code: "F20.6", title: "Simple schizophrenia" },
+    { code: "F20.8", title: "Other schizophrenia" },
+    { code: "F20.9", title: "Schizophrenia, unspecified" }
+  ]},
+  { code: "F21", chapter: "Ch05", block: "F20-F29 Schizophrenia, schizotypal and delusional disorders", title: "Schizotypal disorder (Schizotypal personality disorder)" },
+  { code: "F22", chapter: "Ch05", block: "F20-F29 Schizophrenia, schizotypal and delusional disorders", title: "Persistent delusional disorders", subcodes: [
+    { code: "F22.0", title: "Delusional disorder (Paranoia; Paranoid psychosis)" },
+    { code: "F22.8", title: "Other persistent delusional disorders" },
+    { code: "F22.9", title: "Persistent delusional disorder, unspecified" }
+  ]},
+  { code: "F23", chapter: "Ch05", block: "F20-F29 Schizophrenia, schizotypal and delusional disorders", title: "Acute and transient psychotic disorders", subcodes: [
+    { code: "F23.0", title: "Acute polymorphic psychotic disorder without symptoms of schizophrenia" },
+    { code: "F23.1", title: "Acute polymorphic psychotic disorder with symptoms of schizophrenia" },
+    { code: "F23.2", title: "Acute schizophrenia-like psychotic disorder" },
+    { code: "F23.3", title: "Other acute predominantly delusional psychotic disorders" },
+    { code: "F23.8", title: "Other acute and transient psychotic disorders" },
+    { code: "F23.9", title: "Acute and transient psychotic disorder, unspecified" }
+  ]},
+  { code: "F24", chapter: "Ch05", block: "F20-F29 Schizophrenia, schizotypal and delusional disorders", title: "Induced delusional disorder (Folie à deux; Shared psychotic disorder)" },
+  { code: "F25", chapter: "Ch05", block: "F20-F29 Schizophrenia, schizotypal and delusional disorders", title: "Schizoaffective disorders", subcodes: [
+    { code: "F25.0", title: "Schizoaffective disorder, manic type" },
+    { code: "F25.1", title: "Schizoaffective disorder, depressive type" },
+    { code: "F25.2", title: "Schizoaffective disorder, mixed type" },
+    { code: "F25.8", title: "Other schizoaffective disorders" },
+    { code: "F25.9", title: "Schizoaffective disorder, unspecified" }
+  ]},
+  { code: "F28", chapter: "Ch05", block: "F20-F29 Schizophrenia, schizotypal and delusional disorders", title: "Other nonorganic psychotic disorders" },
+  { code: "F29", chapter: "Ch05", block: "F20-F29 Schizophrenia, schizotypal and delusional disorders", title: "Unspecified nonorganic psychosis" },
+
+  { code: "F30", chapter: "Ch05", block: "F30-F39 Mood [affective] disorders", title: "Manic episode", excludes: ["bipolar affective disorder (F31.-)"], subcodes: [
+    { code: "F30.0", title: "Hypomania" },
+    { code: "F30.1", title: "Mania without psychotic symptoms" },
+    { code: "F30.2", title: "Mania with psychotic symptoms" },
+    { code: "F30.8", title: "Other manic episodes" },
+    { code: "F30.9", title: "Manic episode, unspecified" }
+  ]},
+  { code: "F31", chapter: "Ch05", block: "F30-F39 Mood [affective] disorders", title: "Bipolar affective disorder", excludes: ["cyclothymia (F34.0)"], subcodes: [
+    { code: "F31.0", title: "Bipolar affective disorder, current episode hypomanic" },
+    { code: "F31.1", title: "Bipolar affective disorder, current episode manic without psychotic symptoms" },
+    { code: "F31.2", title: "Bipolar affective disorder, current episode manic with psychotic symptoms" },
+    { code: "F31.3", title: "Bipolar affective disorder, current episode mild or moderate depression" },
+    { code: "F31.4", title: "Bipolar affective disorder, current episode severe depression without psychotic symptoms" },
+    { code: "F31.5", title: "Bipolar affective disorder, current episode severe depression with psychotic symptoms" },
+    { code: "F31.6", title: "Bipolar affective disorder, current episode mixed" },
+    { code: "F31.7", title: "Bipolar affective disorder, currently in remission" },
+    { code: "F31.8", title: "Other bipolar affective disorders" },
+    { code: "F31.9", title: "Bipolar affective disorder, unspecified" }
+  ]},
+  { code: "F32", chapter: "Ch05", block: "F30-F39 Mood [affective] disorders", title: "Depressive episode", excludes: ["recurrent depressive disorder (F33.-)"], subcodes: [
+    { code: "F32.0", title: "Mild depressive episode" },
+    { code: "F32.1", title: "Moderate depressive episode" },
+    { code: "F32.2", title: "Severe depressive episode without psychotic symptoms" },
+    { code: "F32.3", title: "Severe depressive episode with psychotic symptoms" },
+    { code: "F32.8", title: "Other depressive episodes" },
+    { code: "F32.9", title: "Depressive episode, unspecified" }
+  ]},
+  { code: "F33", chapter: "Ch05", block: "F30-F39 Mood [affective] disorders", title: "Recurrent depressive disorder", subcodes: [
+    { code: "F33.0", title: "Recurrent depressive disorder, current episode mild" },
+    { code: "F33.1", title: "Recurrent depressive disorder, current episode moderate" },
+    { code: "F33.2", title: "Recurrent depressive disorder, current episode severe without psychotic symptoms" },
+    { code: "F33.3", title: "Recurrent depressive disorder, current episode severe with psychotic symptoms" },
+    { code: "F33.4", title: "Recurrent depressive disorder, currently in remission" },
+    { code: "F33.8", title: "Other recurrent depressive disorders" },
+    { code: "F33.9", title: "Recurrent depressive disorder, unspecified" }
+  ]},
+  { code: "F34", chapter: "Ch05", block: "F30-F39 Mood [affective] disorders", title: "Persistent mood [affective] disorders", subcodes: [
+    { code: "F34.0", title: "Cyclothymia" },
+    { code: "F34.1", title: "Dysthymia" },
+    { code: "F34.8", title: "Other persistent mood [affective] disorders" },
+    { code: "F34.9", title: "Persistent mood [affective] disorder, unspecified" }
+  ]},
+  { code: "F38", chapter: "Ch05", block: "F30-F39 Mood [affective] disorders", title: "Other mood [affective] disorders", subcodes: [
+    { code: "F38.0", title: "Other single mood [affective] disorders" },
+    { code: "F38.1", title: "Other recurrent mood [affective] disorders" },
+    { code: "F38.8", title: "Other specified mood [affective] disorders" }
+  ]},
+  { code: "F39", chapter: "Ch05", block: "F30-F39 Mood [affective] disorders", title: "Unspecified mood [affective] disorder" },
+
+  { code: "F40", chapter: "Ch05", block: "F40-F48 Neurotic, stress-related and somatoform disorders", title: "Phobic anxiety disorders", subcodes: [
+    { code: "F40.0", title: "Agoraphobia (with or without panic disorder)" },
+    { code: "F40.1", title: "Social phobias (Social anxiety disorder)" },
+    { code: "F40.2", title: "Specific (isolated) phobias" },
+    { code: "F40.8", title: "Other phobic anxiety disorders" },
+    { code: "F40.9", title: "Phobic anxiety disorder, unspecified" }
+  ]},
+  { code: "F41", chapter: "Ch05", block: "F40-F48 Neurotic, stress-related and somatoform disorders", title: "Other anxiety disorders", excludes: ["neurasthenia (F48.0)"], subcodes: [
+    { code: "F41.0", title: "Panic disorder [episodic paroxysmal anxiety]" },
+    { code: "F41.1", title: "Generalized anxiety disorder" },
+    { code: "F41.2", title: "Mixed anxiety and depressive disorder" },
+    { code: "F41.3", title: "Other mixed anxiety disorders" },
+    { code: "F41.8", title: "Other specified anxiety disorders" },
+    { code: "F41.9", title: "Anxiety disorder, unspecified" }
+  ]},
+  { code: "F42", chapter: "Ch05", block: "F40-F48 Neurotic, stress-related and somatoform disorders", title: "Obsessive-compulsive disorder", subcodes: [
+    { code: "F42.0", title: "Predominantly obsessive thoughts or ruminations" },
+    { code: "F42.1", title: "Predominantly compulsive acts [obsessive rituals]" },
+    { code: "F42.2", title: "Mixed obsessive thoughts and acts" },
+    { code: "F42.8", title: "Other obsessive-compulsive disorders" },
+    { code: "F42.9", title: "Obsessive-compulsive disorder, unspecified" }
+  ]},
+  { code: "F43", chapter: "Ch05", block: "F40-F48 Neurotic, stress-related and somatoform disorders", title: "Reaction to severe stress, and adjustment disorders", subcodes: [
+    { code: "F43.0", title: "Acute stress reaction" },
+    { code: "F43.1", title: "Post-traumatic stress disorder (PTSD)" },
+    { code: "F43.2", title: "Adjustment disorders" },
+    { code: "F43.8", title: "Other reactions to severe stress" },
+    { code: "F43.9", title: "Reaction to severe stress, unspecified" }
+  ]},
+  { code: "F44", chapter: "Ch05", block: "F40-F48 Neurotic, stress-related and somatoform disorders", title: "Dissociative [conversion] disorders", subcodes: [
+    { code: "F44.0", title: "Dissociative amnesia" },
+    { code: "F44.1", title: "Dissociative fugue" },
+    { code: "F44.2", title: "Dissociative stupor" },
+    { code: "F44.3", title: "Trance and possession disorders" },
+    { code: "F44.4", title: "Dissociative motor disorders" },
+    { code: "F44.5", title: "Dissociative convulsions" },
+    { code: "F44.6", title: "Dissociative anaesthesia and sensory loss" },
+    { code: "F44.7", title: "Mixed dissociative [conversion] disorders" },
+    { code: "F44.8", title: "Other dissociative [conversion] disorders (Multiple personality disorder)" },
+    { code: "F44.9", title: "Dissociative [conversion] disorder, unspecified" }
+  ]},
+  { code: "F45", chapter: "Ch05", block: "F40-F48 Neurotic, stress-related and somatoform disorders", title: "Somatoform disorders", excludes: ["hair-pulling (F98.4)", "nail-biting (F98.8)", "thumb-sucking (F98.8)"], subcodes: [
+    { code: "F45.0", title: "Somatization disorder" },
+    { code: "F45.1", title: "Undifferentiated somatoform disorder" },
+    { code: "F45.2", title: "Hypochondriacal disorder (Body dysmorphic disorder; Hypochondriasis)" },
+    { code: "F45.3", title: "Somatoform autonomic dysfunction" },
+    { code: "F45.4", title: "Persistent somatoform pain disorder (Psychogenic pain)" },
+    { code: "F45.8", title: "Other somatoform disorders" },
+    { code: "F45.9", title: "Somatoform disorder, unspecified" }
+  ]},
+  { code: "F48", chapter: "Ch05", block: "F40-F48 Neurotic, stress-related and somatoform disorders", title: "Other neurotic disorders", subcodes: [
+    { code: "F48.0", title: "Neurasthenia" },
+    { code: "F48.1", title: "Depersonalization-derealization syndrome" },
+    { code: "F48.8", title: "Other specified neurotic disorders" },
+    { code: "F48.9", title: "Neurotic disorder, unspecified" }
+  ]},
+
+  { code: "F50", chapter: "Ch05", block: "F50-F59 Behavioural syndromes associated with physiological disturbances and physical factors", title: "Eating disorders", excludes: ["anorexia NOS (R63.0)", "feeding difficulties (R63.3)"], subcodes: [
+    { code: "F50.0", title: "Anorexia nervosa" },
+    { code: "F50.1", title: "Atypical anorexia nervosa" },
+    { code: "F50.2", title: "Bulimia nervosa" },
+    { code: "F50.3", title: "Atypical bulimia nervosa" },
+    { code: "F50.4", title: "Overeating associated with other psychological disturbances" },
+    { code: "F50.5", title: "Vomiting associated with other psychological disturbances" },
+    { code: "F50.8", title: "Other eating disorders" },
+    { code: "F50.9", title: "Eating disorder, unspecified" }
+  ]},
+  { code: "F51", chapter: "Ch05", block: "F50-F59 Behavioural syndromes associated with physiological disturbances and physical factors", title: "Nonorganic sleep disorders", excludes: ["organic sleep disorders (G47.-)"], subcodes: [
+    { code: "F51.0", title: "Nonorganic insomnia" },
+    { code: "F51.1", title: "Nonorganic hypersomnia" },
+    { code: "F51.2", title: "Nonorganic disorder of the sleep-wake schedule" },
+    { code: "F51.3", title: "Sleepwalking [somnambulism]" },
+    { code: "F51.4", title: "Sleep terrors [night terrors]" },
+    { code: "F51.5", title: "Nightmares" },
+    { code: "F51.8", title: "Other nonorganic sleep disorders" },
+    { code: "F51.9", title: "Nonorganic sleep disorder, unspecified" }
+  ]},
+  { code: "F52", chapter: "Ch05", block: "F50-F59 Behavioural syndromes associated with physiological disturbances and physical factors", title: "Sexual dysfunction, not caused by organic disorder or disease", subcodes: [
+    { code: "F52.0", title: "Lack or loss of sexual desire" },
+    { code: "F52.1", title: "Sexual aversion and lack of sexual enjoyment" },
+    { code: "F52.2", title: "Failure of genital response (Erectile dysfunction; Impotence of nonorganic origin)" },
+    { code: "F52.3", title: "Orgasmic dysfunction" },
+    { code: "F52.4", title: "Premature ejaculation" },
+    { code: "F52.5", title: "Nonorganic vaginismus" },
+    { code: "F52.6", title: "Nonorganic dyspareunia" },
+    { code: "F52.7", title: "Excessive sexual drive" },
+    { code: "F52.8", title: "Other sexual dysfunction, not caused by organic disorder or disease" },
+    { code: "F52.9", title: "Unspecified sexual dysfunction, not caused by organic disorder or disease" }
+  ]},
+  { code: "F53", chapter: "Ch05", block: "F50-F59 Behavioural syndromes associated with physiological disturbances and physical factors", title: "Mental and behavioural disorders associated with the puerperium, not elsewhere classified", subcodes: [
+    { code: "F53.0", title: "Mild mental and behavioural disorders associated with the puerperium, not elsewhere classified (Postnatal depression NOS)" },
+    { code: "F53.1", title: "Severe mental and behavioural disorders associated with the puerperium, not elsewhere classified (Puerperal psychosis NOS)" },
+    { code: "F53.8", title: "Other mental and behavioural disorders associated with the puerperium, not elsewhere classified" },
+    { code: "F53.9", title: "Puerperal mental disorder, unspecified" }
+  ]},
+  { code: "F54", chapter: "Ch05", block: "F50-F59 Behavioural syndromes associated with physiological disturbances and physical factors", title: "Psychological and behavioural factors associated with disorders or diseases classified elsewhere" },
+  { code: "F55", chapter: "Ch05", block: "F50-F59 Behavioural syndromes associated with physiological disturbances and physical factors", title: "Abuse of non-dependence-producing substances (Abuse of antacids, vitamins, herbal remedies, laxatives)" },
+  { code: "F59", chapter: "Ch05", block: "F50-F59 Behavioural syndromes associated with physiological disturbances and physical factors", title: "Unspecified behavioural syndromes associated with physiological disturbances and physical factors" },
+
+  { code: "F60", chapter: "Ch05", block: "F60-F69 Disorders of adult personality and behaviour", title: "Specific personality disorders", subcodes: [
+    { code: "F60.0", title: "Paranoid personality disorder" },
+    { code: "F60.1", title: "Schizoid personality disorder" },
+    { code: "F60.2", title: "Dissocial personality disorder (Antisocial personality disorder)" },
+    { code: "F60.3", title: "Emotionally unstable personality disorder (Borderline type; Impulsive type)" },
+    { code: "F60.4", title: "Histrionic personality disorder" },
+    { code: "F60.5", title: "Anankastic personality disorder (Obsessive-compulsive personality disorder)" },
+    { code: "F60.6", title: "Anxious [avoidant] personality disorder" },
+    { code: "F60.7", title: "Dependent personality disorder" },
+    { code: "F60.8", title: "Other specific personality disorders (Narcissistic personality disorder)" },
+    { code: "F60.9", title: "Personality disorder, unspecified" }
+  ]},
+  { code: "F61", chapter: "Ch05", block: "F60-F69 Disorders of adult personality and behaviour", title: "Mixed and other personality disorders" },
+  { code: "F62", chapter: "Ch05", block: "F60-F69 Disorders of adult personality and behaviour", title: "Enduring personality changes, not attributable to brain damage and disease", subcodes: [
+    { code: "F62.0", title: "Enduring personality change after catastrophic experience" },
+    { code: "F62.1", title: "Enduring personality change after psychiatric illness" },
+    { code: "F62.8", title: "Other enduring personality changes" },
+    { code: "F62.9", title: "Enduring personality change, unspecified" }
+  ]},
+  { code: "F63", chapter: "Ch05", block: "F60-F69 Disorders of adult personality and behaviour", title: "Habit and impulse disorders", subcodes: [
+    { code: "F63.0", title: "Pathological gambling" },
+    { code: "F63.1", title: "Pathological fire-setting [pyromania]" },
+    { code: "F63.2", title: "Pathological stealing [kleptomania]" },
+    { code: "F63.3", title: "Trichotillomania" },
+    { code: "F63.8", title: "Other habit and impulse disorders" },
+    { code: "F63.9", title: "Habit and impulse disorder, unspecified" }
+  ]},
+  { code: "F64", chapter: "Ch05", block: "F60-F69 Disorders of adult personality and behaviour", title: "Gender identity disorders", subcodes: [
+    { code: "F64.0", title: "Transsexualism" },
+    { code: "F64.1", title: "Dual-role transvestism" },
+    { code: "F64.2", title: "Gender identity disorder of childhood" },
+    { code: "F64.8", title: "Other gender identity disorders" },
+    { code: "F64.9", title: "Gender identity disorder, unspecified" }
+  ]},
+  { code: "F65", chapter: "Ch05", block: "F60-F69 Disorders of adult personality and behaviour", title: "Disorders of sexual preference (Paraphilias)", subcodes: [
+    { code: "F65.0", title: "Fetishism" },
+    { code: "F65.1", title: "Fetishistic transvestism" },
+    { code: "F65.2", title: "Exhibitionism" },
+    { code: "F65.3", title: "Voyeurism" },
+    { code: "F65.4", title: "Paedophilia" },
+    { code: "F65.5", title: "Sadomasochism" },
+    { code: "F65.6", title: "Multiple disorders of sexual preference" },
+    { code: "F65.8", title: "Other disorders of sexual preference" },
+    { code: "F65.9", title: "Disorder of sexual preference, unspecified" }
+  ]},
+  { code: "F66", chapter: "Ch05", block: "F60-F69 Disorders of adult personality and behaviour", title: "Psychological and behavioural disorders associated with sexual development and orientation", subcodes: [
+    { code: "F66.0", title: "Sexual maturation disorder" },
+    { code: "F66.1", title: "Egodystonic sexual orientation" },
+    { code: "F66.2", title: "Sexual relationship disorder" },
+    { code: "F66.8", title: "Other psychosexual development disorders" },
+    { code: "F66.9", title: "Psychosexual development disorder, unspecified" }
+  ]},
+  { code: "F68", chapter: "Ch05", block: "F60-F69 Disorders of adult personality and behaviour", title: "Other disorders of adult personality and behaviour", subcodes: [
+    { code: "F68.0", title: "Elaboration of physical symptoms for psychological reasons" },
+    { code: "F68.1", title: "Intentional production or feigning of symptoms or disabilities (Factitious disorder; Munchamusen syndrome)" },
+    { code: "F68.8", title: "Other specified disorders of adult personality and behaviour" }
+  ]},
+  { code: "F69", chapter: "Ch05", block: "F60-F69 Disorders of adult personality and behaviour", title: "Unspecified disorder of adult personality and behaviour" },
+
+  { code: "F70", chapter: "Ch05", block: "F70-F79 Mental retardation", title: "Mild mental retardation", subcodes: [
+    { code: "F70.0", title: "Mild mental retardation, with the statement of no, or minimal, impairment of behaviour" },
+    { code: "F70.1", title: "Mild mental retardation, significant impairment of behaviour requiring attention or treatment" },
+    { code: "F70.8", title: "Mild mental retardation, other impairments of behaviour" },
+    { code: "F70.9", title: "Mild mental retardation, without mention of impairment of behaviour" }
+  ]},
+  { code: "F71", chapter: "Ch05", block: "F70-F79 Mental retardation", title: "Moderate mental retardation", subcodes: [
+    { code: "F71.0", title: "Moderate mental retardation, with the statement of no, or minimal, impairment of behaviour" },
+    { code: "F71.1", title: "Moderate mental retardation, significant impairment of behaviour requiring attention or treatment" },
+    { code: "F71.8", title: "Moderate mental retardation, other impairments of behaviour" },
+    { code: "F71.9", title: "Moderate mental retardation, without mention of impairment of behaviour" }
+  ]},
+  { code: "F72", chapter: "Ch05", block: "F70-F79 Mental retardation", title: "Severe mental retardation", subcodes: [
+    { code: "F72.0", title: "Severe mental retardation, with the statement of no, or minimal, impairment of behaviour" },
+    { code: "F72.1", title: "Severe mental retardation, significant impairment of behaviour requiring attention or treatment" },
+    { code: "F72.8", title: "Severe mental retardation, other impairments of behaviour" },
+    { code: "F72.9", title: "Severe mental retardation, without mention of impairment of behaviour" }
+  ]},
+  { code: "F73", chapter: "Ch05", block: "F70-F79 Mental retardation", title: "Profound mental retardation", subcodes: [
+    { code: "F73.0", title: "Profound mental retardation, with the statement of no, or minimal, impairment of behaviour" },
+    { code: "F73.1", title: "Profound mental retardation, significant impairment of behaviour requiring attention or treatment" },
+    { code: "F73.8", title: "Profound mental retardation, other impairments of behaviour" },
+    { code: "F73.9", title: "Profound mental retardation, without mention of impairment of behaviour" }
+  ]},
+  { code: "F78", chapter: "Ch05", block: "F70-F79 Mental retardation", title: "Other mental retardation", subcodes: [
+    { code: "F78.0", title: "Other mental retardation, with the statement of no, or minimal, impairment of behaviour" },
+    { code: "F78.1", title: "Other mental retardation, significant impairment of behaviour requiring attention or treatment" },
+    { code: "F78.8", title: "Other mental retardation, other impairments of behaviour" },
+    { code: "F78.9", title: "Other mental retardation, without mention of impairment of behaviour" }
+  ]},
+  { code: "F79", chapter: "Ch05", block: "F70-F79 Mental retardation", title: "Unspecified mental retardation", subcodes: [
+    { code: "F79.0", title: "Unspecified mental retardation, with the statement of no, or minimal, impairment of behaviour" },
+    { code: "F79.1", title: "Unspecified mental retardation, significant impairment of behaviour requiring attention or treatment" },
+    { code: "F79.8", title: "Unspecified mental retardation, other impairments of behaviour" },
+    { code: "F79.9", title: "Unspecified mental retardation, without mention of impairment of behaviour" }
+  ]},
+
+  { code: "F80", chapter: "Ch05", block: "F80-F89 Disorders of psychological development", title: "Specific developmental disorders of speech and language", subcodes: [
+    { code: "F80.0", title: "Specific speech articulation disorder" },
+    { code: "F80.1", title: "Expressive language disorder" },
+    { code: "F80.2", title: "Receptive language disorder" },
+    { code: "F80.3", title: "Acquired aphasia with epilepsy [Landau-Kleffner]" },
+    { code: "F80.8", title: "Other developmental disorders of speech and language" },
+    { code: "F80.9", title: "Developmental disorder of speech and language, unspecified" }
+  ]},
+  { code: "F81", chapter: "Ch05", block: "F80-F89 Disorders of psychological development", title: "Specific developmental disorders of scholastic skills", subcodes: [
+    { code: "F81.0", title: "Specific reading disorder (Developmental dyslexia)" },
+    { code: "F81.1", title: "Specific spelling disorder" },
+    { code: "F81.2", title: "Specific disorder of arithmetical skills (Developmental acalculia)" },
+    { code: "F81.3", title: "Mixed disorder of scholastic skills" },
+    { code: "F81.8", title: "Other developmental disorders of scholastic skills" },
+    { code: "F81.9", title: "Developmental disorder of scholastic skills, unspecified" }
+  ]},
+  { code: "F82", chapter: "Ch05", block: "F80-F89 Disorders of psychological development", title: "Specific developmental disorder of motor function (Clumsy child syndrome; Developmental dyspraxia)" },
+  { code: "F83", chapter: "Ch05", block: "F80-F89 Disorders of psychological development", title: "Mixed specific developmental disorders" },
+  { code: "F84", chapter: "Ch05", block: "F80-F89 Disorders of psychological development", title: "Pervasive developmental disorders", subcodes: [
+    { code: "F84.0", title: "Childhood autism" },
+    { code: "F84.1", title: "Atypical autism" },
+    { code: "F84.2", title: "Rett syndrome" },
+    { code: "F84.3", title: "Other childhood disintegrative disorder" },
+    { code: "F84.4", title: "Overactive disorder associated with mental retardation and stereotyped movements" },
+    { code: "F84.5", title: "Asperger syndrome" },
+    { code: "F84.8", title: "Other pervasive developmental disorders" },
+    { code: "F84.9", title: "Pervasive developmental disorder, unspecified" }
+  ]},
+  { code: "F88", chapter: "Ch05", block: "F80-F89 Disorders of psychological development", title: "Other disorders of psychological development" },
+  { code: "F89", chapter: "Ch05", block: "F80-F89 Disorders of psychological development", title: "Unspecified disorder of psychological development" },
+
+  { code: "F90", chapter: "Ch05", block: "F90-F98 Behavioural and emotional disorders with onset usually occurring in childhood and adolescence", title: "Hyperkinetic disorders", subcodes: [
+    { code: "F90.0", title: "Disturbance of activity and attention (Attention-deficit hyperactivity disorder [ADHD])" },
+    { code: "F90.1", title: "Hyperkinetic conduct disorder" },
+    { code: "F90.8", title: "Other hyperkinetic disorders" },
+    { code: "F90.9", title: "Hyperkinetic disorder, unspecified" }
+  ]},
+  { code: "F91", chapter: "Ch05", block: "F90-F98 Behavioural and emotional disorders with onset usually occurring in childhood and adolescence", title: "Conduct disorders", subcodes: [
+    { code: "F91.0", title: "Conduct disorder confined to the family context" },
+    { code: "F91.1", title: "Unsocialized conduct disorder" },
+    { code: "F91.2", title: "Socialized conduct disorder" },
+    { code: "F91.3", title: "Oppositional defiant disorder" },
+    { code: "F91.8", title: "Other conduct disorders" },
+    { code: "F91.9", title: "Conduct disorder, unspecified" }
+  ]},
+  { code: "F92", chapter: "Ch05", block: "F90-F98 Behavioural and emotional disorders with onset usually occurring in childhood and adolescence", title: "Mixed disorders of conduct and emotions", subcodes: [
+    { code: "F92.0", title: "Depressive conduct disorder" },
+    { code: "F92.8", title: "Other mixed disorders of conduct and emotions" },
+    { code: "F92.9", title: "Mixed disorder of conduct and emotions, unspecified" }
+  ]},
+  { code: "F93", chapter: "Ch05", block: "F90-F98 Behavioural and emotional disorders with onset usually occurring in childhood and adolescence", title: "Emotional disorders with onset specific to childhood", subcodes: [
+    { code: "F93.0", title: "Separation anxiety disorder of childhood" },
+    { code: "F93.1", title: "Phobic anxiety disorder of childhood" },
+    { code: "F93.2", title: "Social anxiety disorder of childhood" },
+    { code: "F93.3", title: "Sibling rivalry disorder" },
+    { code: "F93.8", title: "Other childhood emotional disorders" },
+    { code: "F93.9", title: "Childhood emotional disorder, unspecified" }
+  ]},
+  { code: "F94", chapter: "Ch05", block: "F90-F98 Behavioural and emotional disorders with onset usually occurring in childhood and adolescence", title: "Disorders of social functioning with onset specific to childhood and adolescence", subcodes: [
+    { code: "F94.0", title: "Elective mutism" },
+    { code: "F94.1", title: "Reactive attachment disorder of childhood" },
+    { code: "F94.2", title: "Disinhibited attachment disorder of childhood" },
+    { code: "F94.8", title: "Other childhood disorders of social functioning" },
+    { code: "F94.9", title: "Childhood disorder of social functioning, unspecified" }
+  ]},
+  { code: "F95", chapter: "Ch05", block: "F90-F98 Behavioural and emotional disorders with onset usually occurring in childhood and adolescence", title: "Tic disorders", subcodes: [
+    { code: "F95.0", title: "Transient tic disorder" },
+    { code: "F95.1", title: "Chronic motor or vocal tic disorder" },
+    { code: "F95.2", title: "Combined vocal and multiple motor tic disorder [de la Tourette]" },
+    { code: "F95.8", title: "Other tic disorders" },
+    { code: "F95.9", title: "Tic disorder, unspecified" }
+  ]},
+  { code: "F98", chapter: "Ch05", block: "F90-F98 Behavioural and emotional disorders with onset usually occurring in childhood and adolescence", title: "Other behavioural and emotional disorders with onset usually occurring in childhood and adolescence", subcodes: [
+    { code: "F98.0", title: "Nonorganic enuresis" },
+    { code: "F98.1", title: "Nonorganic encopresis" },
+    { code: "F98.2", title: "Feeding disorder of infancy and childhood" },
+    { code: "F98.3", title: "Pica of infancy and childhood" },
+    { code: "F98.4", title: "Stereotyped movement disorders" },
+    { code: "F98.5", title: "Stuttering [stammering]" },
+    { code: "F98.6", title: "Cluttering" },
+    { code: "F98.8", title: "Other specified behavioural and emotional disorders with onset usually occurring in childhood and adolescence" },
+    { code: "F98.9", title: "Unspecified behavioural and emotional disorders with onset usually occurring in childhood and adolescence" }
+  ]},
+  { code: "F99", chapter: "Ch05", block: "F99 Unspecified mental disorder", title: "Mental disorder, not otherwise specified" },      { code: "G00", chapter: "Ch06", block: "G00–G09 Inflammatory diseases of the central nervous system", title: "Bacterial meningitis, not elsewhere classified", subcodes: [{ code: "G00.9", title: "Bacterial meningitis, unspecified" }] },
       { code: "G01*", chapter: "Ch06", block: "G00–G09 Inflammatory diseases of the central nervous system", title: "Meningitis in bacterial diseases classified elsewhere", subcodes: [{ code: "G01*", title: "Meningitis in other specified bacterial diseases (e.g. A17.0†)", pairCode: "A17.0†" }] },
       { code: "G20", chapter: "Ch06", block: "G20–G26 Extrapyramidal and movement disorders", title: "Parkinson disease" },
       { code: "G30", chapter: "Ch06", block: "G30–G32 Other degenerative diseases of the nervous system", title: "Alzheimer disease", subcodes: [{ code: "G30.9", title: "Alzheimer disease, unspecified" }] },
