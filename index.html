@@ -4616,15 +4616,61 @@
           { code: "D89.9", title: "Disorder involving the immune mechanism, unspecified (Immune disease NOS)" }
         ]
       },
-      { code: "E00", chapter: "Ch04", block: "E00–E07 Disorders of thyroid gland", title: "Congenital iodine-deficiency syndrome" },
-      { code: "E03", chapter: "Ch04", block: "E00–E07 Disorders of thyroid gland", title: "Other hypothyroidism", subcodes: [{ code: "E03.9", title: "Hypothyroidism, unspecified" }] },
-      { code: "E05", chapter: "Ch04", block: "E00–E07 Disorders of thyroid gland", title: "Thyrotoxicosis [hyperthyroidism]", subcodes: [{ code: "E05.9", title: "Thyrotoxicosis, unspecified" }] },
-      { code: "E10", chapter: "Ch04", block: "E10–E14 Diabetes mellitus", title: "Type 1 diabetes mellitus", subcodes: [{ code: "E10.9", title: "Without complications" }] },
-      { code: "E11", chapter: "Ch04", block: "E10–E14 Diabetes mellitus", title: "Type 2 diabetes mellitus", subcodes: [{ code: "E11.9", title: "Without complications" }, { code: "E11.2†", title: "With renal complications (N08.3*)", pairCode: "N08.3*" }] },
-      { code: "E66", chapter: "Ch04", block: "E65–E68 Obesity and other hyperalimentation", title: "Obesity", subcodes: [{ code: "E66.9", title: "Obesity, unspecified" }] },
-      { code: "E78", chapter: "Ch04", block: "E70–E90 Metabolic disorders", title: "Disorders of lipoprotein metabolism and other lipidaemias", subcodes: [{ code: "E78.5", title: "Hyperlipidaemia, unspecified" }] },
-      { code: "E86", chapter: "Ch04", block: "E70–E90 Metabolic disorders", title: "Volume depletion (Dehydration)" },
-      { code: "E87", chapter: "Ch04", block: "E70–E90 Metabolic disorders", title: "Other disorders of fluid, electrolyte and acid-base balance", subcodes: [{ code: "E87.6", title: "Hypokalaemia" }] },
+     { code: "E00", chapter: "Ch04", block: "E00-E07 Disorders of thyroid gland", title: "Congenital iodine-deficiency syndrome", excludes: ["subclinical iodine-deficiency hypothyroidism (E02)"], subcodes: [
+    { code: "E00.0", title: "Congenital iodine-deficiency syndrome, neurological type (Endemic cretinism, neurological type)" },
+    { code: "E00.1", title: "Congenital iodine-deficiency syndrome, myxoedematous type (Endemic cretinism: hypothyroid; myxoedematous type)" },
+    { code: "E00.2", title: "Congenital iodine-deficiency syndrome, mixed type (Endemic cretinism, mixed type)" },
+    { code: "E00.9", title: "Congenital iodine-deficiency syndrome, unspecified (Congenital iodine-deficiency hypothyroidism NOS; Endemic cretinism NOS)" }
+  ]},
+  { code: "E01", chapter: "Ch04", block: "E00-E07 Disorders of thyroid gland", title: "Iodine-deficiency-related thyroid disorders and allied conditions", excludes: ["congenital iodine-deficiency syndrome (E00.-)", "subclinical iodine-deficiency hypothyroidism (E02)"], subcodes: [
+    { code: "E01.0", title: "Iodine-deficiency-related diffuse (endemic) goitre" },
+    { code: "E01.1", title: "Iodine-deficiency-related multinodular (endemic) goitre (Iodine-deficiency-related nodular goitre)" },
+    { code: "E01.2", title: "Iodine-deficiency-related (endemic) goitre, unspecified (Endemic goitre NOS)" },
+    { code: "E01.8", title: "Other iodine-deficiency-related thyroid disorders and allied conditions (Acquired iodine-deficiency hypothyroidism NOS)" }
+  ]},
+  { code: "E02", chapter: "Ch04", block: "E00-E07 Disorders of thyroid gland", title: "Subclinical iodine-deficiency hypothyroidism" },
+  { code: "E03", chapter: "Ch04", block: "E00-E07 Disorders of thyroid gland", title: "Other hypothyroidism", excludes: ["iodine-deficiency-related hypothyroidism (E00-E02)", "postprocedural hypothyroidism (E89.0)"], subcodes: [
+    { code: "E03.0", title: "Congenital hypothyroidism with diffuse goitre (Goitre (nontoxic) congenital: NOS; parenchymatous)" },
+    { code: "E03.1", title: "Congenital hypothyroidism without goitre (Aplasia of thyroid (with myxoedema); Congenital: atrophy of thyroid; hypothyroidism NOS)" },
+    { code: "E03.2", title: "Hypothyroidism due to medicaments and other exogenous substances" },
+    { code: "E03.3", title: "Postinfectious hypothyroidism" },
+    { code: "E03.4", title: "Atrophy of thyroid (acquired)" },
+    { code: "E03.5", title: "Myxoedema coma" },
+    { code: "E03.8", title: "Other specified hypothyroidism" },
+    { code: "E03.9", title: "Hypothyroidism, unspecified (Myxoedema NOS)" }
+  ]},
+  { code: "E04", chapter: "Ch04", block: "E00-E07 Disorders of thyroid gland", title: "Other nontoxic goitre", excludes: ["congenital goitre: NOS (E03.3); diffuse (E03.3); parenchymatous (E03.3)", "iodine-deficiency-related goitre (E00-E02)"], subcodes: [
+    { code: "E04.0", title: "Nontoxic diffuse goitre (Goitre, nontoxic: diffuse (colloid); simple)" },
+    { code: "E04.1", title: "Nontoxic single thyroid nodule (Colloid nodule (cystic)(thyroid); Nontoxic uninodular goitre; Thyroid (cystic) nodule NOS)" },
+    { code: "E04.2", title: "Nontoxic multinodular goitre (Cystic goitre NOS; Multinodular (cystic) goitre NOS)" },
+    { code: "E04.8", title: "Other specified nontoxic goitre" },
+    { code: "E04.9", title: "Nontoxic goitre, unspecified (Goitre NOS; Nodular goitre (nontoxic) NOS)" }
+  ]},
+  { code: "E05", chapter: "Ch04", block: "E00-E07 Disorders of thyroid gland", title: "Thyrotoxicosis [hyperthyroidism]", excludes: ["chronic thyroiditis with transient thyrotoxicosis (E06.2)", "neonatal thyrotoxicosis (P72.1)"], subcodes: [
+    { code: "E05.0", title: "Thyrotoxicosis with diffuse goitre (Exophthalmic or toxic goitre NOS; Graves disease; Toxic diffuse goitre)" },
+    { code: "E05.1", title: "Thyrotoxicosis with toxic single thyroid nodule (Thyrotoxicosis with toxic uninodular goitre)" },
+    { code: "E05.2", title: "Thyrotoxicosis with toxic multinodular goitre (Toxic nodular goitre NOS)" },
+    { code: "E05.3", title: "Thyrotoxicosis from ectopic thyroid tissue" },
+    { code: "E05.4", title: "Thyrotoxicosis factitia" },
+    { code: "E05.5", title: "Thyroid crisis or storm" },
+    { code: "E05.8", title: "Other thyrotoxicosis (Overproduction of thyroid-stimulating hormone)" },
+    { code: "E05.9", title: "Thyrotoxicosis, unspecified (Hyperthyroidism NOS; Thyrotoxic heart disease† (I43.8*))" }
+  ]},
+  { code: "E06", chapter: "Ch04", block: "E00-E07 Disorders of thyroid gland", title: "Thyroiditis", excludes: ["postpartum thyroiditis (O90.5)"], subcodes: [
+    { code: "E06.0", title: "Acute thyroiditis (Abscess of thyroid; Thyroiditis: pyogenic; suppurative)" },
+    { code: "E06.1", title: "Subacute thyroiditis (Thyroiditis: de Quervain; giant-cell; granulomatous; nonsuppurative)" },
+    { code: "E06.2", title: "Chronic thyroiditis with transient thyrotoxicosis" },
+    { code: "E06.3", title: "Autoimmune thyroiditis (Hashimoto thyroiditis; Hashitoxicosis (transient); Lymphadenoid goitre; Lymphocytic thyroiditis; Struma lymphomatosa)" },
+    { code: "E06.4", title: "Drug-induced thyroiditis" },
+    { code: "E06.5", title: "Other chronic thyroiditis (Thyroiditis: chronic: NOS; fibrous; ligneous; Riedel)" },
+    { code: "E06.9", title: "Thyroiditis, unspecified" }
+  ]},
+  { code: "E07", chapter: "Ch04", block: "E00-E07 Disorders of thyroid gland", title: "Other disorders of thyroid", subcodes: [
+    { code: "E07.0", title: "Hypersecretion of calcitonin (C-cell hyperplasia of thyroid; Hypersecretion of thyrocalcitonin)" },
+    { code: "E07.1", title: "Dyshormogenetic goitre (Familial dyshormogenetic goitre; Pendred syndrome)" },
+    { code: "E07.8", title: "Other specified disorders of thyroid (Abnormality of thyroid-binding globulin; Haemorrhage of thyroid; Infarction of thyroid; Sick-euthyroid syndrome)" },
+    { code: "E07.9", title: "Disorder of thyroid, unspecified" }
+  ]},
 
       { code: "F10", chapter: "Ch05", block: "F10–F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of alcohol", subcodes: [{ code: "F10.2", title: "Dependence syndrome" }] },
       { code: "F20", chapter: "Ch05", block: "F20–F29 Schizophrenia, schizotypal and delusional disorders", title: "Schizophrenia", subcodes: [{ code: "F20.9", title: "Schizophrenia, unspecified" }] },
