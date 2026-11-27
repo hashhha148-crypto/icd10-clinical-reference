@@ -207,26 +207,41 @@
 
   <script>
     const ICD10_CHAPTERS = [
-      {
-        id: "Ch01",
-        code: "Chapter I",
-        range: "A00–B99",
-        title: "Certain infectious and parasitic diseases"
-      },
-      {
-        id: "Ch02",
-        code: "Chapter II",
-        range: "C00–D48",
-        title: "Neoplasms"
-      },
-      {
-        id: "Ch03",
-        code: "Chapter III",
-        range: "D50–D89",
-        title: "Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism"
-      }
+      { id: "Ch01", code: "Chapter I", range: "A00–B99", title: "Certain infectious and parasitic diseases" },
+      { id: "Ch02", code: "Chapter II", range: "C00–D48", title: "Neoplasms" },
+      { id: "Ch03", code: "Chapter III", range: "D50–D89", title: "Diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism" },
+      { id: "Ch04", code: "Chapter IV", range: "E00–E90", title: "Endocrine, nutritional and metabolic diseases" },
+      { id: "Ch05", code: "Chapter V", range: "F00–F99", title: "Mental and behavioural disorders" },
+      { id: "Ch06", code: "Chapter VI", range: "G00–G99", title: "Diseases of the nervous system" },
+      { id: "Ch07", code: "Chapter VII", range: "H00–H59", title: "Diseases of the eye and adnexa" },
+      { id: "Ch08", code: "Chapter VIII", range: "H60–H95", title: "Diseases of the ear and mastoid process" },
+      { id: "Ch09", code: "Chapter IX", range: "I00–I99", title: "Diseases of the circulatory system" },
+      { id: "Ch10", code: "Chapter X", range: "J00–J99", title: "Diseases of the respiratory system" },
+      { id: "Ch11", code: "Chapter XI", range: "K00–K93", title: "Diseases of the digestive system" },
+      { id: "Ch12", code: "Chapter XII", range: "L00–L99", title: "Diseases of the skin and subcutaneous tissue" },
+      { id: "Ch13", code: "Chapter XIII", range: "M00–M99", title: "Diseases of the musculoskeletal system and connective tissue" },
+      { id: "Ch14", code: "Chapter XIV", range: "N00–N99", title: "Diseases of the genitourinary system" },
+      { id: "Ch15", code: "Chapter XV", range: "O00–O99", title: "Pregnancy, childbirth and the puerperium" },
+      { id: "Ch16", code: "Chapter XVI", range: "P00–P96", title: "Certain conditions originating in the perinatal period" },
+      { id: "Ch17", code: "Chapter XVII", range: "Q00–Q99", title: "Congenital malformations, deformations and chromosomal abnormalities" },
+      { id: "Ch18", code: "Chapter XVIII", range: "R00–R99", title: "Symptoms, signs and abnormal clinical and laboratory findings, not elsewhere classified" },
+      { id: "Ch19", code: "Chapter XIX", range: "S00–T98", title: "Injury, poisoning and certain other consequences of external causes" },
+      { id: "Ch20", code: "Chapter XX", range: "V01–Y98", title: "External causes of morbidity and mortality" },
+      { id: "Ch21", code: "Chapter XXI", range: "Z00–Z99", title: "Factors influencing health status and contact with health services" },
+      { id: "Ch22", code: "Chapter XXII", range: "U00–U99", title: "Codes for special purposes" }
     ];
 
+    function populateChapterSelect() {
+      const select = document.getElementById("chapterFilter");
+      if (!select) return;
+      const options = [
+        '<option value="ALL">ทุกบท (Chapter I–XXII)</option>',
+        ...ICD10_CHAPTERS.map(
+          (ch) => `<option value="${escapeHtml(ch.id)}">${escapeHtml(ch.code)} (${escapeHtml(ch.range)}) — ${escapeHtml(ch.title)}</option>`
+        )
+      ];
+      select.innerHTML = options.join("");
+    }
     const ICD10_DATABASE = [
       {
         code: "A00",
