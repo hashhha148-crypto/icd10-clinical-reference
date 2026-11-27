@@ -6076,13 +6076,362 @@
     { code: "G99.2*", title: "Myelopathy in diseases classified elsewhere (Anterior spinal artery and vertebral artery compression syndromes (M47.0†); Myelopathy in: intervertebral disc disorders (M50.0†, M51.0†), neoplastic disease (C00-D48†), spondylosis (M47.-†))" },
     { code: "G99.8*", title: "Other specified disorders of nervous system in diseases classified elsewhere" }
   ]},
-      { code: "H10", chapter: "Ch07", block: "H10–H13 Disorders of conjunctiva", title: "Conjunctivitis", subcodes: [{ code: "H10.9", title: "Conjunctivitis, unspecified" }] },
-      { code: "H25", chapter: "Ch07", block: "H25–H28 Disorders of lens", title: "Senile cataract", subcodes: [{ code: "H25.9", title: "Senile cataract, unspecified" }] },
-      { code: "H40", chapter: "Ch07", block: "H40–H42 Glaucoma", title: "Glaucoma", subcodes: [{ code: "H40.9", title: "Glaucoma, unspecified" }] },
+      { code: "H00", chapter: "Ch07", block: "H00-H06 Disorders of eyelid, lacrimal system and orbit", title: "Hordeolum and chalazion", subcodes: [
+    { code: "H00.0", title: "Hordeolum and other deep inflammation of eyelid (Abscess of eyelid; External hordeolum; Stye)" },
+    { code: "H00.1", title: "Chalazion (Chalazion [meibomian] cyst)" }
+  ]},
+  { code: "H01", chapter: "Ch07", block: "H00-H06 Disorders of eyelid, lacrimal system and orbit", title: "Other inflammation of eyelid", subcodes: [
+    { code: "H01.0", title: "Blepharitis", excludes: ["blepharoconjunctivitis (H10.5)"] },
+    { code: "H01.1", title: "Noninfectious dermatoses of eyelid (Dermatitis of eyelid: allergic, contact, eczematous; Lupus erythematosus; Xeroderma)" },
+    { code: "H01.8", title: "Other specified inflammations of eyelid" },
+    { code: "H01.9", title: "Inflammation of eyelid, unspecified" }
+  ]},
+  { code: "H02", chapter: "Ch07", block: "H00-H06 Disorders of eyelid, lacrimal system and orbit", title: "Other disorders of eyelid", excludes: ["congenital malformations of eyelid (Q10.0-Q10.3)"], subcodes: [
+    { code: "H02.0", title: "Entropion and trichiasis of eyelid" },
+    { code: "H02.1", title: "Ectropion of eyelid" },
+    { code: "H02.2", title: "Lagophthalmos" },
+    { code: "H02.3", title: "Blepharochalasis (Pseudoptosis)" },
+    { code: "H02.4", title: "Blepharoptosis (Ptosis of eyelid)" },
+    { code: "H02.5", title: "Other disorders affecting eyelid function (Ankyloblepharon; Blepharophimosis; Lid retraction)" },
+    { code: "H02.6", title: "Xanthelasma of eyelid (Xanthoma of eyelid)" },
+    { code: "H02.7", title: "Other degenerative disorders of eyelid and periocular area (Chloasma; Madarosis; Vitiligo of eyelid)" },
+    { code: "H02.8", title: "Other specified disorders of eyelid (Hypertrichosis of eyelid; Retained foreign body in eyelid)" },
+    { code: "H02.9", title: "Disorder of eyelid, unspecified" }
+  ]},
+  { code: "H04", chapter: "Ch07", block: "H00-H06 Disorders of eyelid, lacrimal system and orbit", title: "Disorders of lacrimal system", excludes: ["congenital malformations of lacrimal system (Q10.4-Q10.6)"], subcodes: [
+    { code: "H04.0", title: "Dacryoadenitis (Chronic enlargement of lacrimal gland)" },
+    { code: "H04.1", title: "Other disorders of lacrimal gland (Dacryops; Dry eye syndrome; Lacrimal cyst; Lacrimal atrophy)" },
+    { code: "H04.2", title: "Epiphora (Excessive tearing NOS)" },
+    { code: "H04.3", title: "Acute and unspecified inflammation of lacrimal passages (Dacryocystitis (phlegmonous); Dacryopericystitis; Lacrimal canaliculitis)" },
+    { code: "H04.4", title: "Chronic inflammation of lacrimal passages (Chronic: dacryocystitis, lacrimal canaliculitis, lacrimal mucocele)" },
+    { code: "H04.5", title: "Stenosis and insufficiency of lacrimal passages (Dacryolith; Eversion of lacrimal punctum; Stenosis of: lacrimal canaliculi, lacrimal duct, lacrimal sac)" },
+    { code: "H04.6", title: "Other changes in lacrimal passages (Lacrimal fistula)" },
+    { code: "H04.8", title: "Other disorders of lacrimal system" },
+    { code: "H04.9", title: "Disorder of lacrimal system, unspecified" }
+  ]},
+  { code: "H05", chapter: "Ch07", block: "H00-H06 Disorders of eyelid, lacrimal system and orbit", title: "Disorders of orbit", excludes: ["congenital malformation of orbit (Q10.7)"], subcodes: [
+    { code: "H05.0", title: "Acute inflammation of orbit (Abscess of orbit; Cellulitis of orbit; Osteomyelitis of orbit; Periostitis of orbit)" },
+    { code: "H05.1", title: "Chronic inflammatory disorders of orbit (Granuloma of orbit)" },
+    { code: "H05.2", title: "Exophthalmic conditions (Haemorrhage of orbit; Oedema of orbit)" },
+    { code: "H05.3", title: "Deformity of orbit (Atrophy of orbit; Exostosis of orbit)" },
+    { code: "H05.4", title: "Enophthalmos" },
+    { code: "H05.5", title: "Retained foreign body following (penetrating) wound of orbit (Retrobulbar foreign body)" },
+    { code: "H05.8", title: "Other disorders of orbit (Cyst of orbit)" },
+    { code: "H05.9", title: "Disorder of orbit, unspecified" }
+  ]},
+  { code: "H06*", chapter: "Ch07", block: "H00-H06 Disorders of eyelid, lacrimal system and orbit", title: "Disorders of lacrimal system and orbit in diseases classified elsewhere", subcodes: [
+    { code: "H06.0*", title: "Disorders of lacrimal system in diseases classified elsewhere" },
+    { code: "H06.1*", title: "Parasitic infestation of orbit in diseases classified elsewhere (Hydatid infection of orbit (B67.-†); Myiasis of orbit (B87.2†))" },
+    { code: "H06.2*", title: "Dysthyroid exophthalmos (E05.-†) (Thyrotoxic exophthalmos)" },
+    { code: "H06.3*", title: "Other disorders of orbit in diseases classified elsewhere" }
+  ]},
 
-      { code: "H65", chapter: "Ch08", block: "H65–H75 Diseases of middle ear and mastoid", title: "Nonsuppurative otitis media", subcodes: [{ code: "H65.9", title: "Nonsuppurative otitis media, unspecified" }] },
-      { code: "H66", chapter: "Ch08", block: "H65–H75 Diseases of middle ear and mastoid", title: "Suppurative and unspecified otitis media", subcodes: [{ code: "H66.9", title: "Otitis media, unspecified" }] },
-      { code: "H91", chapter: "Ch08", block: "H90–H95 Other disorders of ear", title: "Other hearing loss", subcodes: [{ code: "H91.9", title: "Hearing loss, unspecified" }] },
+  { code: "H10", chapter: "Ch07", block: "H10-H13 Disorders of conjunctiva", title: "Conjunctivitis", excludes: ["keratoconjunctivitis (H16.2)"], subcodes: [
+    { code: "H10.0", title: "Mucopurulent conjunctivitis" },
+    { code: "H10.1", title: "Acute atopic conjunctivitis" },
+    { code: "H10.2", title: "Other acute conjunctivitis" },
+    { code: "H10.3", title: "Acute conjunctivitis, unspecified", excludes: ["ophthalmia neonatorum NOS (P39.1)"] },
+    { code: "H10.4", title: "Chronic conjunctivitis" },
+    { code: "H10.5", title: "Blepharoconjunctivitis" },
+    { code: "H10.8", title: "Other conjunctivitis" },
+    { code: "H10.9", title: "Conjunctivitis, unspecified" }
+  ]},
+  { code: "H11", chapter: "Ch07", block: "H10-H13 Disorders of conjunctiva", title: "Other disorders of conjunctiva", excludes: ["keratoconjunctivitis (H16.2)"], subcodes: [
+    { code: "H11.0", title: "Pterygium", excludes: ["pseudopterygium (H11.8)"] },
+    { code: "H11.1", title: "Conjunctival degenerations and deposits (Argyrosis [argyria]; Concretions; Pigmentation; Xerosis NOS)", excludes: ["xerosis in vitamin A deficiency (E50.0-E50.1, E50.7)"] },
+    { code: "H11.2", title: "Conjunctival scars (Symblepharon)" },
+    { code: "H11.3", title: "Conjunctival haemorrhage (Subconjunctival haemorrhage)" },
+    { code: "H11.4", title: "Other conjunctival vascular disorders and cysts (Conjunctival: aneurysm, cyst, hyperaemia, oedema)" },
+    { code: "H11.8", title: "Other specified disorders of conjunctiva (Pseudopterygium)" },
+    { code: "H11.9", title: "Disorder of conjunctiva, unspecified" }
+  ]},
+  { code: "H13*", chapter: "Ch07", block: "H10-H13 Disorders of conjunctiva", title: "Disorders of conjunctiva in diseases classified elsewhere", subcodes: [
+    { code: "H13.0*", title: "Filarial infestation of conjunctiva (B74.-†)" },
+    { code: "H13.1*", title: "Conjunctivitis in infectious and parasitic diseases classified elsewhere (Acanthamoebic keratoconjunctivitis (B60.1†); Adenoviral conjunctivitis (B30.1†); Chlamydial (A74.0†); Diphtheritic (A36.8†); Gonococcal (A54.3†); Haemorrhagic (acute)(enteroviral) (B30.3†); Herpesviral (B00.5†); Meningococcal (A39.8†); Newcastle (B30.8†); Zoster (B02.3†))" },
+    { code: "H13.2*", title: "Conjunctivitis in other diseases classified elsewhere" },
+    { code: "H13.3*", title: "Ocular pemphigoid (L12.1†)" },
+    { code: "H13.8*", title: "Other disorders of conjunctiva in diseases classified elsewhere" }
+  ]},
+
+  { code: "H15", chapter: "Ch07", block: "H15-H22 Disorders of sclera, cornea, iris and ciliary body", title: "Disorders of sclera", subcodes: [
+    { code: "H15.0", title: "Scleritis (Episcleritis; Sclerotenonitis)" },
+    { code: "H15.1", title: "Episcleritis" },
+    { code: "H15.8", title: "Other disorders of sclera (Equatorial staphyloma; Scleral ectasia)" },
+    { code: "H15.9", title: "Disorder of sclera, unspecified" }
+  ]},
+  { code: "H16", chapter: "Ch07", block: "H15-H22 Disorders of sclera, cornea, iris and ciliary body", title: "Keratitis", subcodes: [
+    { code: "H16.0", title: "Corneal ulcer (Ulcer of cornea: NOS, central, marginal, perforated, ring; Mooren ulcer)" },
+    { code: "H16.1", title: "Other superficial keratitis without conjunctivitis (Keratitis: areolar, filamentous, nummular, punctate superficial, striate)" },
+    { code: "H16.2", title: "Keratoconjunctivitis (Keratoconjunctivitis: NOS, exposure, neurotrophic, phlyctenular, sicca; Ophthalmia nodosa; Superficial keratitis with conjunctivitis)" },
+    { code: "H16.3", title: "Interstitial and deep keratitis" },
+    { code: "H16.4", title: "Corneal neovascularization (Pannus (corneal); Ghost vessels (corneal))" },
+    { code: "H16.8", title: "Other keratitis" },
+    { code: "H16.9", title: "Keratitis, unspecified" }
+  ]},
+  { code: "H17", chapter: "Ch07", block: "H15-H22 Disorders of sclera, cornea, iris and ciliary body", title: "Corneal scars and opacities", subcodes: [
+    { code: "H17.0", title: "Adherent leukoma" },
+    { code: "H17.1", title: "Other central corneal opacity" },
+    { code: "H17.8", title: "Other corneal scars and opacities" },
+    { code: "H17.9", title: "Corneal scar and opacity, unspecified" }
+  ]},
+  { code: "H18", chapter: "Ch07", block: "H15-H22 Disorders of sclera, cornea, iris and ciliary body", title: "Other disorders of cornea", subcodes: [
+    { code: "H18.0", title: "Corneal pigmentations and deposits (Haemosiderin deposits; Kayser-Fleischer ring; Krukenberg spindle)" },
+    { code: "H18.1", title: "Bullous keratopathy" },
+    { code: "H18.2", title: "Other corneal oedema" },
+    { code: "H18.3", title: "Changes in corneal membranes (Fold in Descemet membrane; Rupture in Descemet membrane)" },
+    { code: "H18.4", title: "Corneal degeneration (Arcus senilis; Band keratopathy)" },
+    { code: "H18.5", title: "Hereditary corneal dystrophies (Dystrophy: corneal epithelial, Fuchs, granular, lattice, macular)" },
+    { code: "H18.6", title: "Keratoconus" },
+    { code: "H18.7", title: "Other corneal deformities (Corneal: ectasia, staphyloma; Descemetocoele)" },
+    { code: "H18.8", title: "Other specified disorders of cornea (Anaesthesia of cornea; Hypoaesthesia of cornea; Recurrent erosion of cornea)" },
+    { code: "H18.9", title: "Disorder of cornea, unspecified" }
+  ]},
+  { code: "H19*", chapter: "Ch07", block: "H15-H22 Disorders of sclera, cornea, iris and ciliary body", title: "Disorders of sclera and cornea in diseases classified elsewhere", subcodes: [
+    { code: "H19.0*", title: "Scleritis and episcleritis in diseases classified elsewhere (Syphilitic episcleritis (A52.7†); Tuberculous episcleritis (A18.5†); Zoster scleritis (B02.3†))" },
+    { code: "H19.1*", title: "Herpesviral keratitis and keratoconjunctivitis (B00.5†) (Dendritic and disciform keratitis)" },
+    { code: "H19.2*", title: "Keratitis and keratoconjunctivitis in other infectious and parasitic diseases classified elsewhere (Measles keratitis and keratoconjunctivitis (B05.8†); Syphilitic interstitial keratitis (A50.3†); Tuberculous interstitial keratitis (A18.5†); Zoster keratitis and keratoconjunctivitis (B02.3†))" },
+    { code: "H19.3*", title: "Keratitis and keratoconjunctivitis in other diseases classified elsewhere (Keratoconjunctivitis sicca in Sjögren syndrome (M35.0†))" },
+    { code: "H19.8*", title: "Other disorders of sclera and cornea in diseases classified elsewhere" }
+  ]},
+  { code: "H20", chapter: "Ch07", block: "H15-H22 Disorders of sclera, cornea, iris and ciliary body", title: "Iridocyclitis", subcodes: [
+    { code: "H20.0", title: "Acute and subacute iridocyclitis (Anterior uveitis: acute, recurrent, subacute; Iritis: acute, recurrent, subacute)" },
+    { code: "H20.1", title: "Chronic iridocyclitis" },
+    { code: "H20.2", title: "Lens-induced iridocyclitis" },
+    { code: "H20.8", title: "Other iridocyclitis" },
+    { code: "H20.9", title: "Iridocyclitis, unspecified (Uveitis anterior NOS)" }
+  ]},
+  { code: "H21", chapter: "Ch07", block: "H15-H22 Disorders of sclera, cornea, iris and ciliary body", title: "Other disorders of iris and ciliary body", excludes: ["sympathetic uveitis (H44.1)"], subcodes: [
+    { code: "H21.0", title: "Hyphaema", excludes: ["traumatic hyphaema (S05.1)"] },
+    { code: "H21.1", title: "Other vascular disorders of iris and ciliary body (Neovascularization of iris or ciliary body; Rubeosis of iris)" },
+    { code: "H21.2", title: "Degeneration of iris and ciliary body (Atrophy of iris; Iridoschisis; Miotic pupillary cyst; Pigmentary iris degeneration; Translucency of iris)" },
+    { code: "H21.3", title: "Cyst of iris, ciliary body and anterior chamber", excludes: ["miotic pupillary cyst (H21.2)"] },
+    { code: "H21.4", title: "Pupillary membranes (Iris bombé; Pupillary seclusion)" },
+    { code: "H21.5", title: "Other adhesions and disruptions of iris and ciliary body (Goniosynechiae; Iridodialysis; Synechiae (iris): anterior, posterior)", excludes: ["corectopia (Q13.2)"] },
+    { code: "H21.8", title: "Other specified disorders of iris and ciliary body" },
+    { code: "H21.9", title: "Disorder of iris and ciliary body, unspecified" }
+  ]},
+  { code: "H22*", chapter: "Ch07", block: "H15-H22 Disorders of sclera, cornea, iris and ciliary body", title: "Disorders of iris and ciliary body in diseases classified elsewhere", subcodes: [
+    { code: "H22.0*", title: "Iridocyclitis in infectious and parasitic diseases classified elsewhere (Gonococcal iridocyclitis (A54.3†); Herpesviral (B00.5†); Secondary syphilitic (A51.4†); Tuberculous (A18.5†); Zoster (B02.3†))" },
+    { code: "H22.1*", title: "Iridocyclitis in other diseases classified elsewhere (Iridocyclitis in: ankylosing spondylitis (M45†), sarcoidosis (D86.8†))" },
+    { code: "H22.8*", title: "Other disorders of iris and ciliary body in diseases classified elsewhere" }
+  ]},
+
+  { code: "H25", chapter: "Ch07", block: "H25-H28 Disorders of lens", title: "Senile cataract", excludes: ["capsular glaucoma with pseudoexfoliation of lens (H40.1)"], subcodes: [
+    { code: "H25.0", title: "Senile incipient cataract (Cataract: senile coronary, senile cortical, senile punctate; Water clefts)" },
+    { code: "H25.1", title: "Senile nuclear cataract (Cataract brunescens; Nuclear sclerosis)" },
+    { code: "H25.2", title: "Senile cataract, morgagnian type (Senile hypermature cataract)" },
+    { code: "H25.8", title: "Other senile cataract (Combined forms of senile cataract)" },
+    { code: "H25.9", title: "Senile cataract, unspecified" }
+  ]},
+  { code: "H26", chapter: "Ch07", block: "H25-H28 Disorders of lens", title: "Other cataract", excludes: ["congenital cataract (Q12.0)"], subcodes: [
+    { code: "H26.0", title: "Infantile, juvenile and presenile cataract" },
+    { code: "H26.1", title: "Traumatic cataract", excludes: ["cataract from electrical injury (T75.0)", "cataract from radiation (H26.8)", "specified ocular injuries (S05.-)"] },
+    { code: "H26.2", title: "Complicated cataract (Cataract in chronic iridocyclitis; Cataract secondary to ocular disorders)" },
+    { code: "H26.3", title: "Drug-induced cataract" },
+    { code: "H26.4", title: "After-cataract (Secondary cataract; Soemmering ring)" },
+    { code: "H26.8", title: "Other specified cataract" },
+    { code: "H26.9", title: "Cataract, unspecified" }
+  ]},
+  { code: "H27", chapter: "Ch07", block: "H25-H28 Disorders of lens", title: "Other disorders of lens", excludes: ["congenital lens malformations (Q12.-); mechanical complications of intraocular lens (T85.2)"], subcodes: [
+    { code: "H27.0", title: "Aphakia" },
+    { code: "H27.1", title: "Dislocation of lens" },
+    { code: "H27.8", title: "Other specified disorders of lens" },
+    { code: "H27.9", title: "Disorder of lens, unspecified" }
+  ]},
+  { code: "H28*", chapter: "Ch07", block: "H25-H28 Disorders of lens", title: "Cataract and other disorders of lens in diseases classified elsewhere", subcodes: [
+    { code: "H28.0*", title: "Diabetic cataract (E10-E14† with common fourth character .3)" },
+    { code: "H28.1*", title: "Cataract in other endocrine, nutritional and metabolic diseases (Cataract in hypoparathyroidism (E20.-†); Myotonic cataract (G71.1†))" },
+    { code: "H28.2*", title: "Cataract in other diseases classified elsewhere (Myotonic cataract (G71.1†))" },
+    { code: "H28.8*", title: "Other disorders of lens in diseases classified elsewhere" }
+  ]},
+
+  { code: "H30", chapter: "Ch07", block: "H30-H36 Disorders of choroid and retina", title: "Chorioretinal inflammation", subcodes: [
+    { code: "H30.0", title: "Focal chorioretinal inflammation (Focal: chorioretinitis, choroiditis, retinitis, retinochoroiditis)" },
+    { code: "H30.1", title: "Disseminated chorioretinal inflammation (Disseminated: chorioretinitis, choroiditis, retinitis, retinochoroiditis)", excludes: ["exudative retinopathy (H35.0)"] },
+    { code: "H30.2", title: "Posterior cyclitis (Pars planitis)" },
+    { code: "H30.8", title: "Other chorioretinal inflammations (Harada disease)" },
+    { code: "H30.9", title: "Chorioretinal inflammation, unspecified (Chorioretinitis NOS; Choroiditis NOS; Retinitis NOS; Retinochoroiditis NOS)" }
+  ]},
+  { code: "H31", chapter: "Ch07", block: "H30-H36 Disorders of choroid and retina", title: "Other disorders of choroid", subcodes: [
+    { code: "H31.0", title: "Chorioretinal scars (Macular scars of posterior pole (postinflammatory)(post-traumatic); Solar retinopathy)" },
+    { code: "H31.1", title: "Choroidal degeneration (Atrophy of choroid; Sclerosis of choroid)" },
+    { code: "H31.2", title: "Hereditary choroidal dystrophy (Choroideremia; Dystrophy, choroidal (central areolar)(generalized)(peripapillary); Gyrate atrophy, choroid)" },
+    { code: "H31.3", title: "Choroidal haemorrhage and rupture (Choroidal haemorrhage: NOS, expulsive)" },
+    { code: "H31.4", title: "Choroidal detachment" },
+    { code: "H31.8", title: "Other specified disorders of choroid" },
+    { code: "H31.9", title: "Disorder of choroid, unspecified" }
+  ]},
+  { code: "H32*", chapter: "Ch07", block: "H30-H36 Disorders of choroid and retina", title: "Chorioretinal disorders in diseases classified elsewhere", subcodes: [
+    { code: "H32.0*", title: "Chorioretinal inflammation in infectious and parasitic diseases classified elsewhere (Chorioretinitis in: late syphilis (A52.7†), toxoplasmosis (B58.0†), tuberculosis (A18.5†))" },
+    { code: "H32.8*", title: "Other chorioretinal disorders in diseases classified elsewhere" }
+  ]},
+  { code: "H33", chapter: "Ch07", block: "H30-H36 Disorders of choroid and retina", title: "Retinal detachments and breaks", excludes: ["detachment of retinal pigment epithelium (H35.7)"], subcodes: [
+    { code: "H33.0", title: "Retinal detachment with retinal break (Rhegmatogenous retinal detachment)" },
+    { code: "H33.2", title: "Serous retinal detachment (Retinal detachment: NOS, without retinal break)", excludes: ["central serous chorioretinopathy (H35.7)"] },
+    { code: "H33.3", title: "Retinal breaks without detachment (Horseshoe tear of retina without detachment; Retinal break NOS; Round hole of retina without detachment)" },
+    { code: "H33.4", title: "Traction detachment of retina (Proliferative vitreoretinopathy with retinal detachment)" },
+    { code: "H33.5", title: "Other retinal detachments" }
+  ]},
+  { code: "H34", chapter: "Ch07", block: "H30-H36 Disorders of choroid and retina", title: "Retinal vascular occlusions", excludes: ["amaurosis fugax (G45.3)"], subcodes: [
+    { code: "H34.0", title: "Transient retinal artery occlusion" },
+    { code: "H34.1", title: "Central retinal artery occlusion" },
+    { code: "H34.2", title: "Other retinal artery occlusions (Branch retinal artery occlusion; Hollenhorst plaque; Microembolism of retinal artery; Retinal artery: embolism, occlusion, thrombosis)" },
+    { code: "H34.8", title: "Other retinal vascular occlusions (Central retinal vein occlusion; Tributary retinal vein occlusion)" },
+    { code: "H34.9", title: "Retinal vascular occlusion, unspecified" }
+  ]},
+  { code: "H35", chapter: "Ch07", block: "H30-H36 Disorders of choroid and retina", title: "Other retinal disorders", subcodes: [
+    { code: "H35.0", title: "Background retinopathy and retinal vascular changes (Changes in retinal vascular appearance; Coats retinopathy; Exudative retinopathy; Retinal: microaneurysms, neovascularization, perivasculitis, telangiectasia, varices, vasculitis)" },
+    { code: "H35.1", title: "Retinopathy of prematurity (Retrolental fibroplasia)" },
+    { code: "H35.2", title: "Other proliferative retinopathy (Proliferative vitreoretinopathy)", excludes: ["proliferative vitreoretinopathy with retinal detachment (H33.4)"] },
+    { code: "H35.3", title: "Degeneration of macula and posterior pole (Angioid streaks; Cystoid macular degeneration; Drusen (degenerative); Kuhnt-Junius degeneration; Senile macular degeneration (atrophic)(exudative))" },
+    { code: "H35.4", title: "Peripheral retinal degeneration (Degeneration, retina: lattice, microcystoid, palisade, paving stone, reticular)" },
+    { code: "H35.5", title: "Hereditary retinal dystrophy (Dystrophy: retinal (albipunctate, pigmentary, vitelliform), tapetoretinal, vitreoretinal; Retinitis pigmentosa; Stargardt disease)" },
+    { code: "H35.6", title: "Retinal haemorrhage" },
+    { code: "H35.7", title: "Separation of retinal layers (Central serous chorioretinopathy; Detachment of retinal pigment epithelium)" },
+    { code: "H35.8", title: "Other specified retinal disorders" },
+    { code: "H35.9", title: "Retinal disorder, unspecified" }
+  ]},
+  { code: "H36*", chapter: "Ch07", block: "H30-H36 Disorders of choroid and retina", title: "Retinal disorders in diseases classified elsewhere", subcodes: [
+    { code: "H36.0*", title: "Diabetic retinopathy (E10-E14† with common fourth character .3)" },
+    { code: "H36.8*", title: "Other retinal disorders in diseases classified elsewhere (Atherosclerotic retinopathy (I70.8†); Proliferative sickle-cell retinopathy (D57.-†); Renal retinopathy (I12.-†, N00-N07†, N18.-†))" }
+  ]},
+
+  { code: "H40", chapter: "Ch07", block: "H40-H42 Glaucoma", title: "Glaucoma", excludes: ["absolute glaucoma (H44.5); congenital glaucoma (Q15.0); traumatic glaucoma due to birth injury (P15.3)"], subcodes: [
+    { code: "H40.0", title: "Glaucoma suspect (Ocular hypertension)" },
+    { code: "H40.1", title: "Primary open-angle glaucoma (Glaucoma (primary)(residual stage): capsular with pseudoexfoliation of lens, chronic simple, low-tension, pigmentary)" },
+    { code: "H40.2", title: "Primary angle-closure glaucoma (Angle-closure glaucoma (primary)(residual stage): acute, chronic, intermittent)" },
+    { code: "H40.3", title: "Glaucoma secondary to eye trauma" },
+    { code: "H40.4", title: "Glaucoma secondary to eye inflammation" },
+    { code: "H40.5", title: "Glaucoma secondary to other eye disorders" },
+    { code: "H40.6", title: "Glaucoma secondary to drugs" },
+    { code: "H40.8", title: "Other glaucoma" },
+    { code: "H40.9", title: "Glaucoma, unspecified" }
+  ]},
+  { code: "H42*", chapter: "Ch07", block: "H40-H42 Glaucoma", title: "Glaucoma in diseases classified elsewhere", subcodes: [
+    { code: "H42.0*", title: "Glaucoma in endocrine, nutritional and metabolic diseases (Glaucoma in: amyloidosis (E85.-†), Lowe syndrome (E72.0†))" },
+    { code: "H42.8*", title: "Glaucoma in other diseases classified elsewhere (Glaucoma in onchocerciasis (B73†))" }
+  ]},
+
+  { code: "H43", chapter: "Ch07", block: "H43-H45 Disorders of vitreous body and globe", title: "Disorders of vitreous body", subcodes: [
+    { code: "H43.0", title: "Vitreous prolapse" },
+    { code: "H43.1", title: "Vitreous haemorrhage" },
+    { code: "H43.2", title: "Crystalline deposits in vitreous body" },
+    { code: "H43.3", title: "Other vitreous opacities (Vitreous floaters; Vitreous membranes and strands)" },
+    { code: "H43.8", title: "Other disorders of vitreous body (Vitreous: degeneration, detachment)", excludes: ["proliferative vitreoretinopathy with retinal detachment (H33.4)"] },
+    { code: "H43.9", title: "Disorder of vitreous body, unspecified" }
+  ]},
+  { code: "H44", chapter: "Ch07", block: "H43-H45 Disorders of vitreous body and globe", title: "Disorders of globe", excludes: ["congenital malformations of globe (Q11.-)"], subcodes: [
+    { code: "H44.0", title: "Purulent endophthalmitis (Panophthalmitis; Vitreous abscess)" },
+    { code: "H44.1", title: "Other endophthalmitis (Parasitic endophthalmitis NOS; Sympathetic uveitis)" },
+    { code: "H44.2", title: "Degenerative myopia (Malignant myopia)" },
+    { code: "H44.3", title: "Other degenerative disorders of globe (Chalcosis; Siderosis of eye)" },
+    { code: "H44.4", title: "Hypotony of eye (Atrophy of globe; Phthisis bulbi)" },
+    { code: "H44.5", title: "Degenerated conditions of globe (Absolute glaucoma; Blind hypertensive eye; Leucocoria)" },
+    { code: "H44.6", title: "Retained (old) intraocular foreign body, magnetic" },
+    { code: "H44.7", title: "Retained (old) intraocular foreign body, nonmagnetic" },
+    { code: "H44.8", title: "Other disorders of globe (Haemophthalmos; Luxation of globe)" },
+    { code: "H44.9", title: "Disorder of globe, unspecified" }
+  ]},
+  { code: "H45*", chapter: "Ch07", block: "H43-H45 Disorders of vitreous body and globe", title: "Disorders of vitreous body and globe in diseases classified elsewhere", subcodes: [
+    { code: "H45.0*", title: "Vitreous haemorrhage in diseases classified elsewhere" },
+    { code: "H45.1*", title: "Endophthalmitis in diseases classified elsewhere (Endophthalmitis in: cysticercosis (B69.1†), onchocerciasis (B73†), toxocariasis (B83.0†))" },
+    { code: "H45.8*", title: "Other disorders of vitreous body and globe in diseases classified elsewhere" }
+  ]},
+
+  { code: "H46", chapter: "Ch07", block: "H46-H48 Disorders of optic nerve and visual pathways", title: "Optic neuritis (Optic neuropathy, except ischaemic; Papillitis; Retrobulbar neuritis NOS)", excludes: ["ischaemic optic neuropathy (H47.0); neuromyelitis optica [Devic] (G36.0)"] },
+  { code: "H47", chapter: "Ch07", block: "H46-H48 Disorders of optic nerve and visual pathways", title: "Other disorders of optic nerve and visual pathways", subcodes: [
+    { code: "H47.0", title: "Disorders of optic nerve, not elsewhere classified (Compression of optic nerve; Haemorrhage in optic nerve sheath; Ischaemic optic neuropathy; Optic atrophy)" },
+    { code: "H47.1", title: "Papilloedema, unspecified" },
+    { code: "H47.2", title: "Optic atrophy (Temporal pallor of optic disc)" },
+    { code: "H47.3", title: "Other disorders of optic disc (Drusen of optic disc; Pseudopapilloedema)" },
+    { code: "H47.4", title: "Disorders of optic chiasm" },
+    { code: "H47.5", title: "Disorders of other visual pathways (Disorders of: optic radiation, optic tract)" },
+    { code: "H47.6", title: "Disorders of visual cortex (Cortical blindness; Visual cortex: ischaemia, infarction)" },
+    { code: "H47.7", title: "Disorder of visual pathways, unspecified" }
+  ]},
+  { code: "H48*", chapter: "Ch07", block: "H46-H48 Disorders of optic nerve and visual pathways", title: "Disorders of optic nerve and visual pathways in diseases classified elsewhere", subcodes: [
+    { code: "H48.0*", title: "Optic atrophy in diseases classified elsewhere (Optic atrophy in late syphilis (A52.1†))" },
+    { code: "H48.1*", title: "Retrobulbar neuritis in diseases classified elsewhere (Retrobulbar neuritis in: late syphilis (A52.1†), meningococcal infection (A39.8†), multiple sclerosis (G35†))" },
+    { code: "H48.8*", title: "Other disorders of optic nerve and visual pathways in diseases classified elsewhere" }
+  ]},
+
+  { code: "H49", chapter: "Ch07", block: "H49-H52 Disorders of ocular muscles, binocular movement, accommodation and refraction", title: "Paralytic strabismus", excludes: ["ophthalmoplegia: internuclear (H51.2); supranuclear progressive (G23.1)"], subcodes: [
+    { code: "H49.0", title: "Third [oculomotor] nerve palsy" },
+    { code: "H49.1", title: "Fourth [trochlear] nerve palsy" },
+    { code: "H49.2", title: "Sixth [abducent] nerve palsy" },
+    { code: "H49.3", title: "Total (external) ophthalmoplegia" },
+    { code: "H49.4", title: "Progressive external ophthalmoplegia" },
+    { code: "H49.8", title: "Other paralytic strabismus (Kearns-Sayre syndrome; External ophthalmoplegia NOS)" },
+    { code: "H49.9", title: "Paralytic strabismus, unspecified" }
+  ]},
+  { code: "H50", chapter: "Ch07", block: "H49-H52 Disorders of ocular muscles, binocular movement, accommodation and refraction", title: "Other strabismus", subcodes: [
+    { code: "H50.0", title: "Convergent concomitant strabismus (Esotropia (alternating)(monocular), except intermittent)" },
+    { code: "H50.1", title: "Divergent concomitant strabismus (Exotropia (alternating)(monocular), except intermittent)" },
+    { code: "H50.2", title: "Vertical strabismus (Hypertropia; Hypotropia)" },
+    { code: "H50.3", title: "Intermittent heterotropia (Intermittent: esotropia, exotropia (alternating)(monocular))" },
+    { code: "H50.4", title: "Other and unspecified heterotropia (Concomitant strabismus NOS; Cyclotropia; Microtropia; Monofixation syndrome)" },
+    { code: "H50.5", title: "Heterophoria (Alternating hyperphoria; Esophoria; Exophoria)" },
+    { code: "H50.6", title: "Mechanical strabismus (Brown sheath syndrome; Strabismus due to adhesions; Duane syndrome)" },
+    { code: "H50.8", title: "Other specified strabismus" },
+    { code: "H50.9", title: "Strabismus, unspecified" }
+  ]},
+  { code: "H51", chapter: "Ch07", block: "H49-H52 Disorders of ocular muscles, binocular movement, accommodation and refraction", title: "Other disorders of binocular movement", subcodes: [
+    { code: "H51.0", title: "Palsy of conjugate gaze" },
+    { code: "H51.1", title: "Convergence insufficiency and excess" },
+    { code: "H51.2", title: "Internuclear ophthalmoplegia" },
+    { code: "H51.8", title: "Other specified disorders of binocular movement" },
+    { code: "H51.9", title: "Disorder of binocular movement, unspecified" }
+  ]},
+  { code: "H52", chapter: "Ch07", block: "H49-H52 Disorders of ocular muscles, binocular movement, accommodation and refraction", title: "Disorders of refraction and accommodation", subcodes: [
+    { code: "H52.0", title: "Hypermetropia (Hyperopia)" },
+    { code: "H52.1", title: "Myopia" },
+    { code: "H52.2", title: "Astigmatism (Regular astigmatism; Irregular astigmatism)" },
+    { code: "H52.3", title: "Anisometropia and aniseikonia" },
+    { code: "H52.4", title: "Presbyopia" },
+    { code: "H52.5", title: "Disorders of accommodation (Internal ophthalmoplegia (complete)(total); Paresis of accommodation; Spasm of accommodation)" },
+    { code: "H52.6", title: "Other disorders of refraction" },
+    { code: "H52.7", title: "Disorder of refraction, unspecified" }
+  ]},
+
+  { code: "H53", chapter: "Ch07", block: "H53-H54 Visual disturbances and blindness", title: "Visual disturbances", subcodes: [
+    { code: "H53.0", title: "Amblyopia ex anopsia (Amblyopia: anisometropic, deprivation, strabismic)" },
+    { code: "H53.1", title: "Subjective visual disturbances (Asthenopia; Day blindness; Diplopia; Haeral haloes; Metamorphopsia; Photophobia; Scintillating scotoma; Sudden visual loss; Visual field defects)" },
+    { code: "H53.2", title: "Diplopia (Double vision)" },
+    { code: "H53.3", title: "Other disorders of binocular vision (Abnormal retinal correspondence; Fusion with defective stereopsis; Simultaneous perception without fusion; Suppression of binocular vision)" },
+    { code: "H53.4", title: "Visual field defects (Enlarged blind spot; Generalized constriction of visual field; Hemianopsia (heteronymous)(homonymous); Quadrant anopsia; Scotoma: arcuate, Bjerrum, central, ring)" },
+    { code: "H53.5", title: "Colour vision deficiencies (Achromatopsia; Acquired colour vision deficiency; Deuteranopia; Protanopia; Tritanopia)" },
+    { code: "H53.6", title: "Night blindness (Nyctalopia)" },
+    { code: "H53.8", title: "Other visual disturbances" },
+    { code: "H53.9", title: "Visual disturbance, unspecified" }
+  ]},
+  { code: "H54", chapter: "Ch07", block: "H53-H54 Visual disturbances and blindness", title: "Blindness and low vision", excludes: ["amaurosis fugax (G45.3)"], subcodes: [
+    { code: "H54.0", title: "Blindness, binocular (Visual impairment categories 3, 4, 5 in both eyes)" },
+    { code: "H54.1", title: "Blindness, monocular, vision other eye normal (Visual impairment categories 3, 4, 5 in one eye, categories 0, 1, 2 or unspecified in other eye)" },
+    { code: "H54.2", title: "Low vision, binocular (Visual impairment categories 1 and 2 in both eyes)" },
+    { code: "H54.3", title: "Unqualified visual loss, both eyes (Visual impairment category 9 in both eyes)" },
+    { code: "H54.4", title: "Blindness, monocular (Visual impairment categories 3, 4, 5 in one eye, category 9 in other eye)" },
+    { code: "H54.5", title: "Low vision, one eye (Visual impairment categories 1 and 2 in one eye, category 9 in other eye)" },
+    { code: "H54.6", title: "Unqualified visual loss, one eye (Visual impairment category 9 in one eye)" },
+    { code: "H54.7", title: "Unspecified visual loss (Visual impairment category 9 NOS)" }
+  ]},
+
+  { code: "H55", chapter: "Ch07", block: "H55-H59 Other disorders of eye and adnexa", title: "Nystagmus and other irregular eye movements (Nystagmus: NOS, congenital, deprivation, dissociated, latent)" },
+  { code: "H57", chapter: "Ch07", block: "H55-H59 Other disorders of eye and adnexa", title: "Other disorders of eye and adnexa", subcodes: [
+    { code: "H57.0", title: "Anomalies of pupillary function (Argyll Robertson pupil, syphilitic excluded (A52.1†); Pupillary: inequality, miotic, mydriatic, reflex abnormality, tonic)" },
+    { code: "H57.1", title: "Ocular pain" },
+    { code: "H57.8", title: "Other specified disorders of eye and adnexa" },
+    { code: "H57.9", title: "Disorder of eye and adnexa, unspecified" }
+  ]},
+  { code: "H58*", chapter: "Ch07", block: "H55-H59 Other disorders of eye and adnexa", title: "Other disorders of eye and adnexa in diseases classified elsewhere", subcodes: [
+    { code: "H58.0*", title: "Anomalies of pupillary function in diseases classified elsewhere (Argyll Robertson phenomenon or pupil, syphilitic (A52.1†))" },
+    { code: "H58.1*", title: "Visual disturbances in diseases classified elsewhere" },
+    { code: "H58.8*", title: "Other specified disorders of eye and adnexa in diseases classified elsewhere (Syphilitic oculopathy NEC (A50.3†, A51.4†, A52.7†))" }
+  ]},
+  { code: "H59", chapter: "Ch07", block: "H55-H59 Other disorders of eye and adnexa", title: "Postprocedural disorders of eye and adnexa, not elsewhere classified", excludes: ["mechanical complication of intraocular lens (T85.2); pseudophakia (Z96.1)"], subcodes: [
+    { code: "H59.0", title: "Keratopathy (bullous aphakic) following cataract surgery" },
+    { code: "H59.8", title: "Other postprocedural disorders of eye and adnexa" },
+    { code: "H59.9", title: "Postprocedural disorder of eye and adnexa, unspecified" }
+  ]},
 
       { code: "I10", chapter: "Ch09", block: "I10–I15 Hypertensive diseases", title: "Essential (primary) hypertension" },
       { code: "I20", chapter: "Ch09", block: "I20–I25 Ischaemic heart diseases", title: "Angina pectoris", subcodes: [{ code: "I20.9", title: "Angina pectoris, unspecified" }] },
