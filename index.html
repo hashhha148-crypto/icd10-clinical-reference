@@ -82,7 +82,6 @@
     <!-- Smart Clinical Search & AI Coder Card -->
     <section class="rounded-2xl bg-gradient-to-br from-[#0d2240] via-[#102a4e] to-[#13355e] text-white shadow-md border border-slate-800 overflow-hidden">
       <div class="p-5 sm:p-7 space-y-5">
-        <!-- Top Row of Dark Card -->
         <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-3">
           <div>
             <span class="inline-block text-[10px] font-bold tracking-widest uppercase px-2.5 py-1 rounded bg-white/10 text-sky-200 border border-white/15 mb-2">
@@ -97,7 +96,6 @@
           </p>
         </div>
 
-        <!-- Input Box -->
         <div>
           <label for="clinicalInput" class="block text-xs font-semibold text-sky-100 mb-2">
             ข้อมูลทางคลินิก / คำวินิจฉัยโรค / อาการแสดง (Diagnosis, Symptoms or Clinical Notes)
@@ -111,7 +109,6 @@
           ></textarea>
         </div>
 
-        <!-- Sample Case Chips -->
         <div class="flex flex-wrap items-center gap-2 text-xs">
           <span class="inline-flex items-center gap-1 text-sky-200/90 font-medium mr-1">
             <svg class="w-3.5 h-3.5 text-amber-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -142,7 +139,6 @@
           </button>
         </div>
 
-        <!-- Bottom Action Bar inside Dark Card -->
         <div class="pt-1 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div class="flex flex-wrap items-center gap-2.5">
             <button
@@ -208,9 +204,7 @@
 
           <div id="aiReasoningBox" class="mb-4 p-3.5 rounded-xl bg-white/10 border border-white/15 text-xs sm:text-sm text-sky-50 leading-relaxed"></div>
 
-          <!-- 4 Categories Required: รหัสโรคหลัก / โรคร่วม / โรคแทรก / สาเหตุอื่นๆ -->
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-slate-900">
-            <!-- 1. รหัสโรคหลัก -->
             <div class="rounded-xl bg-white border border-rose-200 p-4 shadow-sm">
               <div class="flex items-center justify-between mb-2.5">
                 <span class="text-xs font-extrabold text-rose-700 flex items-center gap-1.5">
@@ -222,7 +216,6 @@
               <div id="pdxList" class="space-y-2"></div>
             </div>
 
-            <!-- 2. โรคร่วม -->
             <div class="rounded-xl bg-white border border-blue-200 p-4 shadow-sm">
               <div class="flex items-center justify-between mb-2.5">
                 <span class="text-xs font-extrabold text-blue-700 flex items-center gap-1.5">
@@ -234,7 +227,6 @@
               <div id="sdxList" class="space-y-2"></div>
             </div>
 
-            <!-- 3. โรคแทรก -->
             <div class="rounded-xl bg-white border border-amber-200 p-4 shadow-sm">
               <div class="flex items-center justify-between mb-2.5">
                 <span class="text-xs font-extrabold text-amber-800 flex items-center gap-1.5">
@@ -246,7 +238,6 @@
               <div id="compList" class="space-y-2"></div>
             </div>
 
-            <!-- 4. สาเหตุอื่นๆ -->
             <div class="rounded-xl bg-white border border-purple-200 p-4 shadow-sm">
               <div class="flex items-center justify-between mb-2.5">
                 <span class="text-xs font-extrabold text-purple-800 flex items-center gap-1.5">
@@ -262,7 +253,7 @@
       </div>
     </section>
 
-    <!-- Tabular List Section (Keep layout & ability to select code ranges) -->
+    <!-- Tabular List Section -->
     <section class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
       <div class="px-5 py-4 border-b border-slate-200 bg-slate-50/70 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div class="flex flex-wrap items-center gap-2.5">
@@ -288,7 +279,6 @@
         </div>
       </div>
 
-      <!-- Range / Chapter & Search Filter Bar -->
       <div class="px-5 py-3 bg-white border-b border-slate-200 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
         <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2 flex-1">
           <select
@@ -316,10 +306,7 @@
         <span id="tabularResultMeta" class="text-xs text-slate-500 font-mono-code"></span>
       </div>
 
-      <!-- Tabular List Items -->
-      <div id="tabularListContainer" class="divide-y divide-slate-200 max-h-[680px] overflow-y-auto">
-        <!-- Populated by JS -->
-      </div>
+      <div id="tabularListContainer" class="divide-y divide-slate-200 max-h-[680px] overflow-y-auto"></div>
     </section>
 
   </main>
@@ -335,9 +322,6 @@
   </div>
 
   <script>
-    // =========================================================================
-    // 1. ICD-10 CHAPTER DEFINITIONS (CHAPTER I - XXII)
-    // =========================================================================
     const ICD10_CHAPTERS = [
       { id: "Ch01", code: "Chapter I", range: "A00–B99", title: "Certain infectious and parasitic diseases" },
       { id: "Ch02", code: "Chapter II", range: "C00–D48", title: "Neoplasms" },
@@ -363,11 +347,8 @@
       { id: "Ch22", code: "Chapter XXII", range: "U00–U99", title: "Codes for special purposes" }
     ];
 
-    // =========================================================================
-    // 2. ICD-10 TABULAR DATABASE
-    // =========================================================================
     const ICD10_DATABASE = [
-      // CHAPTER I (A00 - B99)
+      // Intestinal infectious diseases (A00-A09)
       {
         code: "A00",
         chapter: "Ch01",
@@ -398,7 +379,7 @@
         chapter: "Ch01",
         block: "A00–A09 Intestinal infectious diseases",
         title: "Other Salmonella infections",
-        includes: ["Infection or foodborne intoxication due to any Salmonella species other than S. typhi and S. paratyphi"],
+        includes: ["Incl.: infection or foodborne intoxication due to any Salmonella species other than S. typhi and S. paratyphi"],
         subcodes: [
           { code: "A02.0", title: "Salmonella enteritis (Salmonellosis)" },
           { code: "A02.1", title: "Salmonella sepsis" },
@@ -408,26 +389,462 @@
         ]
       },
       {
+        code: "A03",
+        chapter: "Ch01",
+        block: "A00–A09 Intestinal infectious diseases",
+        title: "Shigellosis",
+        subcodes: [
+          { code: "A03.0", title: "Shigellosis due to Shigella dysenteriae (Group A shigellosis [Shiga-Kruse dysentery])" },
+          { code: "A03.1", title: "Shigellosis due to Shigella flexneri (Group B shigellosis)" },
+          { code: "A03.2", title: "Shigellosis due to Shigella boydii (Group C shigellosis)" },
+          { code: "A03.3", title: "Shigellosis due to Shigella sonnei (Group D shigellosis)" },
+          { code: "A03.8", title: "Other shigellosis" },
+          { code: "A03.9", title: "Shigellosis, unspecified (Bacillary dysentery NOS)" }
+        ]
+      },
+      {
+        code: "A04",
+        chapter: "Ch01",
+        block: "A00–A09 Intestinal infectious diseases",
+        title: "Other bacterial intestinal infections",
+        excludes: ["foodborne intoxications elsewhere classified", "tuberculous enteritis (A18.3)"],
+        subcodes: [
+          { code: "A04.0", title: "Enteropathogenic Escherichia coli infection" },
+          { code: "A04.1", title: "Enterotoxigenic Escherichia coli infection" },
+          { code: "A04.2", title: "Enteroinvasive Escherichia coli infection" },
+          { code: "A04.3", title: "Enterohaemorrhagic Escherichia coli infection" },
+          { code: "A04.4", title: "Other intestinal Escherichia coli infections (Escherichia coli enteritis NOS)" },
+          { code: "A04.5", title: "Campylobacter enteritis" },
+          { code: "A04.6", title: "Enteritis due to Yersinia enterocolitica — Excl.: extraintestinal yersiniosis (A28.2)" },
+          { code: "A04.7", title: "Enterocolitis due to Clostridium difficile (Foodborne intoxication by Clostridium difficile; Pseudomembranous colitis)" },
+          { code: "A04.8", title: "Other specified bacterial intestinal infections" },
+          { code: "A04.9", title: "Bacterial intestinal infection, unspecified (Bacterial enteritis NOS)" }
+        ]
+      },
+      {
+        code: "A05",
+        chapter: "Ch01",
+        block: "A00–A09 Intestinal infectious diseases",
+        title: "Other bacterial foodborne intoxications, not elsewhere classified",
+        excludes: [
+          "Clostridium difficile foodborne intoxication and infection (A04.7)",
+          "Escherichia coli infection (A04.0–A04.4)",
+          "listeriosis (A32.-)",
+          "Salmonella foodborne intoxication and infection (A02.-)",
+          "toxic effect of noxious foodstuffs (T61–T62)"
+        ],
+        subcodes: [
+          { code: "A05.0", title: "Foodborne staphylococcal intoxication" },
+          { code: "A05.1", title: "Botulism (Classical foodborne intoxication due to Clostridium botulinum)" },
+          { code: "A05.2", title: "Foodborne Clostridium perfringens [Clostridium welchii] intoxication (Enteritis necroticans; Pig-bel)" },
+          { code: "A05.3", title: "Foodborne Vibrio parahaemolyticus intoxication" },
+          { code: "A05.4", title: "Foodborne Bacillus cereus intoxication" },
+          { code: "A05.8", title: "Other specified bacterial foodborne intoxications" },
+          { code: "A05.9", title: "Bacterial foodborne intoxication, unspecified" }
+        ]
+      },
+      {
+        code: "A06",
+        chapter: "Ch01",
+        block: "A00–A09 Intestinal infectious diseases",
+        title: "Amoebiasis",
+        includes: ["infection due to Entamoeba histolytica"],
+        excludes: ["other protozoal intestinal diseases (A07.-)"],
+        subcodes: [
+          { code: "A06.0", title: "Acute amoebic dysentery (Acute amoebiasis; Intestinal amoebiasis NOS)" },
+          { code: "A06.1", title: "Chronic intestinal amoebiasis" },
+          { code: "A06.2", title: "Amoebic nondysenteric colitis" },
+          { code: "A06.3", title: "Amoeboma of intestine (Amoeboma NOS)" },
+          { code: "A06.4†", title: "Amoebic liver abscess (K77.0*) (Hepatic amoebiasis)", pairCode: "K77.0*" },
+          { code: "A06.5†", title: "Amoebic lung abscess (J99.8*) (Amoebic abscess of lung (and liver))", pairCode: "J99.8*" },
+          { code: "A06.6†", title: "Amoebic brain abscess (G07*) (Amoebic abscess of brain (and liver)(and lung))", pairCode: "G07*" },
+          { code: "A06.7", title: "Cutaneous amoebiasis" },
+          { code: "A06.8", title: "Amoebic infection of other sites (Amoebic: appendicitis; balanitis† (N51.2*))", pairCode: "N51.2*" },
+          { code: "A06.9", title: "Amoebiasis, unspecified" }
+        ]
+      },
+      {
+        code: "A07",
+        chapter: "Ch01",
+        block: "A00–A09 Intestinal infectious diseases",
+        title: "Other protozoal intestinal diseases",
+        subcodes: [
+          { code: "A07.0", title: "Balantidiasis (Balantidial dysentery)" },
+          { code: "A07.1", title: "Giardiasis [lambliasis]" },
+          { code: "A07.2", title: "Cryptosporidiosis" },
+          { code: "A07.3", title: "Isosporiasis (Infection due to Isospora belli and Isospora hominis; Intestinal coccidiosis; Isosporosis)" },
+          { code: "A07.8", title: "Other specified protozoal intestinal diseases (Intestinal trichomoniasis; Sarcocystosis; Sarcosporidiosis)" },
+          { code: "A07.9", title: "Protozoal intestinal disease, unspecified (Flagellate diarrhoea; Protozoal: colitis, diarrhoea, dysentery)" }
+        ]
+      },
+      {
+        code: "A08",
+        chapter: "Ch01",
+        block: "A00–A09 Intestinal infectious diseases",
+        title: "Viral and other specified intestinal infections",
+        excludes: ["influenza with involvement of gastrointestinal tract (J09, J10.8, J11.8)"],
+        subcodes: [
+          { code: "A08.0", title: "Rotaviral enteritis" },
+          { code: "A08.1", title: "Acute gastroenteropathy due to Norwalk agent (Small round structured virus enteritis)" },
+          { code: "A08.2", title: "Adenoviral enteritis" },
+          { code: "A08.3", title: "Other viral enteritis" },
+          { code: "A08.4", title: "Viral intestinal infection, unspecified (Viral: enteritis NOS, gastroenteritis NOS, gastroenteropathy NOS)" },
+          { code: "A08.5", title: "Other specified intestinal infections" }
+        ]
+      },
+      {
         code: "A09",
         chapter: "Ch01",
         block: "A00–A09 Intestinal infectious diseases",
         title: "Other gastroenteritis and colitis of infectious and unspecified origin",
-        includes: ["Catarrh, enteric or intestinal", "Diarrhoea: acute bloody, acute watery, dysenteric, epidemic"],
-        excludes: ["Due to bacterial, protozoal, viral and other specified infectious agents (A00–A08)", "Noninfective diarrhoea (K52.9)"],
+        excludes: [
+          "due to bacterial, protozoal, viral and other specified infectious agents (A00–A08)",
+          "noninfective (see noninfectious) diarrhoea (K52.9)",
+          "neonatal (P78.3)"
+        ],
         subcodes: [
-          { code: "A09.0", title: "Other and unspecified gastroenteritis and colitis of infectious origin" },
-          { code: "A09.9", title: "Gastroenteritis and colitis of unspecified origin" }
+          { code: "A09.0", title: "Other and unspecified gastroenteritis and colitis of infectious origin (Catarrh, enteric or intestinal; Diarrhoea (acute bloody, acute haemorrhagic, acute watery, dysenteric, epidemic); Infectious or septic: colitis, enteritis, gastroenteritis (NOS, haemorrhagic); Infectious diarrhoea NOS)" },
+          { code: "A09.9", title: "Gastroenteritis and colitis of unspecified origin — Incl.: Neonatal diarrhoea NOS" }
         ]
       },
       {
-        code: "A17",
+        code: "A15",
+        chapter: "Ch01",
+        block: "A15–A19 Tuberculosis",
+        title: "Respiratory tuberculosis, bacteriologically and histologically confirmed",
+        includes: ["Tuberculosis (A15–A19) — infections due to Mycobacterium tuberculosis and Mycobacterium bovis"],
+        excludes: [
+          "congenital tuberculosis (P37.0)",
+          "HIV disease resulting in tuberculosis (B20.0)",
+          "pneumoconiosis associated with tuberculosis (J65)",
+          "sequelae of tuberculosis (B90.-)",
+          "silicotuberculosis (J65)"
+        ],
+        subcodes: [
+          { code: "A15.0", title: "Tuberculosis of lung, confirmed by sputum microscopy with or without culture (Tuberculous: bronchiectasis, fibrosis of lung, pneumonia, pneumothorax (confirmed by sputum microscopy with or without culture))" },
+          { code: "A15.1", title: "Tuberculosis of lung, confirmed by culture only (Conditions listed in A15.0, confirmed by culture only)" },
+          { code: "A15.2", title: "Tuberculosis of lung, confirmed histologically (Conditions listed in A15.0, confirmed histologically)" },
+          { code: "A15.3", title: "Tuberculosis of lung, confirmed by unspecified means (Conditions listed in A15.0, confirmed but unspecified whether bacteriologically or histologically)" },
+          { code: "A15.4", title: "Tuberculosis of intrathoracic lymph nodes, confirmed bacteriologically and histologically (Tuberculosis of lymph nodes: hilar, mediastinal, tracheobronchial | Excl.: specified as primary (A15.7))" },
+          { code: "A15.5", title: "Tuberculosis of larynx, trachea and bronchus, confirmed bacteriologically and histologically (Tuberculosis of: bronchus, glottis, larynx, trachea)" },
+          { code: "A15.6", title: "Tuberculous pleurisy, confirmed bacteriologically and histologically (Tuberculosis of pleura; Tuberculous empyema | Excl.: in primary respiratory tuberculosis (A15.7))" },
+          { code: "A15.7", title: "Primary respiratory tuberculosis, confirmed bacteriologically and histologically" },
+          { code: "A15.8", title: "Other respiratory tuberculosis, confirmed bacteriologically and histologically (Mediastinal tuberculosis; Nasopharyngeal tuberculosis; Tuberculosis of: nose, sinus [any nasal])" },
+          { code: "A15.9", title: "Respiratory tuberculosis unspecified, confirmed bacteriologically and histologically" }
+        ]
+      },
+      {
+        code: "A16",
+        chapter: "Ch01",
+        block: "A15–A19 Tuberculosis",
+        title: "Respiratory tuberculosis, not confirmed bacteriologically or histologically",
+        subcodes: [
+          { code: "A16.0", title: "Tuberculosis of lung, bacteriologically and histologically negative (Tuberculous: bronchiectasis, fibrosis of lung, pneumonia, pneumothorax (bacteriologically and histologically))" },
+          { code: "A16.1", title: "Tuberculosis of lung, bacteriologically and histological examination not done (Conditions listed in A16.0, bacteriological and histological examination not done)" },
+          { code: "A16.2", title: "Tuberculosis of lung, without mention of bacteriological or histological confirmation (Tuberculosis of lung NOS; Tuberculous: bronchiectasis, fibrosis of lung, pneumonia, pneumothorax (NOS))" },
+          { code: "A16.3", title: "Tuberculosis of intrathoracic lymph nodes, without mention of bacteriological or histological confirmation (Tuberculosis of lymph nodes: hilar, intrathoracic, mediastinal, tracheobronchial (without mention of bacteriological or histological confirmation) | Excl.: when specified as primary (A16.7))" },
+          { code: "A16.4", title: "Tuberculosis of larynx, trachea and bronchus, without mention of bacteriological or histological confirmation (Tuberculosis of: bronchus, glottis, larynx, trachea (without mention of bacteriological or histological confirmation))" },
+          { code: "A16.5", title: "Tuberculous pleurisy, without mention of bacteriological or histological confirmation (Tuberculosis of pleura; Tuberculous: empyema, pleurisy (without mention of bacteriological or histological confirmation) | Excl.: in primary respiratory tuberculosis (A16.7))" },
+          { code: "A16.7", title: "Primary respiratory tuberculosis without mention of bacteriological or histological confirmation (Primary: respiratory tuberculosis NOS, tuberculous complex)" },
+          { code: "A16.8", title: "Other respiratory tuberculosis, without mention of bacteriological or histological confirmation (Mediastinal tuberculosis; Nasopharyngeal tuberculosis; Tuberculosis of: nose, sinus [any nasal] (without mention of bacteriological or histological confirmation))" },
+          { code: "A16.9", title: "Respiratory tuberculosis unspecified, without mention of bacteriological or histological confirmation (Respiratory tuberculosis NOS; Tuberculosis NOS)" }
+        ]
+      },
+      {
+        code: "A17†",
         chapter: "Ch01",
         block: "A15–A19 Tuberculosis",
         title: "Tuberculosis of nervous system",
         dagger: true,
         subcodes: [
-          { code: "A17.0†", title: "Tuberculous meningitis (G01*)", pairCode: "G01*" },
-          { code: "A17.1†", title: "Meningeal tuberculoma (G07*)", pairCode: "G07*" }
+          { code: "A17.0†", title: "Tuberculous meningitis (G01*) (Tuberculosis of meninges (cerebral)(spinal); Tuberculous leptomeningitis)", pairCode: "G01*" },
+          { code: "A17.1†", title: "Meningeal tuberculoma (G07*) (Tuberculoma of meninges)", pairCode: "G07*" },
+          { code: "A17.8†", title: "Other tuberculosis of nervous system (Tuberculoma / Tuberculosis of: brain (G07*), spinal cord (G07*); Tuberculous: abscess of brain (G07*), meningoencephalitis (G05.0*), myelitis (G05.0*), polyneuropathy (G63.0*))", pairCode: "G07*" },
+          { code: "A17.9†", title: "Tuberculosis of nervous system, unspecified (G99.8*)", pairCode: "G99.8*" }
+        ]
+      },
+      {
+        code: "A18",
+        chapter: "Ch01",
+        block: "A15–A19 Tuberculosis",
+        title: "Tuberculosis of other organs",
+        subcodes: [
+          { code: "A18.0†", title: "Tuberculosis of bones and joints (Tuberculosis of: hip (M01.1*), knee (M01.1*), vertebral column (M49.0*); Tuberculous: arthritis (M01.1*), mastoiditis (H75.0*), necrosis of bone (M90.0*), osteitis (M90.0*), osteomyelitis (M90.0*), synovitis (M68.0*), tenosynovitis (M68.0*))", pairCode: "M01.1*" },
+          { code: "A18.1", title: "Tuberculosis of genitourinary system (Tuberculosis of: bladder† (N33.0*), cervix† (N74.0*), kidney† (N29.1*), male genital organs† (N51.-*), ureter† (N29.1*); Tuberculous female pelvic inflammatory disease† (N74.1*))", pairCode: "N33.0*" },
+          { code: "A18.2", title: "Tuberculous peripheral lymphadenopathy (Tuberculous adenitis | Excl.: tuberculosis of lymph nodes: intrathoracic (A15.4, A16.3), mesenteric and retroperitoneal (A18.3); tuberculous tracheobronchial adenopathy (A15.4, A16.3))" },
+          { code: "A18.3", title: "Tuberculosis of intestines, peritoneum and mesenteric glands (Tuberculosis (of): anus and rectum† (K93.0*), intestine (large)(small)† (K93.0*), retroperitoneal (lymph nodes); Tuberculous: ascites, enteritis† (K93.0*), peritonitis† (K67.3*))", pairCode: "K93.0*" },
+          { code: "A18.4", title: "Tuberculosis of skin and subcutaneous tissue (Erythema induratum, tuberculous; Lupus: exedens, vulgaris (NOS, of eyelid† H03.1*); Scrofuloderma | Excl.: lupus erythematosus (L93.-), systemic (M32.-))" },
+          { code: "A18.5", title: "Tuberculosis of eye (Tuberculous: chorioretinitis† (H32.0*), episcleritis† (H19.0*), interstitial keratitis† (H19.2*), iridocyclitis† (H22.0*), keratoconjunctivitis (interstitial)(phlyctenular)† (H19.2*) | Excl.: lupus vulgaris of eyelid (A18.4))", pairCode: "H32.0*" },
+          { code: "A18.6", title: "Tuberculosis of ear (Tuberculous otitis media† (H67.0*) | Excl.: tuberculous mastoiditis (A18.0†))", pairCode: "H67.0*" },
+          { code: "A18.7†", title: "Tuberculosis of adrenal glands (E35.1*) (Addison disease, tuberculous)", pairCode: "E35.1*" },
+          { code: "A18.8", title: "Tuberculosis of other specified organs (Tuberculosis of: endocardium† (I39.8*), myocardium† (I41.0*), oesophagus† (K23.0*), pericardium† (I32.0*), thyroid gland† (E35.0*); Tuberculous cerebral arteritis† (I68.1*))", pairCode: "I39.8*" }
+        ]
+      },
+      {
+        code: "A19",
+        chapter: "Ch01",
+        block: "A15–A19 Tuberculosis",
+        title: "Miliary tuberculosis",
+        includes: ["tuberculosis: disseminated, generalized; tuberculous polyserositis"],
+        subcodes: [
+          { code: "A19.0", title: "Acute miliary tuberculosis of a single specified site" },
+          { code: "A19.1", title: "Acute miliary tuberculosis of multiple sites" },
+          { code: "A19.2", title: "Acute miliary tuberculosis, unspecified" },
+          { code: "A19.8", title: "Other miliary tuberculosis" },
+          { code: "A19.9", title: "Miliary tuberculosis, unspecified" }
+        ]
+      },
+      {
+        code: "A20",
+        chapter: "Ch01",
+        block: "A20–A28 Certain zoonotic bacterial diseases",
+        title: "Plague",
+        includes: ["infection due to Yersinia pestis"],
+        subcodes: [
+          { code: "A20.0", title: "Bubonic plague" },
+          { code: "A20.1", title: "Cellulocutaneous plague" },
+          { code: "A20.2", title: "Pneumonic plague" },
+          { code: "A20.3", title: "Plague meningitis" },
+          { code: "A20.7", title: "Septicaemic plague" },
+          { code: "A20.8", title: "Other forms of plague (Abortive plague; Asymptomatic plague; Pestis minor)" },
+          { code: "A20.9", title: "Plague, unspecified" }
+        ]
+      },
+      {
+        code: "A21",
+        chapter: "Ch01",
+        block: "A20–A28 Certain zoonotic bacterial diseases",
+        title: "Tularaemia",
+        includes: ["deer-fly fever; infection due to Francisella tularensis; rabbit fever"],
+        subcodes: [
+          { code: "A21.0", title: "Ulceroglandular tularaemia" },
+          { code: "A21.1", title: "Oculoglandular tularaemia (Ophthalmic tularaemia)" },
+          { code: "A21.2", title: "Pulmonary tularaemia" },
+          { code: "A21.3", title: "Gastrointestinal tularaemia (Abdominal tularaemia)" },
+          { code: "A21.7", title: "Generalized tularaemia" },
+          { code: "A21.8", title: "Other forms of tularaemia" },
+          { code: "A21.9", title: "Tularaemia, unspecified" }
+        ]
+      },
+      {
+        code: "A22",
+        chapter: "Ch01",
+        block: "A20–A28 Certain zoonotic bacterial diseases",
+        title: "Anthrax",
+        includes: ["infection due to Bacillus anthracis"],
+        subcodes: [
+          { code: "A22.0", title: "Cutaneous anthrax (Malignant: carbuncle, pustule)" },
+          { code: "A22.1", title: "Pulmonary anthrax (Inhalation anthrax; Ragpicker disease; Woolsorter disease)" },
+          { code: "A22.2", title: "Gastrointestinal anthrax" },
+          { code: "A22.7", title: "Anthrax septicaemia" },
+          { code: "A22.8", title: "Other forms of anthrax (Anthrax meningitis† (G01*))", pairCode: "G01*" },
+          { code: "A22.9", title: "Anthrax, unspecified" }
+        ]
+      },
+      {
+        code: "A23",
+        chapter: "Ch01",
+        block: "A20–A28 Certain zoonotic bacterial diseases",
+        title: "Brucellosis",
+        includes: ["fever: Malta, Mediterranean, undulant"],
+        subcodes: [
+          { code: "A23.0", title: "Brucellosis due to Brucella melitensis" },
+          { code: "A23.1", title: "Brucellosis due to Brucella abortus" },
+          { code: "A23.2", title: "Brucellosis due to Brucella suis" },
+          { code: "A23.3", title: "Brucellosis due to Brucella canis" },
+          { code: "A23.8", title: "Other brucellosis" },
+          { code: "A23.9", title: "Brucellosis, unspecified" }
+        ]
+      },
+      {
+        code: "A24",
+        chapter: "Ch01",
+        block: "A20–A28 Certain zoonotic bacterial diseases",
+        title: "Glanders and melioidosis",
+        subcodes: [
+          { code: "A24.0", title: "Glanders (Infection due to Burkholderia mallei; Infection due to Pseudomonas mallei; Malleus)" },
+          { code: "A24.1", title: "Acute and fulminating melioidosis (Melioidosis: pneumonia, septicaemia)" },
+          { code: "A24.2", title: "Subacute and chronic melioidosis" },
+          { code: "A24.3", title: "Other melioidosis" },
+          { code: "A24.4", title: "Melioidosis, unspecified (Infection due to Burkholderia pseudomallei NOS; Infection due to Pseudomonas pseudomallei NOS; Whitmore disease)" }
+        ]
+      },
+      {
+        code: "A25",
+        chapter: "Ch01",
+        block: "A20–A28 Certain zoonotic bacterial diseases",
+        title: "Rat-bite fevers",
+        subcodes: [
+          { code: "A25.0", title: "Spirillosis (Sodoku)" },
+          { code: "A25.1", title: "Streptobacillosis (Epidemic arthritic erythema; Haverhill fever; Streptobacillary rat-bite fever)" },
+          { code: "A25.9", title: "Rat-bite fever, unspecified" }
+        ]
+      },
+      {
+        code: "A26",
+        chapter: "Ch01",
+        block: "A20–A28 Certain zoonotic bacterial diseases",
+        title: "Erysipeloid",
+        subcodes: [
+          { code: "A26.0", title: "Cutaneous erysipeloid (Erythema migrans)" },
+          { code: "A26.7", title: "Erysipelothrix septicaemia" },
+          { code: "A26.8", title: "Other forms of erysipeloid" },
+          { code: "A26.9", title: "Erysipeloid, unspecified" }
+        ]
+      },
+      {
+        code: "A27",
+        chapter: "Ch01",
+        block: "A20–A28 Certain zoonotic bacterial diseases",
+        title: "Leptospirosis",
+        subcodes: [
+          { code: "A27.0", title: "Leptospirosis icterohaemorrhagica (Leptospirosis due to Leptospira interrogans serovar icterohaemorrhagiae)" },
+          { code: "A27.8", title: "Other forms of leptospirosis" },
+          { code: "A27.9", title: "Leptospirosis, unspecified" }
+        ]
+      },
+      {
+        code: "A28",
+        chapter: "Ch01",
+        block: "A20–A28 Certain zoonotic bacterial diseases",
+        title: "Other zoonotic bacterial diseases, not elsewhere classified",
+        subcodes: [
+          { code: "A28.0", title: "Pasteurellosis" },
+          { code: "A28.1", title: "Cat-scratch disease (Cat-scratch fever)" },
+          { code: "A28.2", title: "Extraintestinal yersiniosis — Excl.: enteritis due to Yersinia enterocolitica (A04.6); plague (A20.-)" },
+          { code: "A28.8", title: "Other specified zoonotic bacterial diseases, not elsewhere classified" },
+          { code: "A28.9", title: "Zoonotic bacterial disease, unspecified" }
+        ]
+      },
+      {
+        code: "A30",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Leprosy [Hansen disease]",
+        includes: ["infection due to Mycobacterium leprae"],
+        excludes: ["sequelae of leprosy (B92)"],
+        subcodes: [
+          { code: "A30.0", title: "Indeterminate leprosy (I leprosy)" },
+          { code: "A30.1", title: "Tuberculoid leprosy (TT leprosy)" },
+          { code: "A30.2", title: "Borderline tuberculoid leprosy (BT leprosy)" },
+          { code: "A30.3", title: "Borderline leprosy (BB leprosy)" },
+          { code: "A30.4", title: "Borderline lepromatous leprosy (BL leprosy)" },
+          { code: "A30.5", title: "Lepromatous leprosy (LL leprosy)" },
+          { code: "A30.8", title: "Other forms of leprosy" },
+          { code: "A30.9", title: "Leprosy, unspecified" }
+        ]
+      },
+      {
+        code: "A31",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Infection due to other mycobacteria",
+        excludes: ["leprosy (A30.-); tuberculosis (A15–A19)"],
+        subcodes: [
+          { code: "A31.0", title: "Pulmonary mycobacterial infection (Infection due to Mycobacterium: avium, intracellulare [Battey bacillus], kansasii)" },
+          { code: "A31.1", title: "Cutaneous mycobacterial infection (Buruli ulcer; Infection due to Mycobacterium: marinum, ulcerans)" },
+          { code: "A31.8", title: "Other mycobacterial infections" },
+          { code: "A31.9", title: "Mycobacterial infection, unspecified (Atypical Mycobacterium infection NOS; Mycobacteriosis NOS)" }
+        ]
+      },
+      {
+        code: "A32",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Listeriosis",
+        includes: ["listerial foodborne infection"],
+        excludes: ["neonatal (disseminated) listeriosis (P37.2)"],
+        subcodes: [
+          { code: "A32.0", title: "Cutaneous listeriosis" },
+          { code: "A32.1†", title: "Listerial meningitis and meningoencephalitis (Listerial: meningitis (G01*), meningoencephalitis (G05.0*))", pairCode: "G01*" },
+          { code: "A32.7", title: "Listerial sepsis" },
+          { code: "A32.8", title: "Other forms of listeriosis (Listerial: cerebral arteritis† (I68.1*), endocarditis† (I39.8*); Oculoglandular listeriosis)", pairCode: "I68.1*" },
+          { code: "A32.9", title: "Listeriosis, unspecified" }
+        ]
+      },
+      {
+        code: "A33",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Tetanus neonatorum"
+      },
+      {
+        code: "A34",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Obstetrical tetanus"
+      },
+      {
+        code: "A35",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Other tetanus",
+        includes: ["tetanus NOS"],
+        excludes: ["tetanus: neonatorum (A33), obstetrical (A34)"]
+      },
+      {
+        code: "A36",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Diphtheria",
+        subcodes: [
+          { code: "A36.0", title: "Pharyngeal diphtheria (Diphtheritic membranous angina; Tonsillar diphtheria)" },
+          { code: "A36.1", title: "Nasopharyngeal diphtheria" },
+          { code: "A36.2", title: "Laryngeal diphtheria (Diphtheritic laryngotracheitis)" },
+          { code: "A36.3", title: "Cutaneous diphtheria — Excl.: erythrasma (L08.1)" },
+          { code: "A36.8", title: "Other diphtheria (Diphtheritic: conjunctivitis† (H13.1*), myocarditis† (I41.0*), polyneuritis† (G63.0*))", pairCode: "H13.1*" },
+          { code: "A36.9", title: "Diphtheria, unspecified" }
+        ]
+      },
+      {
+        code: "A37",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Whooping cough",
+        subcodes: [
+          { code: "A37.0", title: "Whooping cough due to Bordetella pertussis" },
+          { code: "A37.1", title: "Whooping cough due to Bordetella parapertussis" },
+          { code: "A37.8", title: "Whooping cough due to other Bordetella species" },
+          { code: "A37.9", title: "Whooping cough, unspecified" }
+        ]
+      },
+      {
+        code: "A38",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Scarlet fever (Scarlatina)",
+        excludes: ["streptococcal sore throat (J02.0)"]
+      },
+      {
+        code: "A39",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Meningococcal infection",
+        subcodes: [
+          { code: "A39.0†", title: "Meningococcal meningitis (G01*) (Tuberculosis of meninges (cerebral)(spinal) / Meningococcal meningitis; Tuberculous leptomeningitis)", pairCode: "G01*" },
+          { code: "A39.1†", title: "Waterhouse–Friderichsen syndrome (E35.1*) (Meningococcal haemorrhagic adrenalitis; Meningococcic adrenal syndrome)", pairCode: "E35.1*" },
+          { code: "A39.2", title: "Acute meningococcaemia" },
+          { code: "A39.3", title: "Chronic meningococcaemia" },
+          { code: "A39.4", title: "Meningococcaemia, unspecified (Meningococcal bacteraemia NOS)" },
+          { code: "A39.5†", title: "Meningococcal heart disease (Meningococcal: carditis NOS (I52.0*), endocarditis (I39.8*), myocarditis (I41.0*), pericarditis (I32.0*))", pairCode: "I52.0*" },
+          { code: "A39.8", title: "Other meningococcal infections (Meningococcal: arthritis† (M01.0*), conjunctivitis† (H13.1*), encephalitis† (G05.0*), retrobulbar neuritis† (H48.1*); Postmeningococcal arthritis† (M03.0*))", pairCode: "M01.0*" },
+          { code: "A39.9", title: "Meningococcal infection, unspecified (Meningococcal disease NOS)" }
+        ]
+      },
+      {
+        code: "A40",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Streptococcal sepsis",
+        includes: ["Use additional code (R57.2) if desired, to identify septic shock"],
+        excludes: ["during labour (O75.3); following: abortion or ectopic or molar pregnancy (O03–O07, O08.0), immunization (T88.0), infusion, transfusion or therapeutic injection (T80.2); neonatal (P36.0–P36.1); postprocedural (T81.4); puerperal (O85)"],
+        subcodes: [
+          { code: "A40.0", title: "Sepsis due to Streptococcus, group A" },
+          { code: "A40.1", title: "Sepsis due to Streptococcus, group B" },
+          { code: "A40.2", title: "Sepsis due to Streptococcus, group D" },
+          { code: "A40.3", title: "Sepsis due to Streptococcus pneumoniae (Pneumococcal sepsis)" },
+          { code: "A40.8", title: "Other streptococcal sepsis" },
+          { code: "A40.9", title: "Streptococcal sepsis, unspecified" }
         ]
       },
       {
@@ -438,8 +855,191 @@
         excludes: ["Bacteraemia NOS (A49.9)", "During labour (O75.3)", "Neonatal (P36.-)", "Postprocedural (T81.4)"],
         subcodes: [
           { code: "A41.0", title: "Sepsis due to Staphylococcus aureus" },
-          { code: "A41.5", title: "Sepsis due to other Gram-negative organisms (e.g. Escherichia coli sepsis)" },
-          { code: "A41.9", title: "Sepsis, unspecified (Septic shock)" }
+          { code: "A41.1", title: "Sepsis due to other specified Staphylococcus (Sepsis due to coagulase-negative Staphylococcus)" },
+          { code: "A41.2", title: "Sepsis due to unspecified Staphylococcus" },
+          { code: "A41.3", title: "Sepsis due to Haemophilus influenzae" },
+          { code: "A41.4", title: "Sepsis due to anaerobes — Excl.: gas gangrene (A48.0)" },
+          { code: "A41.5", title: "Sepsis due to other Gram-negative organisms (Gram-negative sepsis NOS)" },
+          { code: "A41.8", title: "Other specified sepsis" },
+          { code: "A41.9", title: "Sepsis, unspecified (Septic shock; Septicaemia)" }
+        ]
+      },
+      {
+        code: "A42",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Actinomycosis",
+        excludes: ["actinomycetoma (B47.1)"],
+        subcodes: [
+          { code: "A42.0", title: "Pulmonary actinomycosis" },
+          { code: "A42.1", title: "Abdominal actinomycosis" },
+          { code: "A42.2", title: "Cervicofacial actinomycosis" },
+          { code: "A42.7", title: "Actinomycotic sepsis" },
+          { code: "A42.8", title: "Other forms of actinomycosis" },
+          { code: "A42.9", title: "Actinomycosis, unspecified" }
+        ]
+      },
+      {
+        code: "A43",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Nocardiosis",
+        subcodes: [
+          { code: "A43.0", title: "Pulmonary nocardiosis" },
+          { code: "A43.1", title: "Cutaneous nocardiosis" },
+          { code: "A43.8", title: "Other forms of nocardiosis" },
+          { code: "A43.9", title: "Nocardiosis, unspecified" }
+        ]
+      },
+      {
+        code: "A44",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Bartonellosis",
+        subcodes: [
+          { code: "A44.0", title: "Systemic bartonellosis (Oroya fever)" },
+          { code: "A44.1", title: "Cutaneous and mucocutaneous bartonellosis (Verruga peruana)" },
+          { code: "A44.8", title: "Other forms of bartonellosis" },
+          { code: "A44.9", title: "Bartonellosis, unspecified" }
+        ]
+      },
+      {
+        code: "A46",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Erysipelas",
+        excludes: ["postpartum or puerperal erysipelas (O86.8)"]
+      },
+      {
+        code: "A48",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Other bacterial diseases, not elsewhere classified",
+        excludes: ["actinomycetoma (B47.1)"],
+        subcodes: [
+          { code: "A48.0", title: "Gas gangrene (Clostridial: cellulitis, myonecrosis)" },
+          { code: "A48.1", title: "Legionnaires disease" },
+          { code: "A48.2", title: "Nonpneumonic Legionnaires disease [Pontiac fever]" },
+          { code: "A48.3", title: "Toxic shock syndrome — Excl.: endotoxic shock NOS (R57.8); sepsis NOS (A41.9)" },
+          { code: "A48.4", title: "Brazilian purpuric fever (Systemic Haemophilus aegyptius infection)" },
+          { code: "A48.8", title: "Other specified bacterial diseases" }
+        ]
+      },
+      {
+        code: "A49",
+        chapter: "Ch01",
+        block: "A30–A49 Other bacterial diseases",
+        title: "Bacterial infection of unspecified site",
+        excludes: ["bacterial agents as the cause of diseases classified to other chapters (B95–B96); chlamydial infection NOS (A74.9); meningococcal infection NOS (A39.9); rickettsial infection NOS (A79.9); spirochaetal infection NOS (A69.9)"],
+        subcodes: [
+          { code: "A49.0", title: "Staphylococcal infection, unspecified site" },
+          { code: "A49.1", title: "Streptococcal and enterococcal infection, unspecified site" },
+          { code: "A49.2", title: "Haemophilus influenzae infection, unspecified site" },
+          { code: "A49.3", title: "Mycoplasma infection, unspecified site" },
+          { code: "A49.8", title: "Other bacterial infections of unspecified site" },
+          { code: "A49.9", title: "Bacterial infection, unspecified (Bacteraemia NOS)" }
+        ]
+      },
+      {
+        code: "A50",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Congenital syphilis",
+        excludes: ["human immunodeficiency virus [HIV] disease (B20–B24); nonspecific and nongonococcal urethritis (N34.1); Reiter disease (M02.3)"],
+        subcodes: [
+          { code: "A50.0", title: "Early congenital syphilis, symptomatic (Any congenital syphilitic condition specified as early or manifest less than two years after birth. Early congenital syphilis: cutaneous, mucocutaneous, visceral. Early congenital syphilitic: laryngitis, oculopathy, osteochondropathy, pharyngitis, pneumonia, rhinitis)" },
+          { code: "A50.1", title: "Early congenital syphilis, latent (Congenital syphilis without clinical manifestations, with positive serological reaction and negative spinal fluid test, less than two years after birth)" },
+          { code: "A50.2", title: "Early congenital syphilis, unspecified (Congenital syphilis NOS less than two years after birth)" },
+          { code: "A50.3", title: "Late congenital syphilitic oculopathy (Late congenital syphilitic interstitial keratitis† (H19.2*); Late congenital syphilitic oculopathy NEC† (H58.8*) | Excl.: Hutchinson triad (A50.5))", pairCode: "H19.2*" },
+          { code: "A50.4", title: "Late congenital neurosyphilis [juvenile neurosyphilis] (Dementia paralytica juvenilis; Juvenile: general paresis, tabes dorsalis, taboparetic neurosyphilis; Late congenital syphilitic: encephalitis† (G05.0*), meningitis† (G01*), polyneuropathy† (G63.0*). Use additional code, if desired, to identify any associated mental disorder. | Excl.: Hutchinson triad (A50.5))", pairCode: "G05.0*" }
+        ]
+      },
+      {
+        code: "A52",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Late syphilis",
+        subcodes: [
+          { code: "A52.0†", title: "Cardiovascular syphilis (Cardiovascular syphilis NOS (I98.0*); Syphilitic: aneurysm of aorta (I79.0*), aortic incompetence (I39.1*), aortitis (I79.1*), arteritis, cerebral (I68.1*), endocarditis NOS (I39.8*), myocarditis (I41.0*), pericarditis (I32.0*), pulmonary regurgitation (I39.3*))", pairCode: "I98.0*" },
+          { code: "A52.1", title: "Symptomatic neurosyphilis (Charcot arthropathy† (M14.6*); Late syphilitic: acoustic neuritis† (H94.0*), encephalitis† (G05.0*), meningitis† (G01*), optic atrophy† (H48.0*), polyneuropathy† (G63.0*), retrobulbar neuritis† (H48.1*); Syphilitic parkinsonism† (G22*); Tabes dorsalis)", pairCode: "M14.6*" },
+          { code: "A52.2", title: "Asymptomatic neurosyphilis" },
+          { code: "A52.3", title: "Neurosyphilis, unspecified (Gumma (syphilitic), Syphilis (late), Syphiloma — of central nervous system NOS)" },
+          { code: "A52.7", title: "Other symptomatic late syphilis (Glomerular disease in syphilis† (N08.0*); Gumma (syphilitic) or Late or tertiary syphilis (any sites, except those classified to A52.0–A52.3); Late syphilitic: bursitis† (M73.1*), chorioretinitis† (H32.0*), episcleritis† (H19.0*), female pelvic inflammatory disease† (N74.2*), leukoderma† (L99.8*), oculopathy NEC† (H58.8*), peritonitis† (K67.2*); Syphilis [stage unspecified] of: bone† (M90.2*), liver† (K77.0*), lung† (J99.8*), muscle† (M63.0*), synovium† (M68.0*))", pairCode: "N08.0*" },
+          { code: "A52.8", title: "Late syphilis, latent (Syphilis (acquired) without clinical manifestations, with positive serological reaction and negative spinal fluid test, two years or more after infection)" },
+          { code: "A52.9", title: "Late syphilis, unspecified" }
+        ]
+      },
+      {
+        code: "A53",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Other and unspecified syphilis",
+        subcodes: [
+          { code: "A53.0", title: "Latent syphilis, unspecified as early or late (Latent syphilis NOS; Positive serological reaction for syphilis)" },
+          { code: "A53.9", title: "Syphilis, unspecified (Infection due to Treponema pallidum NOS; Syphilis (acquired) NOS | Excl.: syphilis NOS causing death under two years of age (A50.2))" }
+        ]
+      },
+      {
+        code: "A54",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Gonococcal infection",
+        subcodes: [
+          { code: "A54.0", title: "Gonococcal infection of lower genitourinary tract without periurethral or accessory gland abscess (Gonococcal: cervicitis NOS, cystitis NOS, urethritis NOS, vulvovaginitis NOS | Excl.: with: genitourinary gland abscess (A54.1), periurethral abscess (A54.1))" },
+          { code: "A54.1", title: "Gonococcal infection of lower genitourinary tract with periurethral and accessory gland abscess (Gonococcal Bartholin gland abscess)" },
+          { code: "A54.2", title: "Gonococcal pelviperitonitis and other gonococcal genitourinary infections (Gonococcal: epididymitis† (N51.1*), female pelvic inflammatory disease† (N74.3*), orchitis† (N51.1*), prostatitis† (N51.0*) | Excl.: gonococcal peritonitis (A54.8))", pairCode: "N51.1*" },
+          { code: "A54.3", title: "Gonococcal infection of eye (Gonococcal: conjunctivitis† (H13.1*), iridocyclitis† (H22.0*); Ophthalmia neonatorum due to gonococcus)", pairCode: "H13.1*" },
+          { code: "A54.4†", title: "Gonococcal infection of musculoskeletal system (Gonococcal: arthritis (M01.3*), bursitis (M73.0*), osteomyelitis (M90.2*), synovitis (M68.0*), tenosynovitis (M68.0*))", pairCode: "M01.3*" },
+          { code: "A54.5", title: "Gonococcal pharyngitis" },
+          { code: "A54.6", title: "Gonococcal infection of anus and rectum" },
+          { code: "A54.8", title: "Other gonococcal infections (Gonococcal: brain abscess† (G07*), endocarditis† (I39.8*), meningitis† (G01*), myocarditis† (I41.0*), pericarditis† (I32.0*), peritonitis† (K67.1*), pneumonia† (J17.0*), sepsis, skin lesions | Excl.: gonococcal pelviperitonitis (A54.2))", pairCode: "G07*" },
+          { code: "A54.9", title: "Gonococcal infection, unspecified" }
+        ]
+      },
+      {
+        code: "A55",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Chlamydial lymphogranuloma (venereum) (Climatic or tropical bubo; Durand–Nicolas–Favre disease; Esthiomene; Lymphogranuloma inguinale)"
+      },
+      {
+        code: "A56",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Other sexually transmitted chlamydial diseases",
+        includes: ["sexually transmitted diseases due to Chlamydia trachomatis"],
+        excludes: ["chlamydial: lymphogranuloma (A55), neonatal conjunctivitis (P39.1), neonatal pneumonia (P23.1), conditions classified to A74.-"],
+        subcodes: [
+          { code: "A56.0", title: "Chlamydial infection of lower genitourinary tract (Chlamydial: cervicitis, cystitis, urethritis, vulvovaginitis)" },
+          { code: "A56.1", title: "Chlamydial infection of pelviperitoneum and other genitourinary organs (Chlamydial: epididymitis† (N51.1*), female pelvic inflammatory disease† (N74.4*), orchitis† (N51.1*))", pairCode: "N51.1*" },
+          { code: "A56.2", title: "Chlamydial infection of genitourinary tract, unspecified" },
+          { code: "A56.3", title: "Chlamydial infection of anus and rectum" },
+          { code: "A56.4", title: "Chlamydial infection of pharynx" },
+          { code: "A56.8", title: "Sexually transmitted chlamydial infection of other sites" }
+        ]
+      },
+      {
+        code: "A57",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Chancroid (Ulcus molle)"
+      },
+      {
+        code: "A58",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Granuloma inguinale (Donovanosis)"
+      },
+      {
+        code: "A59",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Trichomoniasis",
+        excludes: ["intestinal trichomoniasis (A07.8)"],
+        subcodes: [
+          { code: "A59.0", title: "Urogenital trichomoniasis (Leukorrhoea (vaginalis), Prostatitis† (N51.0*) — due to Trichomonas (vaginalis))", pairCode: "N51.0*" },
+          { code: "A59.8", title: "Trichomoniasis of other sites" },
+          { code: "A59.9", title: "Trichomoniasis, unspecified" }
         ]
       },
       {
@@ -466,8 +1066,6 @@
           { code: "B20.6", title: "HIV disease resulting in Pneumocystis jirovecii pneumonia" }
         ]
       },
-
-      // CHAPTER II (C00 - D48)
       {
         code: "C50",
         chapter: "Ch02",
@@ -480,8 +1078,6 @@
           { code: "C50.9", title: "Breast, unspecified" }
         ]
       },
-
-      // CHAPTER IV (E00 - E90)
       {
         code: "E11",
         chapter: "Ch04",
@@ -514,8 +1110,6 @@
           { code: "E87.6", title: "Hypokalaemia (ภาวะโพแทสเซียมในเลือดต่ำ)" }
         ]
       },
-
-      // CHAPTER VI (G00 - G99)
       {
         code: "G01*",
         chapter: "Ch06",
@@ -524,8 +1118,6 @@
         asterisk: true,
         includes: ["Meningitis (in): tuberculosis (A17.0†), typhoid fever (A01.0†)"]
       },
-
-      // CHAPTER VII (H00 - H59)
       {
         code: "H36.0*",
         chapter: "Ch07",
@@ -533,8 +1125,6 @@
         title: "Diabetic retinopathy (E10–E14† with common fourth character .3)",
         asterisk: true
       },
-
-      // CHAPTER IX (I00 - I99)
       {
         code: "I10",
         chapter: "Ch09",
@@ -543,8 +1133,6 @@
         includes: ["High blood pressure", "Hypertension (arterial)(benign)(essential)(malignant)(primary)(systemic)"],
         excludes: ["Involving vessels of: brain (I60–I69), eye (H35.0)"]
       },
-
-      // CHAPTER XIV (N00 - N99)
       {
         code: "N10",
         chapter: "Ch14",
@@ -568,7 +1156,6 @@
       return ch;
     }
 
-    // Flatten database into searchable individual code entries
     function getFlattenedCodes() {
       const list = [];
       ICD10_DATABASE.forEach(item => {
@@ -617,9 +1204,6 @@
       return null;
     }
 
-    // =========================================================================
-    // 3. INITIALIZE & RENDER TABULAR LIST
-    // =========================================================================
     function initApp() {
       const select = document.getElementById("chapterFilter");
       ICD10_CHAPTERS.forEach(ch => {
@@ -751,9 +1335,6 @@
       }).join("");
     }
 
-    // =========================================================================
-    // 4. SAMPLE CASES & LIVE FILTER SYNC
-    // =========================================================================
     const SAMPLE_CASES = {
       1: "ผู้ป่วยเบาหวานชนิดที่ 2 มีภาวะคีโตแอซิโดซิส (E11.1 / DKA) ร่วมกับติดเชื้อในกระแสเลือดจากเชื้อ Staphylococcus aureus (A41.0) และมีภาวะโพแทสเซียมในเลือดต่ำ (Hypokalemia E87.6)",
       2: "ผู้ป่วยไข้เลือดออกมีสัญญาณเตือน (Dengue with warning signs A90) ร่วมกับภาวะขาดน้ำ (Dehydration / Volume depletion E86)",
@@ -791,10 +1372,7 @@
       renderTabularList();
     }
 
-    // =========================================================================
-    // 5. AI CODING ANALYZER MATCHED AGAINST ICD10_DATABASE
-    // =========================================================================
-    const GEMINI_API_KEY = ""; // ใส่ Gemini API Key หากต้องการให้ Gemini วิเคราะห์เพิ่มเติม
+    const GEMINI_API_KEY = "";
 
     async function analyzeClinicalText() {
       const input = document.getElementById("clinicalInput").value.trim();
@@ -867,15 +1445,10 @@
       const addUnique = (targetArr, entry, note) => {
         if (!entry) return;
         if (!targetArr.some(x => x.code === entry.code)) {
-          targetArr.push({
-            code: entry.code,
-            title: entry.title,
-            note
-          });
+          targetArr.push({ code: entry.code, title: entry.title, note });
         }
       };
 
-      // 1. Direct code or keyword matching against every code in ICD10_DATABASE
       flat.forEach(entry => {
         const cleanCode = entry.code.replace(/[†*]/g, "").toLowerCase();
         const titleLower = entry.title.toLowerCase();
@@ -890,19 +1463,17 @@
 
         if (!codeHit && !keywordHit) return;
 
-        // Classify role: โรคแทรก / โรคร่วม / สาเหตุอื่นๆ / โรคหลัก
         if (entry.asterisk || entry.code === "E86" || entry.code === "E87.6" || entry.code === "E11.1" || q.includes("แทรก") || q.includes("complication") || q.includes("ขาดน้ำ") || q.includes("โพแทสเซียม") || q.includes("คีโต")) {
           addUnique(complication, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับภาวะแทรกซ้อน/อาการแสดงที่ระบุ");
         } else if (entry.code === "I10" || q.includes("ร่วม") || q.includes("comorbid") || q.includes("ความดัน")) {
           addUnique(comorbid, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับโรคร่วมในฐานข้อมูล");
-        } else if (q.includes("สาเหตุ") || q.includes("เชื้อ") || q.includes("staphylococcus") || q.includes("aureus") || q.includes("salmonella") || q.includes("vibrio") || q.includes("e. coli")) {
+        } else if (q.includes("สาเหตุ") || q.includes("เชื้อ") || q.includes("staphylococcus") || q.includes("aureus") || q.includes("salmonella") || q.includes("vibrio") || q.includes("e. coli") || q.includes("shigella") || q.includes("rotavirus") || q.includes("giardia") || q.includes("brucella") || q.includes("leptospira") || q.includes("bordetella")) {
           addUnique(external, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับเชื้อก่อโรค/สาเหตุที่ระบุในฐานข้อมูล");
         } else {
           addUnique(primary, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับคำวินิจฉัย/อาการหลักในฐานข้อมูล");
         }
       });
 
-      // 2. Domain-specific clinical refinements using codes present in ICD10_DATABASE
       if (q.includes("dka") || q.includes("คีโต")) {
         const dka = flat.find(c => c.code === "E11.1");
         if (dka) addUnique(complication, dka, "เบาหวานชนิดที่ 2 ร่วมกับภาวะคีโตแอซิโดซิส");
@@ -914,6 +1485,50 @@
       if (q.includes("s. aureus") || q.includes("staphylococcus")) {
         const staph = flat.find(c => c.code === "A41.0");
         if (staph) addUnique(external, staph, "ระบุเชื้อก่อโรค Staphylococcus aureus");
+      }
+      if (q.includes("salmonella") || q.includes("typhoid") || q.includes("paratyphoid")) {
+        const sal = flat.find(c => q.includes("typhoid") ? c.code === "A01.0" : c.code === "A02");
+        if (sal && primary.length === 0) addUnique(primary, sal, "จับคู่รหัสกลุ่ม Salmonella / Typhoid ในฐานข้อมูล");
+      }
+      if (q.includes("cholera") || q.includes("vibrio")) {
+        const chol = flat.find(c => q.includes("eltor") ? c.code === "A00.1" : c.code === "A00");
+        if (chol && primary.length === 0) addUnique(primary, chol, "จับคู่รหัส Cholera ในฐานข้อมูล");
+      }
+      if (q.includes("shigella") || q.includes("shigellosis") || q.includes("bacillary dysentery")) {
+        const shig = flat.find(c => c.code === "A03.9");
+        if (shig && primary.length === 0) addUnique(primary, shig, "จับคู่รหัส Shigellosis ในฐานข้อมูล");
+      }
+      if (q.includes("amoeba") || q.includes("amoebiasis") || q.includes("entamoeba")) {
+        const amo = flat.find(c => q.includes("liver") ? c.code === "A06.4†" : c.code === "A06.9");
+        if (amo && primary.length === 0) addUnique(primary, amo, "จับคู่รหัส Amoebiasis ในฐานข้อมูล");
+      }
+      if (q.includes("rotavirus") || q.includes("rota")) {
+        const rota = flat.find(c => c.code === "A08.0");
+        if (rota && primary.length === 0) addUnique(primary, rota, "จับคู่รหัส Rotaviral enteritis ในฐานข้อมูล");
+      }
+      if (q.includes("melioidosis") || q.includes("burkholderia") || q.includes("whitmore")) {
+        const mel = flat.find(c => c.code === "A24.4");
+        if (mel && primary.length === 0) addUnique(primary, mel, "จับคู่รหัส Melioidosis ในฐานข้อมูล");
+      }
+      if (q.includes("leptospirosis") || q.includes("leptospira")) {
+        const lepto = flat.find(c => c.code === "A27.9");
+        if (lepto && primary.length === 0) addUnique(primary, lepto, "จับคู่รหัส Leptospirosis ในฐานข้อมูล");
+      }
+      if (q.includes("leprosy") || q.includes("hansen")) {
+        const lep = flat.find(c => c.code === "A30.9");
+        if (lep && primary.length === 0) addUnique(primary, lep, "จับคู่รหัส Leprosy ในฐานข้อมูล");
+      }
+      if (q.includes("syphilis") || q.includes("treponema")) {
+        const syph = flat.find(c => c.code === "A53.9");
+        if (syph && primary.length === 0) addUnique(primary, syph, "จับคู่รหัส Syphilis ในฐานข้อมูล");
+      }
+      if (q.includes("gonococcal") || q.includes("gonorrhea") || q.includes("neisseria gonorrhoeae")) {
+        const gono = flat.find(c => c.code === "A54.9");
+        if (gono && primary.length === 0) addUnique(primary, gono, "จับคู่รหัส Gonococcal infection ในฐานข้อมูล");
+      }
+      if (q.includes("tuberculosis") || q.includes("tb") || q.includes("วัณโรค")) {
+        const tbLung = flat.find(c => c.code === "A15.0");
+        if (tbLung && primary.length === 0) addUnique(primary, tbLung, "จับคู่รหัส Respiratory tuberculosis ในฐานข้อมูล");
       }
       if (q.includes("เบาหวาน") || q.includes("diabetes") || q.includes("dm")) {
         const dmMain = flat.find(c => c.code === "E11");
@@ -992,9 +1607,6 @@
       }).join("");
     }
 
-    // =========================================================================
-    // 6. UTILITIES
-    // =========================================================================
     function copyCode(code) {
       navigator.clipboard?.writeText(code).catch(() => {});
       showToast(`คัดลอกรหัส ${code} แล้ว`);
