@@ -5620,12 +5620,462 @@
     { code: "F98.9", title: "Unspecified behavioural and emotional disorders with onset usually occurring in childhood and adolescence" }
   ]},
   { code: "F99", chapter: "Ch05", block: "F99 Unspecified mental disorder", title: "Mental disorder, not otherwise specified" },      { code: "G00", chapter: "Ch06", block: "G00–G09 Inflammatory diseases of the central nervous system", title: "Bacterial meningitis, not elsewhere classified", subcodes: [{ code: "G00.9", title: "Bacterial meningitis, unspecified" }] },
-      { code: "G01*", chapter: "Ch06", block: "G00–G09 Inflammatory diseases of the central nervous system", title: "Meningitis in bacterial diseases classified elsewhere", subcodes: [{ code: "G01*", title: "Meningitis in other specified bacterial diseases (e.g. A17.0†)", pairCode: "A17.0†" }] },
-      { code: "G20", chapter: "Ch06", block: "G20–G26 Extrapyramidal and movement disorders", title: "Parkinson disease" },
-      { code: "G30", chapter: "Ch06", block: "G30–G32 Other degenerative diseases of the nervous system", title: "Alzheimer disease", subcodes: [{ code: "G30.9", title: "Alzheimer disease, unspecified" }] },
-      { code: "G40", chapter: "Ch06", block: "G40–G47 Episodic and paroxysmal disorders", title: "Epilepsy", subcodes: [{ code: "G40.9", title: "Epilepsy, unspecified" }] },
-      { code: "G43", chapter: "Ch06", block: "G40–G47 Episodic and paroxysmal disorders", title: "Migraine", subcodes: [{ code: "G43.9", title: "Migraine, unspecified" }] },
+      { code: "G00", chapter: "Ch06", block: "G00-G09 Inflammatory diseases of the central nervous system", title: "Bacterial meningitis, not elsewhere classified", excludes: ["bacterial: meningoencephalitis (G04.2)", "meningomyelitis (G04.2)"], subcodes: [
+    { code: "G00.0", title: "Haemophilus meningitis" },
+    { code: "G00.1", title: "Pneumococcal meningitis" },
+    { code: "G00.2", title: "Streptococcal meningitis" },
+    { code: "G00.3", title: "Staphylococcal meningitis" },
+    { code: "G00.8", title: "Other bacterial meningitis (Meningitis due to: Escherichia coli; Friedländer bacillus; Klebsiella)" },
+    { code: "G00.9", title: "Bacterial meningitis, unspecified (Meningitis: purulent NOS; pyogenic NOS; suppurative NOS)" }
+  ]},
+  { code: "G01*", chapter: "Ch06", block: "G00-G09 Inflammatory diseases of the central nervous system", title: "Meningitis in bacterial diseases classified elsewhere", subcodes: [
+    { code: "G01*", title: "Meningitis in: anthrax (A22.8†); gonorrhoea (A54.8†); leptospirosis (A27.-†); Lyme disease (A69.2†); meningococcal infection (A39.0†); neurosyphilis (A52.1†); salmonellosis (A02.2†); syphilis: congenital (A50.4†), secondary (A51.4†); tuberculosis (A17.0†); typhoid fever (A01.0†); whooping cough (A37.-†)" }
+  ]},
+  { code: "G02*", chapter: "Ch06", block: "G00-G09 Inflammatory diseases of the central nervous system", title: "Meningitis in other infectious and parasitic diseases classified elsewhere", subcodes: [
+    { code: "G02.0*", title: "Meningitis in viral diseases classified elsewhere (Adenoviral meningitis (A87.1†); Enteroviral meningitis (A87.0†); Herpesviral [herpes simplex] meningitis (B00.3†); Infectious mononucleosis (B27.-†); Measles (B05.1†); Mumps (B26.1†); Poliomyelitis (A80.-†); Rubella (B06.0†); Varicella [chickenpox] (B01.0†); Zoster (B02.1†))" },
+    { code: "G02.1*", title: "Meningitis in mycoses (Candidal meningitis (B37.5†); Coccidioidomycosis (B38.4†); Cryptococcal meningitis (B45.1†))" },
+    { code: "G02.8*", title: "Meningitis in other specified infectious and parasitic diseases classified elsewhere (Meningitis due to: African trypanosomiasis (B56.-†); Chagas disease (chronic) (B57.4†))" }
+  ]},
+  { code: "G03", chapter: "Ch06", block: "G00-G09 Inflammatory diseases of the central nervous system", title: "Meningitis due to other and unspecified causes", excludes: ["meningoencephalitis (G04.-)", "meningomyelitis (G04.-)"], subcodes: [
+    { code: "G03.0", title: "Nonpyogenic meningitis (Abacterial meningitis)" },
+    { code: "G03.1", title: "Chronic meningitis" },
+    { code: "G03.2", title: "Benign recurrent meningitis [Mollaret]" },
+    { code: "G03.8", title: "Meningitis due to other specified causes" },
+    { code: "G03.9", title: "Meningitis, unspecified (Arachnoiditis (spinal) NOS; Meningitis NOS)" }
+  ]},
+  { code: "G04", chapter: "Ch06", block: "G00-G09 Inflammatory diseases of the central nervous system", title: "Encephalitis, myelitis and encephalomyelitis", excludes: ["acute disseminated demyelination (G36.9)", "benign myalgic encephalomyelitis (G93.3)", "encephalopathy: NOS (G93.4); alcoholic (G31.2); toxic (G92)", "myalgic encephalomyelitis (G93.3)", "subacute sclerosing panencephalitis (A81.1)"], subcodes: [
+    { code: "G04.0", title: "Acute disseminated encephalitis (Encephalitis or encephalomyelitis postimmunization or postvaccination)" },
+    { code: "G04.1", title: "Tropical spastic paraplegia (HTLV-1-associated myelopathy)" },
+    { code: "G04.2", title: "Bacterial meningoencephalitis and meningomyelitis, not elsewhere classified" },
+    { code: "G04.8", title: "Other encephalitis, myelitis and encephalomyelitis (Postinfectious encephalitis and encephalomyelitis NOS)" },
+    { code: "G04.9", title: "Encephalitis, myelitis and encephalomyelitis, unspecified (Venticulitis (cerebral) NOS)" }
+  ]},
+  { code: "G05*", chapter: "Ch06", block: "G00-G09 Inflammatory diseases of the central nervous system", title: "Encephalitis, myelitis and encephalomyelitis in diseases classified elsewhere", subcodes: [
+    { code: "G05.0*", title: "Encephalitis, myelitis and encephalomyelitis in bacterial diseases classified elsewhere (Listerial meningoencephalitis (A32.1†); Syphilis: congenital (A50.4†), late (A52.1†); Tuberculous meningoencephalitis (A17.0†))" },
+    { code: "G05.1*", title: "Encephalitis, myelitis and encephalomyelitis in viral diseases classified elsewhere (Encephalitis in: cytomegaloviral disease (B25.8†); herpesviral [herpes simplex] infection (B00.4†); herpes zoster (B02.0†); influenza (J10.8†, J11.8†); measles (B05.0†); mumps (B26.2†); postchickenpox (B01.1†); rubella (B06.0†))" },
+    { code: "G05.2*", title: "Encephalitis, myelitis and encephalomyelitis in other infectious and parasitic diseases classified elsewhere (African trypanosomiasis (B56.-†); Naegleriasis (B60.2†); Toxoplasmosis (B58.2†))" },
+    { code: "G05.8*", title: "Encephalitis, myelitis and encephalomyelitis in other diseases classified elsewhere (Encephalopathy in systemic lupus erythematosus (M32.1†))" }
+  ]},
+  { code: "G06", chapter: "Ch06", block: "G00-G09 Inflammatory diseases of the central nervous system", title: "Intracranial and intraspinal abscess and granuloma", excludes: ["epidural or subdural abscess: of spinal cord (G06.1); within cranium (G06.0)"], subcodes: [
+    { code: "G06.0", title: "Intracranial abscess and granuloma (Abscess or granuloma (any part): brain; cerebellar; cerebral; extradural; subdural)" },
+    { code: "G06.1", title: "Intraspinal abscess and granuloma (Abscess (embolic) of spinal cord [any part]; Epidural, extradural or subdural abscess of spinal cord)" },
+    { code: "G06.2", title: "Extradural and subdural abscess, unspecified" }
+  ]},
+  { code: "G07*", chapter: "Ch06", block: "G00-G09 Inflammatory diseases of the central nervous system", title: "Intracranial and intraspinal abscess and granuloma in diseases classified elsewhere", subcodes: [
+    { code: "G07*", title: "Abscess of brain: amoebic (A06.6†); gonococcal (A54.8†); tuberculoma of: brain and spinal cord (A17.8†); meninges (A17.1†)" }
+  ]},
+  { code: "G08", chapter: "Ch06", block: "G00-G09 Inflammatory diseases of the central nervous system", title: "Intracranial and intraspinal phlebitis and thrombophlebitis (Septic: embolism; phlebitis; thrombophlebitis; thrombosis of intracranial or intraspinal venous sinus and veins)", excludes: ["intracranial phlebitis and thrombophlebitis: nonpyogenic (I67.6); originating in the puerperium (O22.5)", "nonpyogenic intraspinal phlebitis and thrombophlebitis (G95.1)"] },
+  { code: "G09", chapter: "Ch06", block: "G00-G09 Inflammatory diseases of the central nervous system", title: "Sequelae of inflammatory diseases of central nervous system" },
 
+  { code: "G10", chapter: "Ch06", block: "G10-G13 Systemic atrophies primarily affecting the central nervous system", title: "Huntington disease (Huntington chorea)" },
+  { code: "G11", chapter: "Ch06", block: "G10-G13 Systemic atrophies primarily affecting the central nervous system", title: "Hereditary ataxia", excludes: ["ataxia: NOS (R27.0); following other disease (R27.8)", "hereditary and idiopathic neuropathy (G60.-)"], subcodes: [
+    { code: "G11.0", title: "Congenital nonprogressive ataxia" },
+    { code: "G11.1", title: "Early-onset cerebellar ataxia (Friedreich ataxia (autosomal recessive); X-linked recessive spinocerebellar ataxia)" },
+    { code: "G11.2", title: "Late-onset cerebellar ataxia" },
+    { code: "G11.3", title: "Cerebellar ataxia with defective DNA repair (Ataxia telangiectasia [Louis-Bar])" },
+    { code: "G11.4", title: "Hereditary spastic paraplegia" },
+    { code: "G11.8", title: "Other hereditary ataxias" },
+    { code: "G11.9", title: "Hereditary ataxia, unspecified (Hereditary cerebellar: ataxia NOS; degeneration NOS; disease NOS; syndrome NOS)" }
+  ]},
+  { code: "G12", chapter: "Ch06", block: "G10-G13 Systemic atrophies primarily affecting the central nervous system", title: "Spinal muscular atrophy and related syndromes", subcodes: [
+    { code: "G12.0", title: "Infantile spinal muscular atrophy, type I [Werdnig-Hoffman]" },
+    { code: "G12.1", title: "Other inherited spinal muscular atrophy (Adult form; Kugelberg-Welander disease; Distal; Juvenile form; Progressive bulbar palsy of childhood [Fazio-Londe]; Scapuloperoneal form)" },
+    { code: "G12.2", title: "Motor neuron disease (Amyotrophic lateral sclerosis; Familial motor neuron disease; Lateral sclerosis: amyotrophic, primary; Progressive: bulbar palsy, spinal muscular atrophy)" },
+    { code: "G12.8", title: "Other spinal muscular atrophies and related syndromes" },
+    { code: "G12.9", title: "Spinal muscular atrophy, unspecified" }
+  ]},
+  { code: "G13*", chapter: "Ch06", block: "G10-G13 Systemic atrophies primarily affecting the central nervous system", title: "Systemic atrophies primarily affecting central nervous system in diseases classified elsewhere", subcodes: [
+    { code: "G13.0*", title: "Paraneoplastic neuromyopathy and neuropathy (Carcinomatous neuromyopathy (C00-C97†); Sensorimotor neuropathy associated with malignancy (C00-C97†))" },
+    { code: "G13.1*", title: "Other systemic atrophy primarily affecting central nervous system in neoplastic disease (Limbic encephalopathy associated with malignancy (C00-C97†))" },
+    { code: "G13.2*", title: "Systemic atrophy primarily affecting central nervous system in myxoedema (E00.1†, E03.-†)" },
+    { code: "G13.8*", title: "Systemic atrophy primarily affecting central nervous system in other diseases classified elsewhere" }
+  ]},
+
+  { code: "G20", chapter: "Ch06", block: "G20-G26 Extrapyramidal and movement disorders", title: "Parkinson disease (Hemiparkinsonism; Idiopathic parkinsonism or Parkinson disease; Paralysis agitans; Parkinsonism: NOS; primary)" },
+  { code: "G21", chapter: "Ch06", block: "G20-G26 Extrapyramidal and movement disorders", title: "Secondary parkinsonism", subcodes: [
+    { code: "G21.0", title: "Malignant neuroleptic syndrome" },
+    { code: "G21.1", title: "Other drug-induced secondary parkinsonism" },
+    { code: "G21.2", title: "Secondary parkinsonism due to other external agents" },
+    { code: "G21.3", title: "Postencephalitic parkinsonism" },
+    { code: "G21.8", title: "Other secondary parkinsonism" },
+    { code: "G21.9", title: "Secondary parkinsonism, unspecified" }
+  ]},
+  { code: "G22*", chapter: "Ch06", block: "G20-G26 Extrapyramidal and movement disorders", title: "Parkinsonism in diseases classified elsewhere (Syphilitic parkinsonism (A52.1†))" },
+  { code: "G23", chapter: "Ch06", block: "G20-G26 Extrapyramidal and movement disorders", title: "Other degenerative diseases of basal ganglia", subcodes: [
+    { code: "G23.0", title: "Hallervorden-Spatz disease (Pigmentary pallidal degeneration)" },
+    { code: "G23.1", title: "Progressive supranuclear ophthalmoplegia [Steele-Richardson-Olszewski]" },
+    { code: "G23.2", title: "Striatonigral degeneration" },
+    { code: "G23.8", title: "Other specified degenerative diseases of basal ganglia (Calcification of basal ganglia)" },
+    { code: "G23.9", title: "Degenerative disease of basal ganglia, unspecified" }
+  ]},
+  { code: "G24", chapter: "Ch06", block: "G20-G26 Extrapyramidal and movement disorders", title: "Dystonia", excludes: ["athetoid cerebral palsy (G80.3)"], subcodes: [
+    { code: "G24.0", title: "Drug-induced dystonia" },
+    { code: "G24.1", title: "Idiopathic familial dystonia" },
+    { code: "G24.2", title: "Idiopathic nonfamilial dystonia" },
+    { code: "G24.3", title: "Spasmodic torticollis" },
+    { code: "G24.4", title: "Idiopathic orofacial dystonia (Oromandibular dystonia)" },
+    { code: "G24.5", title: "Blepharospasm" },
+    { code: "G24.8", title: "Other dystonia" },
+    { code: "G24.9", title: "Dystonia, unspecified (Dyskinesia NOS)" }
+  ]},
+  { code: "G25", chapter: "Ch06", block: "G20-G26 Extrapyramidal and movement disorders", title: "Other extrapyramidal and movement disorders", excludes: ["abnormalities of gait and mobility (R26.-)", "choreiform movements NOS (R25.5)", "restless legs syndrome (G25.8)", "stereotyped movement disorders (F98.4)", "tics (in): NOS (F95.9); drug-induced and organic (G25.6); Tourette syndrome (F95.2)"], subcodes: [
+    { code: "G25.0", title: "Essential tremor (Familial tremor)" },
+    { code: "G25.1", title: "Drug-induced tremor" },
+    { code: "G25.2", title: "Other specified forms of tremor (Intention tremor)" },
+    { code: "G25.3", title: "Myoclonus (Drug-induced myoclonus)", excludes: ["facial myokymia (G51.4)", "myoclonic epilepsy (G40.-)"] },
+    { code: "G25.4", title: "Drug-induced chorea" },
+    { code: "G25.5", title: "Other chorea" },
+    { code: "G25.6", title: "Drug-induced tics and other tics of organic origin" },
+    { code: "G25.8", title: "Other specified extrapyramidal and movement disorders (Restless legs syndrome; Stiff-man syndrome)" },
+    { code: "G25.9", title: "Extrapyramidal and movement disorder, unspecified" }
+  ]},
+  { code: "G26*", chapter: "Ch06", block: "G20-G26 Extrapyramidal and movement disorders", title: "Extrapyramidal and movement disorders in diseases classified elsewhere" },
+
+  { code: "G30", chapter: "Ch06", block: "G30-G32 Other degenerative diseases of the nervous system", title: "Alzheimer disease", excludes: ["dementia in Alzheimer disease (F00.-*)", "senile degeneration of brain NOS (G31.1)"], subcodes: [
+    { code: "G30.0", title: "Alzheimer disease with early onset" },
+    { code: "G30.1", title: "Alzheimer disease with late onset" },
+    { code: "G30.8", title: "Other Alzheimer disease" },
+    { code: "G30.9", title: "Alzheimer disease, unspecified" }
+  ]},
+  { code: "G31", chapter: "Ch06", block: "G30-G32 Other degenerative diseases of the nervous system", title: "Other degenerative diseases of nervous system, not elsewhere classified", excludes: ["Reye syndrome (G93.7)"], subcodes: [
+    { code: "G31.0", title: "Circumscribed brain atrophy (Pick disease; Progressive isolated aphasia)" },
+    { code: "G31.1", title: "Senile degeneration of brain, not elsewhere classified", excludes: ["Alzheimer disease (G30.-)", "senility NOS (R54)"] },
+    { code: "G31.2", title: "Degeneration of nervous system due to alcohol (Alcoholic: cerebellar ataxia, cerebellar degeneration, cerebral degeneration, dysfunction; Marchiafava-Bignami disease)" },
+    { code: "G31.8", title: "Other specified degenerative diseases of nervous system (Grey-matter degeneration [Alpers]; Lewy body disease; Subacute necrotizing encephalopathy [Leigh])" },
+    { code: "G31.9", title: "Degenerative disease of nervous system, unspecified" }
+  ]},
+  { code: "G32*", chapter: "Ch06", block: "G30-G32 Other degenerative diseases of the nervous system", title: "Other degenerative disorders of nervous system in diseases classified elsewhere", subcodes: [
+    { code: "G32.0*", title: "Subacute combined degeneration of spinal cord in diseases classified elsewhere (Subacute combined degeneration of spinal cord in vitamin B12 deficiency (E53.8†))" },
+    { code: "G32.8*", title: "Other specified degenerative disorders of nervous system in diseases classified elsewhere" }
+  ]},
+
+  { code: "G35", chapter: "Ch06", block: "G35-G37 Demyelinating diseases of the central nervous system", title: "Multiple sclerosis (Disseminated sclerosis; Multiple sclerosis: NOS; of brain stem; of cord; generalized)" },
+  { code: "G36", chapter: "Ch06", block: "G35-G37 Demyelinating diseases of the central nervous system", title: "Other acute disseminated demyelination", excludes: ["postinfectious encephalitis and encephalomyelitis NOS (G04.8)"], subcodes: [
+    { code: "G36.0", title: "Neuromyelitis optica [Devic] (Demyelination in optic neuritis)" },
+    { code: "G36.1", title: "Acute and subacute haemorrhagic leucoencephalitis [Hurst]" },
+    { code: "G36.8", title: "Other specified acute disseminated demyelination" },
+    { code: "G36.9", title: "Acute disseminated demyelination, unspecified" }
+  ]},
+  { code: "G37", chapter: "Ch06", block: "G35-G37 Demyelinating diseases of the central nervous system", title: "Other demyelinating diseases of central nervous system", subcodes: [
+    { code: "G37.0", title: "Diffuse sclerosis (Periaxial encephalitis; Schilder disease)", excludes: ["adrenoleukodystrophy (E71.3)"] },
+    { code: "G37.1", title: "Central pontine myelinolysis" },
+    { code: "G37.2", title: "Central myelinolysis of corpus callosum" },
+    { code: "G37.3", title: "Acute transverse myelitis in demyelinating disease of central nervous system" },
+    { code: "G37.4", title: "Subacute necrotizing myelitis" },
+    { code: "G37.5", title: "Concentric sclerosis [Baló]" },
+    { code: "G37.8", title: "Other specified demyelinating diseases of central nervous system" },
+    { code: "G37.9", title: "Demyelinating disease of central nervous system, unspecified" }
+  ]},
+
+  { code: "G40", chapter: "Ch06", block: "G40-G47 Episodic and paroxysmal disorders", title: "Epilepsy", excludes: ["convulsions NOS (R56.8)", "dissociative convulsions (F44.5)", "epilepsia partialis continua [Kozhevnikova] (G40.1)", "febrile convulsions (R56.0)", "myoclonus (G25.3)", "seizure (convulsive) NOS (R56.8)", "status epilepticus (G41.-)", "Todd paralysis (G83.8)"], subcodes: [
+    { code: "G40.0", title: "Localization-related (focal)(partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset (Benign childhood epilepsy with centrotemporal EEG spikes; Childhood epilepsy with occipital EEG spikes)" },
+    { code: "G40.1", title: "Localization-related (focal)(partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures (Attacks without alteration of consciousness; Epilepsia partialis continua [Kozhevnikova])" },
+    { code: "G40.2", title: "Localization-related (focal)(partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures (Attacks with alteration of consciousness, often with automatisms)" },
+    { code: "G40.3", title: "Generalized idiopathic epilepsy and epileptic syndromes (Benign: myoclonic epilepsy of infancy, neonatal convulsions (familial); Childhood absence epilepsy [pyknolepsy]; Epilepsy with grand mal seizures on awakening; Juvenile myoclonic epilepsy [impulsive petit mal]; Nonspecific epileptic seizures: atonic, clonic, myoclonic, tonic, tonic-clonic)" },
+    { code: "G40.4", title: "Other generalized epilepsy and epileptic syndromes (Epilepsy with: myoclonic absences, myoclonic-astatic seizures; Infantile spasms; Lennox-Gastaut syndrome; Salaam attacks; Symptomatic early myoclonic encephalopathy; West syndrome)" },
+    { code: "G40.5", title: "Special epileptic syndromes (Epilepsia partialis continua; Epileptic seizures related to: alcohol, drugs, hormonal changes, sleep deprivation, stress)" },
+    { code: "G40.6", title: "Grand mal seizures, unspecified (with or without petit mal)" },
+    { code: "G40.7", title: "Petit mal, unspecified, without grand mal seizures" },
+    { code: "G40.8", title: "Other epilepsy (Epilepsies and epileptic syndromes undetermined as to whether they are focal or generalized)" },
+    { code: "G40.9", title: "Epilepsy, unspecified (Epileptic: convulsions NOS, fits NOS, seizures NOS)" }
+  ]},
+  { code: "G41", chapter: "Ch06", block: "G40-G47 Episodic and paroxysmal disorders", title: "Status epilepticus", subcodes: [
+    { code: "G41.0", title: "Grand mal status epilepticus (Status epilepticus: tonic-clonic)" },
+    { code: "G41.1", title: "Petit mal status epilepticus (Epileptic absence status)" },
+    { code: "G41.2", title: "Complex partial status epilepticus" },
+    { code: "G41.8", title: "Other status epilepticus" },
+    { code: "G41.9", title: "Status epilepticus, unspecified" }
+  ]},
+  { code: "G43", chapter: "Ch06", block: "G40-G47 Episodic and paroxysmal disorders", title: "Migraine", excludes: ["headache NOS (R51)"], subcodes: [
+    { code: "G43.0", title: "Migraine without aura [common migraine]" },
+    { code: "G43.1", title: "Migraine with aura [classical migraine]" },
+    { code: "G43.2", title: "Status migrainosus" },
+    { code: "G43.3", title: "Complicated migraine" },
+    { code: "G43.8", title: "Other migraine (Ophthalmoplegic migraine; Retinal migraine)" },
+    { code: "G43.9", title: "Migraine, unspecified" }
+  ]},
+  { code: "G44", chapter: "Ch06", block: "G40-G47 Episodic and paroxysmal disorders", title: "Other headache syndromes", excludes: ["atypical facial pain (G50.1)", "headache NOS (R51)", "migraine and other headache syndromes (G43.-)"], subcodes: [
+    { code: "G44.0", title: "Cluster headache syndrome (Chronic paroxysmal hemicrania; Histamine headache)" },
+    { code: "G44.1", title: "Vascular headache, not elsewhere classified" },
+    { code: "G44.2", title: "Tension-type headache" },
+    { code: "G44.3", title: "Chronic post-traumatic headache" },
+    { code: "G44.4", title: "Drug-induced headache, not elsewhere classified" },
+    { code: "G44.8", title: "Other specified headache syndromes" }
+  ]},
+  { code: "G45", chapter: "Ch06", block: "G40-G47 Episodic and paroxysmal disorders", title: "Transient cerebral ischaemic attacks and related syndromes", excludes: ["neonatal cerebral ischaemia (P91.0)"], subcodes: [
+    { code: "G45.0", title: "Vertebro-basilar artery syndrome" },
+    { code: "G45.1", title: "Carotid artery syndrome (hemispheric)" },
+    { code: "G45.2", title: "Multiple and bilateral precerebral artery syndromes" },
+    { code: "G45.3", title: "Amaurosis fugax" },
+    { code: "G45.4", title: "Transient global amnesia", excludes: ["global amnesia NOS (R41.3)"] },
+    { code: "G45.8", title: "Other transient cerebral ischaemic attacks and related syndromes" },
+    { code: "G45.9", title: "Transient cerebral ischaemic attack, unspecified (Arterial spasm (cerebral); Transient cerebral ischaemia NOS)" }
+  ]},
+  { code: "G46*", chapter: "Ch06", block: "G40-G47 Episodic and paroxysmal disorders", title: "Vascular syndromes of brain in cerebrovascular diseases (I60-I67†)", subcodes: [
+    { code: "G46.0*", title: "Middle cerebral artery syndrome (I66.0†)" },
+    { code: "G46.1*", title: "Anterior cerebral artery syndrome (I66.1†)" },
+    { code: "G46.2*", title: "Posterior cerebral artery syndrome (I66.2†)" },
+    { code: "G46.3*", title: "Brain stem stroke syndromes (I60-I67†) (Benedikt syndrome; Claude syndrome; Millard-Gubler syndrome; Wallenberg syndrome)" },
+    { code: "G46.4*", title: "Cerebellar stroke syndrome (I60-I67†)" },
+    { code: "G46.5*", title: "Pure motor lacunar syndrome (I60-I67†)" },
+    { code: "G46.6*", title: "Pure sensory lacunar syndrome (I60-I67†)" },
+    { code: "G46.7*", title: "Other lacunar syndromes (I60-I67†)" },
+    { code: "G46.8*", title: "Other vascular syndromes of brain in cerebrovascular diseases (I60-I67†)" }
+  ]},
+  { code: "G47", chapter: "Ch06", block: "G40-G47 Episodic and paroxysmal disorders", title: "Sleep disorders", excludes: ["nonorganic sleep disorders (F51.-)", "nightmares (F51.5)", "sleep terrors (F51.4)", "sleepwalking (F51.3)"], subcodes: [
+    { code: "G47.0", title: "Disorders of initiating and maintaining sleep [insomnias]" },
+    { code: "G47.1", title: "Disorders of excessive somnolence [hypersomnias]" },
+    { code: "G47.2", title: "Disorders of the sleep-wake schedule (Delayed sleep phase syndrome; Irregular sleep-wake pattern)" },
+    { code: "G47.3", title: "Sleep apnoea (Sleep apnoea: central, obstructive)", excludes: ["Pickwickian syndrome (E66.2)", "sleep apnoea of newborn (P28.3)"] },
+    { code: "G47.4", title: "Narcolepsy and cataplexy" },
+    { code: "G47.8", title: "Other sleep disorders (Kleine-Levin syndrome)" },
+    { code: "G47.9", title: "Sleep disorder, unspecified" }
+  ]},
+
+  { code: "G50", chapter: "Ch06", block: "G50-G59 Nerve, nerve root and plexus disorders", title: "Disorders of trigeminal nerve", excludes: ["postherpetic trigeminal neuralgia (B02.2)", "trigeminal neuralgia NOS (G50.0)"], subcodes: [
+    { code: "G50.0", title: "Trigeminal neuralgia (Syndromes of painful trigeminal nerve)" },
+    { code: "G50.1", title: "Atypical facial pain" },
+    { code: "G50.8", title: "Other disorders of trigeminal nerve" },
+    { code: "G50.9", title: "Disorder of trigeminal nerve, unspecified" }
+  ]},
+  { code: "G51", chapter: "Ch06", block: "G50-G59 Nerve, nerve root and plexus disorders", title: "Facial nerve disorders", excludes: ["geniculate herpes zoster (B02.2)"], subcodes: [
+    { code: "G51.0", title: "Bell palsy (Facial palsy)" },
+    { code: "G51.1", title: "Geniculate ganglionitis", excludes: ["postherpetic geniculate ganglionitis (B02.2)"] },
+    { code: "G51.2", title: "Melkersson syndrome (Melkersson-Rosenthal syndrome)" },
+    { code: "G51.3", title: "Clonic hemifacial spasm" },
+    { code: "G51.4", title: "Facial myokymia" },
+    { code: "G51.8", title: "Other disorders of facial nerve" },
+    { code: "G51.9", title: "Disorder of facial nerve, unspecified" }
+  ]},
+  { code: "G52", chapter: "Ch06", block: "G50-G59 Nerve, nerve root and plexus disorders", title: "Disorders of other cranial nerves", excludes: ["acoustic neuritis in: herpes zoster (B02.2); syphilis (A52.1)", "disorders of: eighth [acoustic] nerve (H93.-); second [optic] nerve (H46, H47.0)"], subcodes: [
+    { code: "G52.0", title: "Disorders of olfactory nerve" },
+    { code: "G52.1", title: "Disorders of glossopharyngeal nerve (Glossopharyngeal neuralgia)" },
+    { code: "G52.2", title: "Disorders of vagus nerve" },
+    { code: "G52.3", title: "Disorders of hypoglossal nerve" },
+    { code: "G52.7", title: "Disorders of multiple cranial nerves (Polyneuritis cranialis)" },
+    { code: "G52.8", title: "Disorders of other specified cranial nerves" },
+    { code: "G52.9", title: "Disorder of cranial nerve, unspecified" }
+  ]},
+  { code: "G53*", chapter: "Ch06", block: "G50-G59 Nerve, nerve root and plexus disorders", title: "Cranial nerve disorders in diseases classified elsewhere", subcodes: [
+    { code: "G53.0*", title: "Postzoster neuralgia (B02.2†)" },
+    { code: "G53.1*", title: "Multiple cranial nerve palsies in infectious and parasitic diseases classified elsewhere (A00-B99†)" },
+    { code: "G53.2*", title: "Multiple cranial nerve palsies in sarcoidosis (D86.8†)" },
+    { code: "G53.3*", title: "Multiple cranial nerve palsies in neoplastic disease (C00-D48†)" },
+    { code: "G53.8*", title: "Other cranial nerve disorders in other diseases classified elsewhere" }
+  ]},
+  { code: "G54", chapter: "Ch06", block: "G50-G59 Nerve, nerve root and plexus disorders", title: "Nerve root and plexus disorders", excludes: ["current nerve root and plexus lesions from trauma - see injury of nerve by body region", "intervertebral disc disorders (M50-M51)", "neuralgia or neuritis NOS (M79.2)"], subcodes: [
+    { code: "G54.0", title: "Brachial plexus disorders (Cervical rib syndrome; Scalenus anterior syndrome; Thoracic outlet syndrome)" },
+    { code: "G54.1", title: "Lumbosacral plexus disorders" },
+    { code: "G54.2", title: "Cervical root disorders, not elsewhere classified" },
+    { code: "G54.3", title: "Thoracic root disorders, not elsewhere classified" },
+    { code: "G54.4", title: "Lumbosacral root disorders, not elsewhere classified" },
+    { code: "G54.5", title: "Neuralgic amyotrophy (Parsonage-Aldren-Turner syndrome; Shoulder-girdle neuritis)" },
+    { code: "G54.6", title: "Phantom limb syndrome with pain" },
+    { code: "G54.7", title: "Phantom limb syndrome without pain (Phantom limb syndrome NOS)" },
+    { code: "G54.8", title: "Other nerve root and plexus disorders" },
+    { code: "G54.9", title: "Nerve root and plexus disorder, unspecified" }
+  ]},
+  { code: "G55*", chapter: "Ch06", block: "G50-G59 Nerve, nerve root and plexus disorders", title: "Nerve root and plexus compressions in diseases classified elsewhere", subcodes: [
+    { code: "G55.0*", title: "Nerve root and plexus compressions in neoplastic disease (C00-D48†)" },
+    { code: "G55.1*", title: "Nerve root and plexus compressions in intervertebral disc disorders (M50-M51†)" },
+    { code: "G55.2*", title: "Nerve root and plexus compressions in spondylosis (M47.-†)" },
+    { code: "G55.3*", title: "Nerve root and plexus compressions in other dorsopathies (M45-M46†, M48.-†, M53-M54†)" },
+    { code: "G55.8*", title: "Nerve root and plexus compressions in other diseases classified elsewhere" }
+  ]},
+  { code: "G56", chapter: "Ch06", block: "G50-G59 Nerve, nerve root and plexus disorders", title: "Mononeuropathies of upper limb", excludes: ["current nerve lesions from trauma - see injury of nerve by body region"], subcodes: [
+    { code: "G56.0", title: "Carpal tunnel syndrome" },
+    { code: "G56.1", title: "Other lesions of median nerve" },
+    { code: "G56.2", title: "Lesion of ulnar nerve (Tardy ulnar nerve palsy)" },
+    { code: "G56.3", title: "Lesion of radial nerve" },
+    { code: "G56.4", title: "Causalgia" },
+    { code: "G56.8", title: "Other mononeuropathies of upper limb (Interdigital neuroma of upper limb; Plantar digital neuroma excluded)" },
+    { code: "G56.9", title: "Mononeuropathy of upper limb, unspecified" }
+  ]},
+  { code: "G57", chapter: "Ch06", block: "G50-G59 Nerve, nerve root and plexus disorders", title: "Mononeuropathies of lower limb", excludes: ["current nerve lesions from trauma - see injury of nerve by body region"], subcodes: [
+    { code: "G57.0", title: "Lesion of sciatic nerve", excludes: ["sciatica: NOS (M54.3); attributed to intervertebral disc disorder (M51.1)"] },
+    { code: "G57.1", title: "Meralgia paraesthetica (Lateral cutaneous nerve of thigh syndrome)" },
+    { code: "G57.2", title: "Lesion of femoral nerve" },
+    { code: "G57.3", title: "Lesion of lateral popliteal nerve (Peroneal nerve palsy)" },
+    { code: "G57.4", title: "Lesion of medial popliteal nerve (Tibial nerve palsy)" },
+    { code: "G57.5", title: "Tarsal tunnel syndrome" },
+    { code: "G57.6", title: "Lesion of plantar nerve (Morton metatarsalgia)" },
+    { code: "G57.8", title: "Other mononeuropathies of lower limb" },
+    { code: "G57.9", title: "Mononeuropathy of lower limb, unspecified" }
+  ]},
+  { code: "G58", chapter: "Ch06", block: "G50-G59 Nerve, nerve root and plexus disorders", title: "Other mononeuropathies", subcodes: [
+    { code: "G58.0", title: "Intercostal neuropathy" },
+    { code: "G58.7", title: "Mononeuritis multiplex" },
+    { code: "G58.8", title: "Other specified mononeuropathies" },
+    { code: "G58.9", title: "Mononeuropathy, unspecified" }
+  ]},
+  { code: "G59*", chapter: "Ch06", block: "G50-G59 Nerve, nerve root and plexus disorders", title: "Mononeuropathy in diseases classified elsewhere", subcodes: [
+    { code: "G59.0*", title: "Diabetic mononeuropathy (E10-E14† with common fourth character .4)" },
+    { code: "G59.8*", title: "Other mononeuropathies in diseases classified elsewhere" }
+  ]},
+
+  { code: "G60", chapter: "Ch06", block: "G60-G64 Polyneuropathies and other disorders of the peripheral nervous system", title: "Hereditary and idiopathic neuropathy", excludes: ["Guillain-Barré syndrome (G61.0)"], subcodes: [
+    { code: "G60.0", title: "Hereditary motor and sensory neuropathy (Charcot-Marie-Tooth disease (peroneal muscular atrophy); Déjerine-Sottas disease; Hereditary motor and sensory neuropathy, types I-IV; Hypertrophic neuropathy of infancy; Roussy-Lévy syndrome)" },
+    { code: "G60.1", title: "Refsum disease" },
+    { code: "G60.2", title: "Neuropathy in association with hereditary ataxia" },
+    { code: "G60.3", title: "Idiopathic progressive neuropathy" },
+    { code: "G60.8", title: "Other hereditary and idiopathic neuropathies (Nelaton syndrome)" },
+    { code: "G60.9", title: "Neuropathy, hereditary and idiopathic, unspecified" }
+  ]},
+  { code: "G61", chapter: "Ch06", block: "G60-G64 Polyneuropathies and other disorders of the peripheral nervous system", title: "Inflammatory polyneuropathy", subcodes: [
+    { code: "G61.0", title: "Guillain-Barré syndrome (Acute (post-)infective polyneuritis)" },
+    { code: "G61.1", title: "Serum neuropathy" },
+    { code: "G61.8", title: "Other inflammatory polyneuropathies" },
+    { code: "G61.9", title: "Inflammatory polyneuropathy, unspecified" }
+  ]},
+  { code: "G62", chapter: "Ch06", block: "G60-G64 Polyneuropathies and other disorders of the peripheral nervous system", title: "Other polyneuropathies", excludes: ["diabetic polyneuropathy (E10-E14† with common fourth character .4)", "neuralgia or neuritis NOS (M79.2)", "peripheral neuropathy in pregnancy (O26.8)"], subcodes: [
+    { code: "G62.0", title: "Drug-induced polyneuropathy" },
+    { code: "G62.1", title: "Alcoholic polyneuropathy" },
+    { code: "G62.2", title: "Polyneuropathy due to other toxic agents" },
+    { code: "G62.8", title: "Other specified polyneuropathies (Radiation-induced polyneuropathy)" },
+    { code: "G62.9", title: "Polyneuropathy, unspecified (Neuropathy NOS)" }
+  ]},
+  { code: "G63*", chapter: "Ch06", block: "G60-G64 Polyneuropathies and other disorders of the peripheral nervous system", title: "Polyneuropathy in diseases classified elsewhere", subcodes: [
+    { code: "G63.0*", title: "Polyneuropathy in infectious and parasitic diseases classified elsewhere (Diphtheria (A36.8†); Infectious mononucleosis (B27.-†); Leprosy (A30.-†); Lyme disease (A69.2†); Mumps (B26.8†); Postherpetic (B02.2†); Late syphilis (A52.1†); Congenital syphilis (A50.4†); Tuberculosis (A17.8†))" },
+    { code: "G63.1*", title: "Polyneuropathy in neoplastic disease (C00-D48†)" },
+    { code: "G63.2*", title: "Diabetic polyneuropathy (E10-E14† with common fourth character .4)" },
+    { code: "G63.3*", title: "Polyneuropathy in other endocrine and metabolic diseases (E00-E07†, E15-E16†, E70-E89†)" },
+    { code: "G63.4*", title: "Polyneuropathy in nutritional deficiency (E40-E64†)" },
+    { code: "G63.5*", title: "Polyneuropathy in systemic connective tissue disorders (M30-M36†)" },
+    { code: "G63.6*", title: "Polyneuropathy in other musculoskeletal disorders (M40-M96†)" },
+    { code: "G63.8*", title: "Polyneuropathy in other diseases classified elsewhere (Uraemic neuropathy (N18.-†))" }
+  ]},
+  { code: "G64", chapter: "Ch06", block: "G60-G64 Polyneuropathies and other disorders of the peripheral nervous system", title: "Other disorders of peripheral nervous system" },
+
+  { code: "G70", chapter: "Ch06", block: "G70-G73 Diseases of myoneural junction and muscle", title: "Myasthenia gravis and other myoneural disorders", excludes: ["botulism (A05.1)", "transient neonatal myasthenia gravis (P96.1)"], subcodes: [
+    { code: "G70.0", title: "Myasthenia gravis" },
+    { code: "G70.1", title: "Toxic myoneural disorders" },
+    { code: "G70.2", title: "Congenital and developmental myasthenia" },
+    { code: "G70.8", title: "Other specified myoneural disorders" },
+    { code: "G70.9", title: "Myoneural disorder, unspecified" }
+  ]},
+  { code: "G71", chapter: "Ch06", block: "G70-G73 Diseases of myoneural junction and muscle", title: "Primary disorders of muscles", excludes: ["arthrogryposis multiplex congenita (Q74.3)", "inborn errors of metabolism (E70-E90)", "metabolic myopathies (E70-E90)", "myositis (M60.-)"], subcodes: [
+    { code: "G71.0", title: "Muscular dystrophy (Benign [Becker]; Duchenne; Emery-Dreifuss; Facioscapulohumeral; Limb-girdle; Ocular; Oculopharyngeal; Scapulohumeral; Severe [Duchenne])" },
+    { code: "G71.1", title: "Myotonic disorders (Dystrophia myotonica [Steinert]; Myotonia congenita [Thomsen, Becker]; Neuromiotonia [Isaacs]; Paramyotonia congenita; Pseudomyotonia)" },
+    { code: "G71.2", title: "Congenital myopathies (Central core disease; Fibre-type disproportion; Minicore disease; Multicore disease; Myotubular (centronuclear) myopathy; Nemaline myopathy)" },
+    { code: "G71.3", title: "Mitochondrial myopathy, not elsewhere classified (Kearns-Sayre syndrome; MELAS syndrome; MERRF syndrome)" },
+    { code: "G71.8", title: "Other primary disorders of muscles" },
+    { code: "G71.9", title: "Primary disorder of muscle, unspecified (Hereditary myopathy NOS)" }
+  ]},
+  { code: "G72", chapter: "Ch06", block: "G70-G73 Diseases of myoneural junction and muscle", title: "Other myopathies", excludes: ["dermatomyositis (M33.-)", "infantile or juvenile dermatomyositis (M33.0)", "ischaemic infarction of muscle (M62.2)", "myositis (M60.-)", "polymyositis (M33.2)"], subcodes: [
+    { code: "G72.0", title: "Drug-induced myopathy" },
+    { code: "G72.1", title: "Alcoholic myopathy" },
+    { code: "G72.2", title: "Myopathy due to other toxic agents" },
+    { code: "G72.3", title: "Periodic paralysis (Familial periodic paralysis: hypokalaemic, hyperkalaemic, normokalaemic)" },
+    { code: "G72.4", title: "Inflammatory myopathy, not elsewhere classified (Inclusion body myositis)" },
+    { code: "G72.8", title: "Other specified myopathies" },
+    { code: "G72.9", title: "Myopathy, unspecified" }
+  ]},
+  { code: "G73*", chapter: "Ch06", block: "G70-G73 Diseases of myoneural junction and muscle", title: "Disorders of myoneural junction and muscle in diseases classified elsewhere", subcodes: [
+    { code: "G73.0*", title: "Myasthenic syndromes in endocrine diseases (Diabetic amyotrophy (E10-E14† with common fourth character .4); Thyrotoxicosis [hyperthyroidism] (E05.-†))" },
+    { code: "G73.1*", title: "Lambert-Eaton syndrome (C00-D48†)" },
+    { code: "G73.2*", title: "Other myasthenic syndromes in neoplastic disease (C00-D48†)" },
+    { code: "G73.3*", title: "Myasthenic syndromes in other diseases classified elsewhere" },
+    { code: "G73.4*", title: "Myopathy in infectious and parasitic diseases classified elsewhere (A00-B99†)" },
+    { code: "G73.5*", title: "Myopathy in endocrine diseases (Hyperparathyroidism (E21.-†); Hypoparathyroidism (E20.-†); Thyrotoxicosis [hyperthyroidism] (E05.-†))" },
+    { code: "G73.6*", title: "Myopathy in metabolic diseases (Glycogen storage disease (E74.0†); Lipid storage disorders (E75.-†))" },
+    { code: "G73.7*", title: "Myopathy in other diseases classified elsewhere" }
+  ]},
+
+  { code: "G80", chapter: "Ch06", block: "G80-G83 Cerebral palsy and other paralytic syndromes", title: "Cerebral palsy", excludes: ["hereditary spastic paraplegia (G11.4)"], subcodes: [
+    { code: "G80.0", title: "Spastic quadriplegic cerebral palsy (Congenital spastic paralysis (cerebral))" },
+    { code: "G80.1", title: "Spastic diplegic cerebral palsy" },
+    { code: "G80.2", title: "Spastic hemiplegic cerebral palsy" },
+    { code: "G80.3", title: "Dyskinetic cerebral palsy (Athetoid cerebral palsy; Dystonic cerebral palsy)" },
+    { code: "G80.4", title: "Ataxic cerebral palsy" },
+    { code: "G80.8", title: "Other cerebral palsy (Mixed cerebral palsy syndromes)" },
+    { code: "G80.9", title: "Cerebral palsy, unspecified (Cerebral palsy NOS)" }
+  ]},
+  { code: "G81", chapter: "Ch06", block: "G80-G83 Cerebral palsy and other paralytic syndromes", title: "Hemiplegia", excludes: ["congenital and infantile cerebral palsy (G80.-)"], subcodes: [
+    { code: "G81.0", title: "Flaccid hemiplegia" },
+    { code: "G81.1", title: "Spastic hemiplegia" },
+    { code: "G81.9", title: "Hemiplegia, unspecified" }
+  ]},
+  { code: "G82", chapter: "Ch06", block: "G80-G83 Cerebral palsy and other paralytic syndromes", title: "Paraplegia and tetraplegia", excludes: ["congenital and infantile cerebral palsy (G80.-)"], subcodes: [
+    { code: "G82.0", title: "Flaccid paraplegia" },
+    { code: "G82.1", title: "Spastic paraplegia" },
+    { code: "G82.2", title: "Paraplegia, unspecified (Paralysis of both lower limbs NOS; Paraplegia (lower) NOS)" },
+    { code: "G82.3", title: "Flaccid tetraplegia" },
+    { code: "G82.4", title: "Spastic tetraplegia" },
+    { code: "G82.5", title: "Tetraplegia, unspecified (Quadriplegia NOS)" }
+  ]},
+  { code: "G83", chapter: "Ch06", block: "G80-G83 Cerebral palsy and other paralytic syndromes", title: "Other paralytic syndromes", excludes: ["paralytic syndromes specified as: congenital and infantile cerebral palsy (G80.-); current injury - see injury of nerve by body region"], subcodes: [
+    { code: "G83.0", title: "Diplegia of upper limbs" },
+    { code: "G83.1", title: "Monoplegia of lower limb" },
+    { code: "G83.2", title: "Monoplegia of upper limb" },
+    { code: "G83.3", title: "Monoplegia, unspecified" },
+    { code: "G83.4", title: "Cauda equina syndrome (Neurogenic bladder due to cauda equina lesion)" },
+    { code: "G83.8", title: "Other specified paralytic syndromes (Todd paralysis (postepileptic))" },
+    { code: "G83.9", title: "Paralytic syndrome, unspecified" }
+  ]},
+
+  { code: "G90", chapter: "Ch06", block: "G90-G99 Other disorders of the nervous system", title: "Disorders of autonomic nervous system", excludes: ["carotid sinus syncope (I95.1)"], subcodes: [
+    { code: "G90.0", title: "Idiopathic peripheral autonomic neuropathy (Carotid sinus neuropathy)" },
+    { code: "G90.1", title: "Familial dysautonomia [Riley-Day]" },
+    { code: "G90.2", title: "Horner syndrome (Bernard(-Horner) syndrome)" },
+    { code: "G90.3", title: "Multi-system degeneration (Shy-Drager syndrome)", excludes: ["orthostatic hypotension NOS (I95.1)"] },
+    { code: "G90.4", title: "Autonomic dysreflexia" },
+    { code: "G90.8", title: "Other disorders of autonomic nervous system" },
+    { code: "G90.9", title: "Disorder of autonomic nervous system, unspecified" }
+  ]},
+  { code: "G91", chapter: "Ch06", block: "G90-G99 Other disorders of the nervous system", title: "Hydrocephalus", excludes: ["congenital hydrocephalus (Q03.-)", "hydrocephalus due to congenital toxoplasmosis (P37.1)"], subcodes: [
+    { code: "G91.0", title: "Communicating hydrocephalus" },
+    { code: "G91.1", title: "Obstructive hydrocephalus" },
+    { code: "G91.2", title: "Normal-pressure hydrocephalus" },
+    { code: "G91.3", title: "Post-traumatic hydrocephalus, unspecified" },
+    { code: "G91.8", title: "Other hydrocephalus" },
+    { code: "G91.9", title: "Hydrocephalus, unspecified" }
+  ]},
+  { code: "G92", chapter: "Ch06", block: "G90-G99 Other disorders of the nervous system", title: "Toxic encephalopathy" },
+  { code: "G93", chapter: "Ch06", block: "G90-G99 Other disorders of the nervous system", title: "Other disorders of brain", excludes: ["inflammatory diseases of brain (G00-G09)", "macrocephaly (Q75.3)", "microcephaly (Q02)", "Reye syndrome (G93.7)"], subcodes: [
+    { code: "G93.0", title: "Cerebral cysts (Arachnoid cyst; Porencephalic cyst)", excludes: ["acquired periventricular cysts of newborn (P91.1)", "congenital cerebral cyst (Q04.6)"] },
+    { code: "G93.1", title: "Anoxic brain damage, not elsewhere classified", excludes: ["anoxic brain damage complicating: abortion, ectopic or molar pregnancy (O00-O07, O08.8); labour, delivery or puerperium (O29.2, O74.3, O89.2, O99.4); surgical and medical care (T80-T88)", "hypoxia of newborn (P20-P21)", "resuscitation-related (P20-P21)"] },
+    { code: "G93.2", title: "Benign intracranial hypertension (Pseudotumour cerebri)", excludes: ["hypertensive encephalopathy (I67.4)"] },
+    { code: "G93.3", title: "Postviral fatigue syndrome (Benign myalgic encephalomyelitis)" },
+    { code: "G93.4", title: "Encephalopathy, unspecified" },
+    { code: "G93.5", title: "Compression of brain (Compression of brain stem; Herniation of brain)", excludes: ["traumatic compression of brain (diffuse) (S06.2); focal (S06.3)"] },
+    { code: "G93.6", title: "Cerebral oedema", excludes: ["cerebral oedema: due to birth injury (P11.0); due to trauma (S06.1); nontraumatic due to newborn hypoxia (P52.-)"] },
+    { code: "G93.7", title: "Reye syndrome" },
+    { code: "G93.8", title: "Other specified disorders of brain" },
+    { code: "G93.9", title: "Disorder of brain, unspecified" }
+  ]},
+  { code: "G94*", chapter: "Ch06", block: "G90-G99 Other disorders of the nervous system", title: "Other disorders of brain in diseases classified elsewhere", subcodes: [
+    { code: "G94.0*", title: "Hydrocephalus in infectious and parasitic diseases classified elsewhere (A00-B99†)" },
+    { code: "G94.1*", title: "Hydrocephalus in neoplastic disease (C00-D48†)" },
+    { code: "G94.2*", title: "Hydrocephalus in other diseases classified elsewhere" },
+    { code: "G94.8*", title: "Other specified disorders of brain in diseases classified elsewhere" }
+  ]},
+  { code: "G95", chapter: "Ch06", block: "G90-G99 Other disorders of the nervous system", title: "Other diseases of spinal cord", excludes: ["myelitis (G04.-)"], subcodes: [
+    { code: "G95.0", title: "Syringomyelia and syringobulbia" },
+    { code: "G95.1", title: "Vascular myelopathies (Acute infarction of spinal cord (embolic)(nonembolic); Arterial thrombosis of spinal cord; Haematomyelia; Nonpyogenic intraspinal phlebitis and thrombophlebitis; Spinal cord oedema; Subacute necrotic myelopathy)" },
+    { code: "G95.2", title: "Cord compression, unspecified" },
+    { code: "G95.8", title: "Other specified diseases of spinal cord (Bladder dysfunction due to spinal cord lesion; Neurogenic bladder NOS; Spinal cord bladder NOS)", excludes: ["neurogenic bladder: due to cauda equina lesion (G83.4); uninhibited NOS (N31.0)"] },
+    { code: "G95.9", title: "Disease of spinal cord, unspecified (Myelopathy NOS)" }
+  ]},
+  { code: "G96", chapter: "Ch06", block: "G90-G99 Other disorders of the nervous system", title: "Other disorders of central nervous system", subcodes: [
+    { code: "G96.0", title: "Cerebrospinal fluid leak (Cranial CSF leak; Spinal CSF leak)", excludes: ["cerebrospinal fluid leak from spinal puncture (G97.0)"] },
+    { code: "G96.1", title: "Disorders of meninges, not elsewhere classified (Adhesions of meningeal (cerebral)(spinal); Cyst of cerebral meninges NOS; Meningeal fibrosis NOS; Meningitis: adhesive, chronic, serous)", excludes: ["calcification or ossification of meninges (G96.8)" ] },
+    { code: "G96.8", title: "Other specified disorders of central nervous system (Calcification or ossification of meninges)" },
+    { code: "G96.9", title: "Disorder of central nervous system, unspecified" }
+  ]},
+  { code: "G97", chapter: "Ch06", block: "G90-G99 Other disorders of the nervous system", title: "Postprocedural disorders of nervous system, not elsewhere classified", subcodes: [
+    { code: "G97.0", title: "Cerebrospinal fluid leak from spinal puncture" },
+    { code: "G97.1", title: "Other reaction to spinal and lumbar puncture" },
+    { code: "G97.2", title: "Postprocedural intracranial hypotension (Intracranial hypotension following ventricular shunting)" },
+    { code: "G97.8", title: "Other postprocedural disorders of nervous system" },
+    { code: "G97.9", title: "Postprocedural disorder of nervous system, unspecified" }
+  ]},
+  { code: "G98*", chapter: "Ch06", block: "G90-G99 Other disorders of the nervous system", title: "Other disorders of nervous system in diseases classified elsewhere" },
+  { code: "G99*", chapter: "Ch06", block: "G90-G99 Other disorders of the nervous system", title: "Other disorders of nervous system in diseases classified elsewhere", subcodes: [
+    { code: "G99.0*", title: "Autonomic neuropathy in endocrine and metabolic diseases (Diabetic autonomic neuropathy (E10-E14† with common fourth character .4); Amyloidosis (E85.-†))" },
+    { code: "G99.1*", title: "Other disorders of autonomic nervous system in other diseases classified elsewhere" },
+    { code: "G99.2*", title: "Myelopathy in diseases classified elsewhere (Anterior spinal artery and vertebral artery compression syndromes (M47.0†); Myelopathy in: intervertebral disc disorders (M50.0†, M51.0†), neoplastic disease (C00-D48†), spondylosis (M47.-†))" },
+    { code: "G99.8*", title: "Other specified disorders of nervous system in diseases classified elsewhere" }
+  ]},
       { code: "H10", chapter: "Ch07", block: "H10–H13 Disorders of conjunctiva", title: "Conjunctivitis", subcodes: [{ code: "H10.9", title: "Conjunctivitis, unspecified" }] },
       { code: "H25", chapter: "Ch07", block: "H25–H28 Disorders of lens", title: "Senile cataract", subcodes: [{ code: "H25.9", title: "Senile cataract, unspecified" }] },
       { code: "H40", chapter: "Ch07", block: "H40–H42 Glaucoma", title: "Glaucoma", subcodes: [{ code: "H40.9", title: "Glaucoma, unspecified" }] },
