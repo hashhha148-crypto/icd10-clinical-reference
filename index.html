@@ -354,7 +354,7 @@
         chapter: "Ch01",
         block: "A00–A09 Intestinal infectious diseases",
         title: "Cholera",
-        includes: ["Infection due to Vibrio cholerae"],
+        includes: ["infection due to Vibrio cholerae"],
         subcodes: [
           { code: "A00.0", title: "Cholera due to Vibrio cholerae 01, biovar cholerae (Classical cholera)" },
           { code: "A00.1", title: "Cholera due to Vibrio cholerae 01, biovar eltor (Cholera eltor)" },
@@ -379,7 +379,7 @@
         chapter: "Ch01",
         block: "A00–A09 Intestinal infectious diseases",
         title: "Other Salmonella infections",
-        includes: ["Incl.: infection or foodborne intoxication due to any Salmonella species other than S. typhi and S. paratyphi"],
+        includes: ["infection or foodborne intoxication due to any Salmonella species other than S. typhi and S. paratyphi"],
         subcodes: [
           { code: "A02.0", title: "Salmonella enteritis (Salmonellosis)" },
           { code: "A02.1", title: "Salmonella sepsis" },
@@ -1043,6 +1043,178 @@
         ]
       },
       {
+        code: "A60",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Anogenital herpesviral [herpes simplex] infection",
+        subcodes: [
+          { code: "A60.0", title: "Herpesviral infection of genitalia and urogenital tract (Herpesviral infection of genital tract: female† (N77.0–N77.1*), male† (N51.-*))", pairCode: "N77.0*" },
+          { code: "A60.1", title: "Herpesviral infection of perianal skin and rectum" },
+          { code: "A60.9", title: "Anogenital herpesviral infection, unspecified" }
+        ]
+      },
+      {
+        code: "A63",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Other predominantly sexually transmitted diseases, not elsewhere classified",
+        excludes: ["molluscum contagiosum (B08.1)", "papilloma of cervix (D26.0)"],
+        subcodes: [
+          { code: "A63.0", title: "Anogenital (venereal) warts" },
+          { code: "A63.8", title: "Other specified predominantly sexually transmitted diseases" }
+        ]
+      },
+      {
+        code: "A64",
+        chapter: "Ch01",
+        block: "A50–A64 Infections with a predominantly sexual mode of transmission",
+        title: "Unspecified sexually transmitted disease (Venereal disease NOS)"
+      },
+      {
+        code: "A65",
+        chapter: "Ch01",
+        block: "A65–A69 Other spirochaetal diseases",
+        title: "Nonvenereal syphilis (Bejel; Endemic syphilis; Njovera)",
+        excludes: ["leptospirosis (A27.-)", "syphilis (A50–A53)"]
+      },
+      {
+        code: "A66",
+        chapter: "Ch01",
+        block: "A65–A69 Other spirochaetal diseases",
+        title: "Yaws (Bouba; Framboesia (tropica); Pian)",
+        subcodes: [
+          { code: "A66.0", title: "Initial lesions of yaws (Chancre of yaws; Framboesia, initial or primary; Initial framboesial ulcer; Mother yaw)" },
+          { code: "A66.1", title: "Multiple papillomata and wet crab yaws (Framboesioma; Pianoma; Plantar or palmar papilloma of yaws)" },
+          { code: "A66.2", title: "Other early skin lesions of yaws (Cutaneous yaws, less than five years after infection; Early yaws (cutaneous)(macular)(maculopapular)(micropapular)(papular); Framboeside of early yaws)" },
+          { code: "A66.3", title: "Hyperkeratosis of yaws (Ghoul hand; Hyperkeratosis, palmar or plantar (early)(late) due to yaws; Worm-eaten soles)" },
+          { code: "A66.4", title: "Gummata and ulcers of yaws (Gummatous framboeside; Nodular late yaws (ulcerated))" },
+          { code: "A66.5", title: "Gangosa (Rhinopharyngitis mutilans)" },
+          { code: "A66.6", title: "Bone and joint lesions of yaws (Ganglion, Hydrarthrosis, Osteitis, Periostitis (hypertrophic) — of yaws (early)(late); Goundou, Gumma, bone, Gummatous osteitis or periostitis — of yaws (late))" },
+          { code: "A66.7", title: "Other manifestations of yaws (Juxta-articular nodules of yaws; Mucosal yaws)" },
+          { code: "A66.8", title: "Latent yaws (Yaws without clinical manifestations, with positive serology)" },
+          { code: "A66.9", title: "Yaws, unspecified" }
+        ]
+      },
+      {
+        code: "A67",
+        chapter: "Ch01",
+        block: "A65–A69 Other spirochaetal diseases",
+        title: "Pinta [carate]",
+        subcodes: [
+          { code: "A67.0", title: "Primary lesions of pinta (Chancre (primary), Papule (primary) — of pinta [carate])" },
+          { code: "A67.1", title: "Intermediate lesions of pinta (Erythematous plaques, Hyperchromic lesions, Hyperkeratosis, Pintids — of pinta [carate])" },
+          { code: "A67.2", title: "Late lesions of pinta (Cardiovascular lesions† (I98.1*); Skin lesions: achromic, cicatricial, dyschromic — of pinta [carate])", pairCode: "I98.1*" },
+          { code: "A67.3", title: "Mixed lesions of pinta (Achromic with hyperchromic skin lesions of pinta [carate])" },
+          { code: "A67.9", title: "Pinta, unspecified" }
+        ]
+      },
+      {
+        code: "A68",
+        chapter: "Ch01",
+        block: "A65–A69 Other spirochaetal diseases",
+        title: "Relapsing fevers",
+        includes: ["recurrent fever"],
+        excludes: ["Lyme disease (A69.2)"],
+        subcodes: [
+          { code: "A68.0", title: "Louse-borne relapsing fever (Relapsing fever due to Borrelia recurrentis)" },
+          { code: "A68.1", title: "Tick-borne relapsing fever (Relapsing fever due to any Borrelia species other than Borrelia recurrentis)" },
+          { code: "A68.9", title: "Relapsing fever, unspecified" }
+        ]
+      },
+      {
+        code: "A69",
+        chapter: "Ch01",
+        block: "A65–A69 Other spirochaetal diseases",
+        title: "Other spirochaetal infections",
+        subcodes: [
+          { code: "A69.0", title: "Necrotizing ulcerative stomatitis (Cancrum oris; Fusospirochaetal gangrene; Noma; Stomatitis gangrenosa)" },
+          { code: "A69.1", title: "Other Vincent infections (Fusospirochaetal pharyngitis; Necrotizing ulcerative (acute): gingivitis, gingivostomatitis; Spirochaetal stomatitis; Trench mouth; Vincent: angina, gingivitis)" },
+          { code: "A69.2", title: "Lyme disease (Erythema chronicum migrans due to Borrelia burgdorferi)" },
+          { code: "A69.8", title: "Other specified spirochaetal infections" },
+          { code: "A69.9", title: "Spirochaetal infection, unspecified" }
+        ]
+      },
+      {
+        code: "A70",
+        chapter: "Ch01",
+        block: "A70–A74 Other diseases caused by chlamydiae",
+        title: "Chlamydia psittaci infection (Ornithosis; Parrot fever; Psittacosis)"
+      },
+      {
+        code: "A71",
+        chapter: "Ch01",
+        block: "A70–A74 Other diseases caused by chlamydiae",
+        title: "Trachoma",
+        excludes: ["sequelae of trachoma (B94.0)"],
+        subcodes: [
+          { code: "A71.0", title: "Initial stage of trachoma (Trachoma dubium)" },
+          { code: "A71.1", title: "Active stage of trachoma (Granular conjunctivitis (trachomatous); Trachomatous: follicular conjunctivitis, pannus)" },
+          { code: "A71.9", title: "Trachoma, unspecified" }
+        ]
+      },
+      {
+        code: "A74",
+        chapter: "Ch01",
+        block: "A70–A74 Other diseases caused by chlamydiae",
+        title: "Other diseases caused by chlamydiae",
+        excludes: [
+          "chlamydial pneumonia (J16.0)",
+          "neonatal chlamydial: conjunctivitis (P39.1), pneumonia (P23.1)",
+          "sexually transmitted chlamydial diseases (A55–A56)"
+        ],
+        subcodes: [
+          { code: "A74.0†", title: "Chlamydial conjunctivitis (H13.1*) (Paratrachoma)", pairCode: "H13.1*" },
+          { code: "A74.8", title: "Other chlamydial diseases (Chlamydial peritonitis† (K67.0*))", pairCode: "K67.0*" },
+          { code: "A74.9", title: "Chlamydial infection, unspecified (Chlamydiosis NOS)" }
+        ]
+      },
+      {
+        code: "A75",
+        chapter: "Ch01",
+        block: "A75–A79 Rickettsioses",
+        title: "Typhus fever",
+        excludes: ["rickettsiosis due to Neorickettsia sennetsu [Ehrlichia sennetsu] (A79.8)"],
+        subcodes: [
+          { code: "A75.0", title: "Epidemic louse-borne typhus fever due to Rickettsia prowazekii (Classical typhus (fever); Epidemic (louse-borne) typhus)" },
+          { code: "A75.1", title: "Recrudescent typhus [Brill disease] (Brill–Zinsser disease)" },
+          { code: "A75.2", title: "Typhus fever due to Rickettsia typhi (Murine (flea-borne) typhus)" },
+          { code: "A75.3", title: "Typhus fever due to Rickettsia tsutsugamushi (Scrub (mite-borne) typhus; Tsutsugamushi fever)" },
+          { code: "A75.9", title: "Typhus fever, unspecified (Typhus (fever) NOS)" }
+        ]
+      },
+      {
+        code: "A77",
+        chapter: "Ch01",
+        block: "A75–A79 Rickettsioses",
+        title: "Spotted fever [tick-borne rickettsioses]",
+        subcodes: [
+          { code: "A77.0", title: "Spotted fever due to Rickettsia rickettsii (Rocky Mountain spotted fever; Sao Paulo fever)" },
+          { code: "A77.1", title: "Spotted fever due to Rickettsia conorii (African tick typhus; Boutonneuse fever; India tick typhus; Kenya tick typhus; Marseilles fever; Mediterranean tick fever)" },
+          { code: "A77.2", title: "Spotted fever due to Rickettsia sibirica (North Asian tick fever; Siberian tick typhus)" },
+          { code: "A77.3", title: "Spotted fever due to Rickettsia australis (Queensland tick typhus)" },
+          { code: "A77.8", title: "Other spotted fevers" },
+          { code: "A77.9", title: "Spotted fever, unspecified (Tick-borne typhus NOS)" }
+        ]
+      },
+      {
+        code: "A78",
+        chapter: "Ch01",
+        block: "A75–A79 Rickettsioses",
+        title: "Q fever (Infection due to Coxiella burnetii; Nine Mile fever; quadrilateral fever)"
+      },
+      {
+        code: "A79",
+        chapter: "Ch01",
+        block: "A75–A79 Rickettsioses",
+        title: "Other rickettsioses",
+        subcodes: [
+          { code: "A79.0", title: "Trench fever (Quintan fever; Wolhynian fever)" },
+          { code: "A79.1", title: "Rickettsialpox due to Rickettsia akari (Kew Garden fever; Vesicular rickettsiosis)" },
+          { code: "A79.8", title: "Other specified rickettsioses (Rickettsiosis due to Neorickettsia sennetsu [Ehrlichia sennetsu])" },
+          { code: "A79.9", title: "Rickettsiosis, unspecified (Rickettsial infection NOS)" }
+        ]
+      },
+      {
         code: "A90",
         chapter: "Ch01",
         block: "A90–A99 Arthropod-borne viral fevers and viral haemorrhagic fevers",
@@ -1267,15 +1439,16 @@
           ? `<span class="px-1.5 py-0.5 rounded text-[11px] font-mono-code font-semibold bg-indigo-100 text-indigo-700 border border-indigo-200">* Asterisk</span>`
           : "";
 
-        const includesHtml = item.includes && item.includes.length
-          ? `<div class="mt-2 text-xs bg-emerald-50/80 border border-emerald-200/80 rounded-md px-3 py-1.5 text-emerald-900">
-               <span class="font-bold text-emerald-700 mr-1">Includes:</span> ${item.includes.join("; ")}
-             </div>`
-          : "";
-
-        const excludesHtml = item.excludes && item.excludes.length
-          ? `<div class="mt-1.5 text-xs bg-amber-50/80 border border-amber-200/80 rounded-md px-3 py-1.5 text-amber-900">
-               <span class="font-bold text-amber-700 mr-1">Excludes:</span> ${item.excludes.join("; ")}
+        const notesParts = [];
+        if (item.includes && item.includes.length) {
+          notesParts.push(`Incl.: ${item.includes.join("; ")}`);
+        }
+        if (item.excludes && item.excludes.length) {
+          notesParts.push(`Excl.: ${item.excludes.join("; ")}`);
+        }
+        const notesHtml = notesParts.length
+          ? `<div class="mt-1.5 pl-3 sm:pl-14 text-xs text-slate-600 leading-relaxed">
+               <div class="border-l-2 border-slate-300 pl-3">${notesParts.join(" | ")}</div>
              </div>`
           : "";
 
@@ -1327,8 +1500,7 @@
               <h3 class="text-sm sm:text-base font-bold text-slate-900">${item.title}</h3>
             </div>
 
-            ${includesHtml}
-            ${excludesHtml}
+            ${notesHtml}
             ${subcodesHtml}
           </div>
         `;
@@ -1467,7 +1639,7 @@
           addUnique(complication, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับภาวะแทรกซ้อน/อาการแสดงที่ระบุ");
         } else if (entry.code === "I10" || q.includes("ร่วม") || q.includes("comorbid") || q.includes("ความดัน")) {
           addUnique(comorbid, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับโรคร่วมในฐานข้อมูล");
-        } else if (q.includes("สาเหตุ") || q.includes("เชื้อ") || q.includes("staphylococcus") || q.includes("aureus") || q.includes("salmonella") || q.includes("vibrio") || q.includes("e. coli") || q.includes("shigella") || q.includes("rotavirus") || q.includes("giardia") || q.includes("brucella") || q.includes("leptospira") || q.includes("bordetella")) {
+        } else if (q.includes("สาเหตุ") || q.includes("เชื้อ") || q.includes("staphylococcus") || q.includes("aureus") || q.includes("salmonella") || q.includes("vibrio") || q.includes("e. coli") || q.includes("shigella") || q.includes("rotavirus") || q.includes("giardia") || q.includes("brucella") || q.includes("leptospira") || q.includes("bordetella") || q.includes("borrelia") || q.includes("rickettsia") || q.includes("chlamydia") || q.includes("coxiella")) {
           addUnique(external, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับเชื้อก่อโรค/สาเหตุที่ระบุในฐานข้อมูล");
         } else {
           addUnique(primary, entry, codeHit ? `ตรงกับรหัส ${entry.code} ในฐานข้อมูล` : "ตรงกับคำวินิจฉัย/อาการหลักในฐานข้อมูล");
@@ -1525,6 +1697,30 @@
       if (q.includes("gonococcal") || q.includes("gonorrhea") || q.includes("neisseria gonorrhoeae")) {
         const gono = flat.find(c => c.code === "A54.9");
         if (gono && primary.length === 0) addUnique(primary, gono, "จับคู่รหัส Gonococcal infection ในฐานข้อมูล");
+      }
+      if (q.includes("herpes") || q.includes("anogenital")) {
+        const herp = flat.find(c => c.code === "A60.9");
+        if (herp && primary.length === 0) addUnique(primary, herp, "จับคู่รหัส Anogenital herpesviral infection ในฐานข้อมูล");
+      }
+      if (q.includes("yaws") || q.includes("framboesia") || q.includes("pian")) {
+        const yaws = flat.find(c => c.code === "A66.9");
+        if (yaws && primary.length === 0) addUnique(primary, yaws, "จับคู่รหัส Yaws ในฐานข้อมูล");
+      }
+      if (q.includes("lyme") || q.includes("borrelia burgdorferi")) {
+        const lyme = flat.find(c => c.code === "A69.2");
+        if (lyme && primary.length === 0) addUnique(primary, lyme, "จับคู่รหัส Lyme disease ในฐานข้อมูล");
+      }
+      if (q.includes("trachoma")) {
+        const trach = flat.find(c => c.code === "A71.9");
+        if (trach && primary.length === 0) addUnique(primary, trach, "จับคู่รหัส Trachoma ในฐานข้อมูล");
+      }
+      if (q.includes("typhus") || q.includes("scrub") || q.includes("tsutsugamushi") || q.includes("rickettsia")) {
+        const typh = flat.find(c => q.includes("scrub") || q.includes("tsutsugamushi") ? c.code === "A75.3" : c.code === "A75.9");
+        if (typh && primary.length === 0) addUnique(primary, typh, "จับคู่รหัส Typhus fever ในฐานข้อมูล");
+      }
+      if (q.includes("q fever") || q.includes("coxiella")) {
+        const qf = flat.find(c => c.code === "A78");
+        if (qf && primary.length === 0) addUnique(primary, qf, "จับคู่รหัส Q fever ในฐานข้อมูล");
       }
       if (q.includes("tuberculosis") || q.includes("tb") || q.includes("วัณโรค")) {
         const tbLung = flat.find(c => c.code === "A15.0");
