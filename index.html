@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ICD-10 Tabular List &amp; Clinical Coding Assistant (Ch. I–III)</title>
+  <title>ICD-10 Tabular List &amp; Clinical Coding Assistant (Chapter I–XXII)</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap');
@@ -30,7 +30,7 @@
           </span>
         </div>
         <h1 class="text-lg sm:text-xl font-bold mt-1 tracking-tight">
-          ระบบค้นหาและช่วยวิเคราะห์รหัสโรค ICD-10 (บทที่ I–III)
+          ระบบค้นหาและช่วยวิเคราะห์รหัสโรค ICD-10 (Chapter I–XXII)
         </h1>
       </div>
 
@@ -231,17 +231,6 @@
       { id: "Ch22", code: "Chapter XXII", range: "U00–U99", title: "Codes for special purposes" }
     ];
 
-   function populateChapterSelect() {
-      const select = document.getElementById("chapterFilter");
-      if (!select) return;
-      const options = [
-        '<option value="ALL">ทุกบท (Chapter I–XXII)</option>',
-        ...ICD10_CHAPTERS.map(
-          (ch) => `<option value="${escapeHtml(ch.id)}">${escapeHtml(ch.code)} (${escapeHtml(ch.range)}) — ${escapeHtml(ch.title)}</option>`
-        )
-      ];
-      select.innerHTML = options.join("");
-    }
     const ICD10_DATABASE = [
       {
         code: "A00",
@@ -4040,7 +4029,7 @@
         chapter: "Ch02",
         block: "D37–D48 Neoplasms of uncertain or unknown behaviour",
         title: "Neoplasm of uncertain or unknown behaviour of middle ear and respiratory and intrathoracic organs",
-        excludes: ["pleura (D38.2)"],
+        excludes: ["mesothelial tissue (D45)"],
         subcodes: [
           { code: "D38.0", title: "Larynx" },
           { code: "D38.1", title: "Trachea, bronchus and lung" },
@@ -4059,7 +4048,7 @@
         subcodes: [
           { code: "D39.0", title: "Uterus" },
           { code: "D39.1", title: "Ovary" },
-          { code: "D39.2", title: "Placenta (Chorioadenoma destruens; Hydatidiform mole, invasive or malignant)" },
+          { code: "D39.2", title: "Placenta (Chorioadenoma destruens; Hydatidiform mole: invasive, malignant)" },
           { code: "D39.7", title: "Other female genital organs" },
           { code: "D39.9", title: "Female genital organ, unspecified" }
         ]
@@ -4085,6 +4074,7 @@
           { code: "D41.0", title: "Kidney" },
           { code: "D41.1", title: "Renal pelvis" },
           { code: "D41.2", title: "Ureter" },
+          { code: "D41.3", title: "Urethra" },
           { code: "D41.4", title: "Bladder" },
           { code: "D41.7", title: "Other urinary organs" },
           { code: "D41.9", title: "Urinary organ, unspecified" }
@@ -4160,9 +4150,9 @@
         block: "D37–D48 Neoplasms of uncertain or unknown behaviour",
         title: "Other neoplasms of uncertain or unknown behaviour of lymphoid, haematopoietic and related tissue",
         subcodes: [
-          { code: "D47.0", title: "Histiocytic and mast cell tumours of uncertain and unknown behaviour (Mast cell tumour NOS; Mastocytoma NOS)" },
+          { code: "D47.0", title: "Histiocytic and mast cell tumours of uncertain and unknown behaviour" },
           { code: "D47.1", title: "Chronic myeloproliferative disease" },
-          { code: "D47.2", title: "Monoclonal gammopathy" },
+          { code: "D47.2", title: "Monoclonal gammopathy of undetermined significance [MGUS]" },
           { code: "D47.3", title: "Essential (haemorrhagic) thrombocythaemia" },
           { code: "D47.7", title: "Other specified neoplasms of uncertain or unknown behaviour of lymphoid, haematopoietic and related tissue" },
           { code: "D47.9", title: "Neoplasm of uncertain or unknown behaviour of lymphoid, haematopoietic and related tissue, unspecified" }
@@ -4173,15 +4163,15 @@
         chapter: "Ch02",
         block: "D37–D48 Neoplasms of uncertain or unknown behaviour",
         title: "Neoplasm of uncertain or unknown behaviour of other and unspecified sites",
-        excludes: ["neoplasm of uncertain or unknown behaviour of: bone and articular cartilage (D48.0), connective and other soft tissue (D48.1), peripheral nerves and autonomic nervous system (D48.2), retroperitoneum and peritoneum (D48.4), skin (D48.5)"],
+        excludes: ["neoplasm of uncertain or unknown behaviour of: bone and articular cartilage (D48.0), connective and other soft tissue (D48.1), skin (D48.5), breast (D48.6)"],
         subcodes: [
           { code: "D48.0", title: "Bone and articular cartilage" },
           { code: "D48.1", title: "Connective and other soft tissue" },
-          { code: "D48.2", title: "Peripheral nerves and autonomic nervous system" },
+          { code: "D48.2", title: "Peripheral nerve and autonomic nervous system" },
           { code: "D48.3", title: "Retroperitoneum" },
           { code: "D48.4", title: "Peritoneum" },
           { code: "D48.5", title: "Skin" },
-          { code: "D48.6", title: "Breast (Cystosarcoma phyllodes)" },
+          { code: "D48.6", title: "Breast (Cystosarcoma phyllodes NOS)" },
           { code: "D48.7", title: "Other specified sites" },
           { code: "D48.9", title: "Neoplasm of uncertain or unknown behaviour, unspecified" }
         ]
@@ -4191,10 +4181,10 @@
         chapter: "Ch03",
         block: "D50–D53 Nutritional anaemias",
         title: "Iron deficiency anaemia",
-        includes: ["anaemia: hypochromic, sideropenic"],
+        includes: ["anaemia: asiderotic, hypochromic"],
         subcodes: [
           { code: "D50.0", title: "Iron deficiency anaemia secondary to blood loss (chronic)" },
-          { code: "D50.1", title: "Sideropenic dysphagia (Kelly–Paterson syndrome; Paterson–Kelly syndrome; Plummer–Vinson syndrome)" },
+          { code: "D50.1", title: "Sideropenic dysphagia (Kelly–Paterson syndrome; Plummer–Vinson syndrome)" },
           { code: "D50.8", title: "Other iron deficiency anaemias" },
           { code: "D50.9", title: "Iron deficiency anaemia, unspecified" }
         ]
@@ -4206,8 +4196,8 @@
         title: "Vitamin B12 deficiency anaemia",
         excludes: ["vitamin B12 deficiency (E53.8)"],
         subcodes: [
-          { code: "D51.0", title: "Vitamin B12 deficiency anaemia due to intrinsic factor deficiency (Pernicious anaemia; Congenital intrinsic factor deficiency)" },
-          { code: "D51.1", title: "Vitamin B12 deficiency anaemia due to selective vitamin B12 malabsorption with proteinuria (Imerslund syndrome; Imerslund–Gräsbeck syndrome)" },
+          { code: "D51.0", title: "Vitamin B12 deficiency anaemia due to intrinsic factor deficiency (Anaemia: Addison, Biermer; Pernicious anaemia; Congenital intrinsic factor deficiency)" },
+          { code: "D51.1", title: "Vitamin B12 deficiency anaemia due to selective vitamin B12 malabsorption with proteinuria (Imerslund(-Gräsbeck) syndrome)" },
           { code: "D51.2", title: "Transcobalamin II deficiency" },
           { code: "D51.3", title: "Other dietary vitamin B12 deficiency anaemia (Vegan anaemia)" },
           { code: "D51.8", title: "Other vitamin B12 deficiency anaemias" },
@@ -4220,7 +4210,7 @@
         block: "D50–D53 Nutritional anaemias",
         title: "Folate deficiency anaemia",
         subcodes: [
-          { code: "D52.0", title: "Dietary folate deficiency anaemia" },
+          { code: "D52.0", title: "Dietary folate deficiency anaemia (Nutritional megaloblastic anaemia)" },
           { code: "D52.1", title: "Drug-induced folate deficiency anaemia" },
           { code: "D52.8", title: "Other folate deficiency anaemias" },
           { code: "D52.9", title: "Folate deficiency anaemia, unspecified" }
@@ -4231,13 +4221,13 @@
         chapter: "Ch03",
         block: "D50–D53 Nutritional anaemias",
         title: "Other nutritional anaemias",
-        excludes: ["megaloblastic anaemia not elsewhere classified (D53.1)"],
+        excludes: ["anaemia due to: enzyme disorders (D55.-), thalassaemia (D56.-)"],
         subcodes: [
-          { code: "D53.0", title: "Protein deficiency anaemia (Amino-acid deficiency anaemia; Orotic aciduria)" },
+          { code: "D53.0", title: "Protein deficiency anaemia (Amino-acid deficiency anaemia; Orotic aciduria anaemia)" },
           { code: "D53.1", title: "Other megaloblastic anaemias, not elsewhere classified (Megaloblastic anaemia NOS)" },
           { code: "D53.2", title: "Scorbutic anaemia" },
-          { code: "D53.8", title: "Other specified nutritional anaemias" },
-          { code: "D53.9", title: "Nutritional anaemia, unspecified" }
+          { code: "D53.8", title: "Other specified nutritional anaemias (Anaemia due to deficiency of: copper, molybdenum, zinc)" },
+          { code: "D53.9", title: "Nutritional anaemia, unspecified (Simple chronic anaemia)" }
         ]
       },
       {
@@ -4245,7 +4235,7 @@
         chapter: "Ch03",
         block: "D55–D59 Haemolytic anaemias",
         title: "Anaemia due to enzyme disorders",
-        excludes: ["drug-induced enzyme deficiency anaemia (D58.-)"],
+        excludes: ["drug-induced enzyme deficiency anaemia (D59.2)"],
         subcodes: [
           { code: "D55.0", title: "Anaemia due to glucose-6-phosphate dehydrogenase [G6PD] deficiency (Favism; G6PD deficiency anaemia)" },
           { code: "D55.1", title: "Anaemia due to other disorders of glutathione metabolism" },
@@ -4261,8 +4251,8 @@
         block: "D55–D59 Haemolytic anaemias",
         title: "Thalassaemia",
         subcodes: [
-          { code: "D56.0", title: "Alpha thalassaemia (Excl.: hydrops fetalis due to haemolytic disease (P56.-))" },
-          { code: "D56.1", title: "Beta thalassaemia (Cooley anaemia; Severe beta thalassaemia; Sickle-cell thalassaemia; Thalassaemia: intermedia, major)" },
+          { code: "D56.0", title: "Alpha thalassaemia (Hydrops fetalis due to haemoglobin Bart's (P56.-); Thalassaemia minor; HbH disease)" },
+          { code: "D56.1", title: "Beta thalassaemia (Cooley anaemia; Severe beta thalassaemia; Thalassaemia: intermedia, major)" },
           { code: "D56.2", title: "Delta-beta thalassaemia" },
           { code: "D56.3", title: "Thalassaemia trait" },
           { code: "D56.4", title: "Hereditary persistence of fetal haemoglobin [HPFH]" },
@@ -4278,7 +4268,7 @@
         excludes: ["other haemoglobinopathies (D58.-)"],
         subcodes: [
           { code: "D57.0", title: "Sickle-cell anaemia with crisis (Hb-SS disease with crisis)" },
-          { code: "D57.1", title: "Sickle-cell anaemia without crisis (Sickle-cell: anaemia NOS, disease NOS)" },
+          { code: "D57.1", title: "Sickle-cell anaemia without crisis (Sickle-cell: anaemia NOS, disease NOS, disorder NOS)" },
           { code: "D57.2", title: "Double heterozygous sickling disorders (Disease: Hb-SC, Hb-SD, Hb-SE)" },
           { code: "D57.3", title: "Sickle-cell trait (Hb-AS status)" },
           { code: "D57.8", title: "Other sickle-cell disorders" }
@@ -4290,9 +4280,9 @@
         block: "D55–D59 Haemolytic anaemias",
         title: "Other hereditary haemolytic anaemias",
         subcodes: [
-          { code: "D58.0", title: "Hereditary spherocytosis (Acholuric (familial) jaundice; Minkowsky–Chauffard syndrome)" },
-          { code: "D58.1", title: "Hereditary elliptocytosis (Elliptocytosis (congenital); Ovalocytosis (congenital))" },
-          { code: "D58.2", title: "Other haemoglobinopathies (Abnormal haemoglobin NOS; Haemoglobin: C disease, D disease, E disease; Haemoglobinopathy NOS; Unstable haemoglobin haemolytic disease; Excl.: hereditary persistence of fetal haemoglobin [HPFH] (D56.4), sickle-cell disorders (D57.-), thalassaemias (D56.-))" },
+          { code: "D58.0", title: "Hereditary spherocytosis (Acholuric (familial) jaundice; Minkowski–Chauffard syndrome; Spherocytic (congenital) haemolytic anaemia)" },
+          { code: "D58.1", title: "Hereditary elliptocytosis (Elliptocytosis (congenital); Ovalocytosis (congenital)(hereditary))" },
+          { code: "D58.2", title: "Other haemoglobinopathies (Abnormal haemoglobin NOS; Congenital Heinz body anaemia; Haemoglobin: C disease, D disease, E disease; Unstable haemoglobin disease)" },
           { code: "D58.8", title: "Other specified hereditary haemolytic anaemias (Stomatocytosis)" },
           { code: "D58.9", title: "Hereditary haemolytic anaemia, unspecified" }
         ]
@@ -4302,7 +4292,7 @@
         chapter: "Ch03",
         block: "D55–D59 Haemolytic anaemias",
         title: "Acquired haemolytic anaemia",
-        excludes: ["haemolytic disease of fetus and newborn (P55.-); haemolytic-uraemic syndrome (D59.3); hereditary haemolytic anaemias (D55–D58)"],
+        excludes: ["haemolytic disease of fetus and newborn (P55.-); hereditary haemolytic anaemias (D55–D58); paroxysmal nocturnal haemoglobinuria [Marchiafava–Micheli] (D59.5)"],
         subcodes: [
           { code: "D59.0", title: "Drug-induced autoimmune haemolytic anaemia" },
           { code: "D59.1", title: "Other autoimmune haemolytic anaemias (Autoimmune haemolytic disease (cold type)(warm type); Cold agglutinin: disease, haemoglobinuria; Secondary autoimmune haemolytic anaemia)" },
@@ -4312,7 +4302,7 @@
           { code: "D59.5", title: "Paroxysmal nocturnal haemoglobinuria [Marchiafava–Micheli]" },
           { code: "D59.6", title: "Haemoglobinuria due to haemolysis from other external causes (Haemoglobinuria: march, paroxysmal cold)" },
           { code: "D59.8", title: "Other acquired haemolytic anaemias" },
-          { code: "D59.9", title: "Acquired haemolytic anaemia, unspecified" }
+          { code: "D59.9", title: "Acquired haemolytic anaemia, unspecified (Idiopathic haemolytic anaemia NOS)" }
         ]
       },
       {
@@ -4339,7 +4329,7 @@
           { code: "D61.2", title: "Aplastic anaemia due to other external agents" },
           { code: "D61.3", title: "Idiopathic aplastic anaemia" },
           { code: "D61.8", title: "Other specified aplastic anaemias" },
-          { code: "D61.9", title: "Aplastic anaemia, unspecified (Hypoplastic anaemia NOS; Medullary hypoplasia; Pancytopenia (acquired) NOS)" }
+          { code: "D61.9", title: "Aplastic anaemia, unspecified (Hypoplastic anaemia NOS; Medullary hypoplasia; Pancytopenia (essential))" }
         ]
       },
       {
@@ -4355,8 +4345,8 @@
         block: "D60–D64 Aplastic and other anaemias",
         title: "Anaemia in chronic diseases classified elsewhere",
         subcodes: [
-          { code: "D63.0*", title: "Anaemia in neoplastic disease (C00–D48†)" },
-          { code: "D63.8*", title: "Anaemia in other chronic diseases classified elsewhere" }
+          { code: "D63.0*", title: "Anaemia in neoplastic disease (C00–D48†)", pairCode: "C97†" },
+          { code: "D63.8*", title: "Anaemia in other chronic diseases classified elsewhere", pairCode: "N18.9†" }
         ]
       },
       {
@@ -4364,13 +4354,13 @@
         chapter: "Ch03",
         block: "D60–D64 Aplastic and other anaemias",
         title: "Other anaemias",
-        excludes: ["refractory anaemia: NOS (D46.4), with ring sideroblasts (D46.1), with excess of blasts (D46.2), with sideroblasts (D46.1)"],
+        excludes: ["refractory anaemia: NOS (D46.4), with excess of blasts (D46.2), with ring sideroblasts (D46.1), without ring sideroblasts (D46.0)"],
         subcodes: [
           { code: "D64.0", title: "Hereditary sideroblastic anaemia" },
           { code: "D64.1", title: "Secondary sideroblastic anaemia due to disease" },
           { code: "D64.2", title: "Secondary sideroblastic anaemia due to drugs and toxins" },
-          { code: "D64.3", title: "Other sideroblastic anaemias (Sideroblastic anaemia: NOS, pyridoxine-responsive NEC)" },
-          { code: "D64.4", title: "Congenital dyserythropoietic anaemia (Dyshaematopoietic anaemia (congenital))" },
+          { code: "D64.3", title: "Other sideroblastic anaemias (Sideroblastic anaemia NOS)" },
+          { code: "D64.4", title: "Congenital dyserythropoietic anaemia (Dyshaematopoietic anaemia (congenital); Excl.: Blackfan–Diamond syndrome (D61.0))" },
           { code: "D64.8", title: "Other specified anaemias (Pseudoleukaemia infantum)" },
           { code: "D64.9", title: "Anaemia, unspecified" }
         ]
@@ -4379,33 +4369,35 @@
         code: "D65",
         chapter: "Ch03",
         block: "D65–D69 Coagulation defects, purpura and other haemorrhagic conditions",
-        title: "Disseminated intravascular coagulation [defibrination syndrome]"
+        title: "Disseminated intravascular coagulation [defibrination syndrome]",
+        excludes: ["complicating: abortion or ectopic or molar pregnancy (O03–O07, O08.1), pregnancy, childbirth and the puerperium (O45.0, O46.0, O67.0, O72.3); neonatal (P60)"]
       },
       {
         code: "D66",
         chapter: "Ch03",
         block: "D65–D69 Coagulation defects, purpura and other haemorrhagic conditions",
-        title: "Hereditary factor VIII deficiency (Haemophilia A; Classical haemophilia)"
+        title: "Hereditary factor VIII deficiency (Haemophilia: A, classical)",
+        excludes: ["factor VIII deficiency with vascular defect (D68.0)"]
       },
       {
         code: "D67",
         chapter: "Ch03",
         block: "D65–D69 Coagulation defects, purpura and other haemorrhagic conditions",
-        title: "Hereditary factor IX deficiency (Christmas disease; Factor IX deficiency; Haemophilia B)"
+        title: "Hereditary factor IX deficiency (Christmas disease; Factor IX deficiency; Haemophilia B; Plasma thromboplastin component [PTC] deficiency)"
       },
       {
         code: "D68",
         chapter: "Ch03",
         block: "D65–D69 Coagulation defects, purpura and other haemorrhagic conditions",
         title: "Other coagulation defects",
-        excludes: ["those complicating: abortion or ectopic or molar pregnancy (O00–O07, O08.1), pregnancy, childbirth and the puerperium (O46.-, O67.-, O72.3)"],
+        excludes: ["complicating: abortion or ectopic or molar pregnancy (O03–O07, O08.1), pregnancy, childbirth and the puerperium (O45.0, O46.0, O67.0, O72.3)"],
         subcodes: [
-          { code: "D68.0", title: "Von Willebrand disease (Angiohaemophilia (A)(B); Vascular haemophilia)" },
+          { code: "D68.0", title: "Von Willebrand disease (Angiohaemophilia; Factor VIII deficiency with vascular defect; Vascular haemophilia)" },
           { code: "D68.1", title: "Hereditary factor XI deficiency (Haemophilia C; Plasma thromboplastin antecedent [PTA] deficiency)" },
-          { code: "D68.2", title: "Hereditary deficiency of other clotting factors (Deficiency of: factor: I [fibrinogen], II [prothrombin], V [labile], VII [stable], X [Stuart–Prower], XII [Hageman], XIII [fibrin stabilizing]; Dysfibrinogenaemia; Hypoproconvertinaemia)" },
-          { code: "D68.3", title: "Haemorrhagic disorder due to circulating anticoagulants (Haemorrhagiparous: diathesis, thromboplastinopathy; Hyperheparinaemia; Increase in: anti-VIIIa, anti-IXa, anti-Xa, anti-XIa; Excl.: without mention of haemorrhage (D68.8))" },
+          { code: "D68.2", title: "Hereditary deficiency of other clotting factors (Congenital afibrinogenaemia; Deficiency of: AC globulin, factor: I, II, V, VII, X, XII, XIII, proaccelerin, Stuart–Prower)" },
+          { code: "D68.3", title: "Haemorrhagic disorder due to circulating anticoagulants (Haemorrhage due to increase in: anti-VIIIa, anti-IXa, anti-Xa, anti-XIa; Hyperheparinaemia)" },
           { code: "D68.4", title: "Acquired coagulation factor deficiency (Deficiency of coagulation factor due to: liver disease, vitamin K deficiency; Excl.: vitamin K deficiency of newborn (P53))" },
-          { code: "D68.8", title: "Other specified coagulation defects (Presence of lupus anticoagulant)" },
+          { code: "D68.8", title: "Other specified coagulation defects (Presence of systemic lupus anticoagulant)" },
           { code: "D68.9", title: "Coagulation defect, unspecified" }
         ]
       },
@@ -4414,13 +4406,13 @@
         chapter: "Ch03",
         block: "D65–D69 Coagulation defects, purpura and other haemorrhagic conditions",
         title: "Purpura and other haemorrhagic conditions",
-        excludes: ["essential (haemorrhagic) thrombocythaemia (D47.3); Henoch(–Schönlein) purpura (D69.0); purpura fulminans (D65); thrombotic thrombocytopenic purpura (M31.1)"],
+        excludes: ["essential (haemorrhagic) thrombocythaemia (D47.3); Henoch(–Schönlein) purpura (D69.0); hyperglobulinaemic purpura (D89.0); purpura fulminans (D65); thrombotic thrombocytopenic purpura (M31.1)"],
         subcodes: [
-          { code: "D69.0", title: "Allergic purpura (Purpura: anaphylactoid, Henoch, nonthrombocytopenic: haemorrhagic, idiopathic, Schönlein–Henoch; Vascular purpura)" },
+          { code: "D69.0", title: "Allergic purpura (Purpura: anaphylactoid, Henoch, nonthrombocytopenic haemorrhagic, Schönlein–Henoch, vascular)" },
           { code: "D69.1", title: "Qualitative platelet defects (Bernard–Soulier [giant platelet] syndrome; Glanzmann disease; Grey platelet syndrome; Thrombasthenia (haemorrhagic)(hereditary); Thrombocytopathy)" },
-          { code: "D69.2", title: "Other nonthrombocytopenic purpura (Purpura: NOS, senile)" },
+          { code: "D69.2", title: "Other nonthrombocytopenic purpura (Purpura: senile, simplex)" },
           { code: "D69.3", title: "Idiopathic thrombocytopenic purpura (Evans syndrome)" },
-          { code: "D69.4", title: "Other primary thrombocytopenia" },
+          { code: "D69.4", title: "Other primary thrombocytopenia (Excl.: transient neonatal thrombocytopenia (P61.0))" },
           { code: "D69.5", title: "Secondary thrombocytopenia" },
           { code: "D69.6", title: "Thrombocytopenia, unspecified" },
           { code: "D69.8", title: "Other specified haemorrhagic conditions" },
@@ -4431,7 +4423,7 @@
         code: "D70",
         chapter: "Ch03",
         block: "D70–D77 Other disorders of blood and blood-forming organs",
-        title: "Agranulocytosis (Angina: agranulocytic, monocytic; Infantile genetic agranulocytosis; Kostmann syndrome; Neutropenia: NOS, congenital, cyclic, drug-induced, immune, neonatal, periodic, splenic, toxic; Neutropenic splenomegaly)"
+        title: "Agranulocytosis (Infantile genetic agranulocytosis; Kostmann syndrome; Neutropenia: NOS, congenital, cyclic, drug-induced, periodic, splenic (primary), toxic)"
       },
       {
         code: "D71",
@@ -4444,11 +4436,11 @@
         chapter: "Ch03",
         block: "D70–D77 Other disorders of blood and blood-forming organs",
         title: "Other disorders of white blood cells",
-        excludes: ["basophilia (D75.8); immundeficiency (D80–D89); leukaemia (C91–C95); neutropenia (D70); preleukaemia (D46.9)"],
+        excludes: ["basophilia (D75.8); immundeficiency (D80–D84); leukaemia (C91–C95); neutropenia (D70); preleukaemia [myelodysplastic syndrome] (D46.-)"],
         subcodes: [
-          { code: "D72.0", title: "Genetic anomalies of leukocytes (Anomaly (granulation)(karyotype): Alder, May–Hegglin, Pelger–Huët; Leukocyte adhesion defect; Persistent familial hyperleukocytosis)" },
+          { code: "D72.0", title: "Genetic anomalies of leukocytes (Anomaly (granulation or karyorrhexis): Alder, May–Hegglin, Pelger–Huët; Hereditary: leukocytic hypersegmentation, leukocytic hyposegmentation, neutrophilic granulation)" },
           { code: "D72.1", title: "Eosinophilia (Eosinophilia: allergic, hereditary, idiopathic, secondary; Hypereosinophilic syndrome)" },
-          { code: "D72.8", title: "Other specified disorders of white blood cells (Leukaemoid reaction: basophilic, lymphocytic, monocytic, myelocytic; Leukocytosis; Lymphocytosis (symptomatic); Lymphopenia; Monocytosis (symptomatic); Plasmacytosis)" },
+          { code: "D72.8", title: "Other specified disorders of white blood cells (Leukaemoid reaction; Leukocytosis; Leukopenia; Lymphocytosis (symptomatic); Lymphopenia; Monocytosis (symptomatic); Plasmacytosis)" },
           { code: "D72.9", title: "Disorder of white blood cells, unspecified" }
         ]
       },
@@ -4459,12 +4451,12 @@
         title: "Diseases of spleen",
         excludes: ["hepatomegaly with splenomegaly (R16.2); splenomegaly NOS (R16.1)"],
         subcodes: [
-          { code: "D73.0", title: "Hyposplenism (Asplenia, postsurgical; Atrophy of spleen)" },
-          { code: "D73.1", title: "Hypersplenism (Excl.: splenomegaly: congenital (Q89.0), NOS (R16.1))" },
+          { code: "D73.0", title: "Hyposplenism (Asplenia, postoperative; Atrophy of spleen)" },
+          { code: "D73.1", title: "Hypersplenism" },
           { code: "D73.2", title: "Chronic congestive splenomegaly" },
           { code: "D73.3", title: "Abscess of spleen" },
           { code: "D73.4", title: "Cyst of spleen" },
-          { code: "D73.5", title: "Infarction of spleen (Splenic: rupture, nontraumatic, torsion)" },
+          { code: "D73.5", title: "Infarction of spleen (Splenic rupture, nontraumatic; Torsion of spleen)" },
           { code: "D73.8", title: "Other diseases of spleen (Fibrosis of spleen; Perisplenitis; Splenitis: NOS, fibrous, nonspecific)" },
           { code: "D73.9", title: "Disease of spleen, unspecified" }
         ]
@@ -4475,8 +4467,8 @@
         block: "D70–D77 Other disorders of blood and blood-forming organs",
         title: "Methaemoglobinaemia",
         subcodes: [
-          { code: "D74.0", title: "Congenital methaemoglobinaemia (Congenital NADH-methaemoglobin reductase deficiency; Haemoglobin M disease)" },
-          { code: "D74.8", title: "Other methaemoglobinaemias (Acquired methaemoglobinaemia (with sulfhaemoglobinaemia); Toxic methaemoglobinaemia)" },
+          { code: "D74.0", title: "Congenital methaemoglobinaemia (Congenital NADH-methaemoglobin reductase deficiency; Haemoglobin M [Hb-M] disease)" },
+          { code: "D74.8", title: "Other methaemoglobinaemias (Acquired methaemoglobinaemia; Toxic methaemoglobinaemia)" },
           { code: "D74.9", title: "Methaemoglobinaemia, unspecified" }
         ]
       },
@@ -4485,10 +4477,10 @@
         chapter: "Ch03",
         block: "D70–D77 Other disorders of blood and blood-forming organs",
         title: "Other diseases of blood and blood-forming organs",
-        excludes: ["enlarged lymph nodes NOS (R59.-); lymphadenitis: acute (L04.-), chronic (I88.1), mesenteric NOS (I88.0); splenomegaly NOS (R16.1)"],
+        excludes: ["essential (haemorrhagic) thrombocythaemia (D47.3); hypergammaglobulinaemia NOS (D89.2); lymphadenitis: NOS (I88.9), acute (L04.-), chronic (I88.1), mesenteric (acute)(chronic) (I88.0)"],
         subcodes: [
-          { code: "D75.0", title: "Familial erythrocytosis (Polycythaemia: benign, familial)" },
-          { code: "D75.1", title: "Secondary polycythaemia (Erythrocytosis NOS; Polycythaemia: acquired, due to: erythropoietin, fall in plasma volume, high altitude, stress; secondary to: haemorrhage, hypoxia; Excl.: polycythaemia: neonatorum (P61.1), vera (D45))" },
+          { code: "D75.0", title: "Familial erythrocytosis (Polycythaemia: benign familial, familial)" },
+          { code: "D75.1", title: "Secondary polycythaemia (Erythrocytosis NOS; Polycythaemia: acquired, due to: erythropoietin, fall in plasma volume, high altitude, stress; secondary to: heart disease, pulmonary disease; Excl.: polycythaemia neonatorum (P61.1), polycythaemia vera (D45))" },
           { code: "D75.2", title: "Essential thrombocytosis (Excl.: essential (haemorrhagic) thrombocythaemia (D47.3))" },
           { code: "D75.8", title: "Other specified diseases of blood and blood-forming organs (Basophilia)" },
           { code: "D75.9", title: "Disease of blood and blood-forming organs, unspecified" }
@@ -4499,12 +4491,12 @@
         chapter: "Ch03",
         block: "D70–D77 Other disorders of blood and blood-forming organs",
         title: "Certain diseases involving lymphoreticular tissue and reticulohistiocytic system",
-        excludes: ["Letterer–Siwe disease (C96.0); malignant histiocytosis (C96.8); reticuloendotheliosis or histiocytosis: acute differentiated progressive (C96.0), histiocytic medullary (C96.8), leukemic (C91.4), lipomelanotic (I89.8), malignant (C96.8), X (C96.6)"],
+        excludes: ["Letterer–Siwe disease (C96.0); malignant histiocytosis (C96.8); multifocal and multisystemic Langerhans-cell histiocytosis (C96.5); unifocal Langerhans-cell histiocytosis (C96.6)"],
         subcodes: [
           { code: "D76.0", title: "Langerhans-cell histiocytosis, not elsewhere classified (Eosinophilic granuloma; Hand–Schüller–Christian disease; Histiocytosis X (chronic))" },
-          { code: "D76.1", title: "Haemophagocytic lymphohistiocytosis (Familial haemophagocytic reticulosis; Histiocytoses of mononuclear phagocytes other than Langerhans cells)" },
+          { code: "D76.1", title: "Haemophagocytic lymphohistiocytosis (Familial erythrophagocytic lymphohistiocytosis; Histiocytoses of mononuclear phagocytes other than Langerhans cells NOS)" },
           { code: "D76.2", title: "Haemophagocytic syndrome, infection-associated" },
-          { code: "D76.3", title: "Other histiocytosis syndromes (Reticulohistiocytoma (giant-cell); Sinus histiocytosis with massive lymphadenopathy [Rosai–Dorfman disease]; Xanthogranuloma)" }
+          { code: "D76.3", title: "Other histiocytosis syndromes (RetEntity: Sinus histiocytosis with massive lymphadenopathy [Rosai–Dorfman disease]; Xanthogranuloma)" }
         ]
       },
       {
@@ -4513,7 +4505,8 @@
         block: "D70–D77 Other disorders of blood and blood-forming organs",
         title: "Other disorders of blood and blood-forming organs in diseases classified elsewhere",
         subcodes: [
-          { code: "D77.0*", title: "Haemosiderosis in diseases classified elsewhere (PNH / haemoglobinuria)" }
+          { code: "D77.0*", title: "Haemorrhagic disorder due to circulating anticoagulants in diseases classified elsewhere", pairCode: null },
+          { code: "D77.8*", title: "Other disorders of blood and blood-forming organs in other diseases classified elsewhere (Hypersplenism in: congestive splenomegaly (D73.2†), portal hypertension (K76.6†); Splenomegaly in schistosomiasis (B65.-†))", pairCode: "B65.9†" }
         ]
       },
       {
@@ -4521,10 +4514,9 @@
         chapter: "Ch03",
         block: "D80–D89 Certain disorders involving the immune mechanism",
         title: "Immunodeficiency with predominantly antibody defects",
-        excludes: ["human immunodeficiency virus [HIV] disease (B20–B24)"],
         subcodes: [
           { code: "D80.0", title: "Hereditary hypogammaglobulinaemia (Autosomal recessive agammaglobulinaemia (Swiss type); X-linked agammaglobulinaemia [Bruton] (with growth hormone deficiency))" },
-          { code: "D80.1", title: "Non-familial hypogammaglobulinaemia (Agammaglobulinaemia with immunoglobulin-bearing B-lymphocytes; Common variable agammaglobulinaemia [CVAgamma]; Hypogammaglobulinaemia NOS)" },
+          { code: "D80.1", title: "Non-familial hypogammaglobulinaemia (Agammaglobulinaemia with immunoglobulin-bearing B-lymphocytes; Common variable agammaglobulinaemia [CVAgammaglobulinaemia]; Hypogammaglobulinaemia NOS)" },
           { code: "D80.2", title: "Selective deficiency of immunoglobulin A [IgA]" },
           { code: "D80.3", title: "Selective deficiency of immunoglobulin G [IgG] subclasses" },
           { code: "D80.4", title: "Selective deficiency of immunoglobulin M [IgM]" },
@@ -4532,7 +4524,7 @@
           { code: "D80.6", title: "Antibody deficiency with near-normal immunoglobulins or with hyperimmunoglobulinaemia" },
           { code: "D80.7", title: "Transient hypogammaglobulinaemia of infancy" },
           { code: "D80.8", title: "Other immunodeficiencies with predominantly antibody defects (Kappa light chain deficiency)" },
-          { code: "D80.9", title: "Immunodeficiency with predominantly antibody defect, unspecified" }
+          { code: "D80.9", title: "Immunodeficiency with predominantly antibody defects, unspecified" }
         ]
       },
       {
@@ -4548,10 +4540,10 @@
           { code: "D81.3", title: "Adenosine deaminase [ADA] deficiency" },
           { code: "D81.4", title: "Nezelof syndrome" },
           { code: "D81.5", title: "Purine nucleoside phosphorylase [PNP] deficiency" },
-          { code: "D81.6", title: "Major histocompatibility complex class I deficiency" },
+          { code: "D81.6", title: "Major histocompatibility complex class I deficiency (Bare lymphocyte syndrome)" },
           { code: "D81.7", title: "Major histocompatibility complex class II deficiency" },
           { code: "D81.8", title: "Other combined immunodeficiencies" },
-          { code: "D81.9", title: "Combined immunodeficiency, unspecified (Severe combined immunodeficiency disorder [SCID] NOS)" }
+          { code: "D81.9", title: "Combined immunodeficiency, unspecified (Severe combined immunodeficiency [SCID] NOS)" }
         ]
       },
       {
@@ -4562,7 +4554,7 @@
         excludes: ["ataxia telangiectasia [Louis–Bar] (G11.3)"],
         subcodes: [
           { code: "D82.0", title: "Wiskott–Aldrich syndrome" },
-          { code: "D82.1", title: "Di George syndrome (Pharyngeal pouch syndrome; Thymic: alymphoplasia, aplasia or hypoplasia with immunodeficiency)" },
+          { code: "D82.1", title: "Di George syndrome (Pharyngeal pouch syndrome; Thymic: aplasia or hypoplasia with immunodeficiency)" },
           { code: "D82.2", title: "Immunodeficiency with short-limbed stature" },
           { code: "D82.3", title: "Immunodeficiency following hereditary defective response to Epstein–Barr virus" },
           { code: "D82.4", title: "Hyperimmunoglobulin E [IgE] syndrome" },
@@ -4588,6 +4580,7 @@
         chapter: "Ch03",
         block: "D80–D89 Certain disorders involving the immune mechanism",
         title: "Other immunodeficiencies",
+        excludes: ["human immunodeficiency virus [HIV] disease (B20–B24); sarcoidosis (D86.-)"],
         subcodes: [
           { code: "D84.0", title: "Lymphocyte function-associated antigen-1 [LFA-1] defect" },
           { code: "D84.1", title: "Defects in the complement system (C1 esterase inhibitor [C1-INH] deficiency)" },
@@ -4600,13 +4593,12 @@
         chapter: "Ch03",
         block: "D80–D89 Certain disorders involving the immune mechanism",
         title: "Sarcoidosis",
-        includes: ["Boeck sarcoid; Besnier–Boeck–Schaumann disease"],
         subcodes: [
           { code: "D86.0", title: "Sarcoidosis of lung" },
           { code: "D86.1", title: "Sarcoidosis of lymph nodes" },
           { code: "D86.2", title: "Sarcoidosis of lung with sarcoidosis of lymph nodes" },
           { code: "D86.3", title: "Sarcoidosis of skin" },
-          { code: "D86.8", title: "Sarcoidosis of other and combined sites (Iridocyclitis in sarcoidosis† (H22.1*); Multiple cranial nerve palsies in sarcoidosis† (G53.2*); Sarcoid: arthropathy† (M14.8*), myocarditis† (I41.8*), myositis† (M63.3*))", pairCode: "M14.8*" },
+          { code: "D86.8", title: "Sarcoidosis of other and combined sites (Iridocyclitis in sarcoidosis† (H22.1*); Multiple cranial nerve palsies in sarcoidosis† (G53.2*); Sarcoid: arthropathy† (M14.8*), myocarditis† (I41.8*), myositis† (M63.3*); Uveoparotid fever [Heerfordt])", pairCode: "I41.8*" },
           { code: "D86.9", title: "Sarcoidosis, unspecified" }
         ]
       },
@@ -4615,34 +4607,113 @@
         chapter: "Ch03",
         block: "D80–D89 Certain disorders involving the immune mechanism",
         title: "Other disorders involving the immune mechanism, not elsewhere classified",
-        excludes: ["hyperglobulinaemia NOS (R77.1); monoclonal gammopathy (D47.2); transplant failure and rejection (T86.-)"],
+        excludes: ["hyperglobulinaemia NOS (R77.1); monoclonal gammopathy of undetermined significance [MGUS] (D47.2); transplant failure and rejection (T86.-)"],
         subcodes: [
-          { code: "D89.0", title: "Polyclonal hypergammaglobulinaemia (Benign hypergammaglobulinaemic purpura; Polyclonal gammopathy NOS)" },
+          { code: "D89.0", title: "Polyclonal hypergammaglobulinaemia (Hypergammaglobulinaemic purpura; Polyclonal gammopathy NOS)" },
           { code: "D89.1", title: "Cryoglobulinaemia (Cryoglobulinaemic: purpura, vasculitis)" },
           { code: "D89.2", title: "Hypergammaglobulinaemia, unspecified" },
           { code: "D89.8", title: "Other specified disorders involving the immune mechanism, not elsewhere classified" },
-          { code: "D89.9", title: "Disorder involving the immune mechanism, unspecified (Immunological disease NOS)" }
+          { code: "D89.9", title: "Disorder involving the immune mechanism, unspecified (Immune disease NOS)" }
         ]
-      }
+      },
+      { code: "E00", chapter: "Ch04", block: "E00–E07 Disorders of thyroid gland", title: "Congenital iodine-deficiency syndrome" },
+      { code: "E03", chapter: "Ch04", block: "E00–E07 Disorders of thyroid gland", title: "Other hypothyroidism", subcodes: [{ code: "E03.9", title: "Hypothyroidism, unspecified" }] },
+      { code: "E05", chapter: "Ch04", block: "E00–E07 Disorders of thyroid gland", title: "Thyrotoxicosis [hyperthyroidism]", subcodes: [{ code: "E05.9", title: "Thyrotoxicosis, unspecified" }] },
+      { code: "E10", chapter: "Ch04", block: "E10–E14 Diabetes mellitus", title: "Type 1 diabetes mellitus", subcodes: [{ code: "E10.9", title: "Without complications" }] },
+      { code: "E11", chapter: "Ch04", block: "E10–E14 Diabetes mellitus", title: "Type 2 diabetes mellitus", subcodes: [{ code: "E11.9", title: "Without complications" }, { code: "E11.2†", title: "With renal complications (N08.3*)", pairCode: "N08.3*" }] },
+      { code: "E66", chapter: "Ch04", block: "E65–E68 Obesity and other hyperalimentation", title: "Obesity", subcodes: [{ code: "E66.9", title: "Obesity, unspecified" }] },
+      { code: "E78", chapter: "Ch04", block: "E70–E90 Metabolic disorders", title: "Disorders of lipoprotein metabolism and other lipidaemias", subcodes: [{ code: "E78.5", title: "Hyperlipidaemia, unspecified" }] },
+      { code: "E86", chapter: "Ch04", block: "E70–E90 Metabolic disorders", title: "Volume depletion (Dehydration)" },
+      { code: "E87", chapter: "Ch04", block: "E70–E90 Metabolic disorders", title: "Other disorders of fluid, electrolyte and acid-base balance", subcodes: [{ code: "E87.6", title: "Hypokalaemia" }] },
+
+      { code: "F10", chapter: "Ch05", block: "F10–F19 Mental and behavioural disorders due to psychoactive substance use", title: "Mental and behavioural disorders due to use of alcohol", subcodes: [{ code: "F10.2", title: "Dependence syndrome" }] },
+      { code: "F20", chapter: "Ch05", block: "F20–F29 Schizophrenia, schizotypal and delusional disorders", title: "Schizophrenia", subcodes: [{ code: "F20.9", title: "Schizophrenia, unspecified" }] },
+      { code: "F32", chapter: "Ch05", block: "F30–F39 Mood [affective] disorders", title: "Depressive episode", subcodes: [{ code: "F32.9", title: "Depressive episode, unspecified" }] },
+      { code: "F41", chapter: "Ch05", block: "F40–F48 Neurotic, stress-related and somatoform disorders", title: "Other anxiety disorders", subcodes: [{ code: "F41.1", title: "Generalized anxiety disorder" }] },
+
+      { code: "G00", chapter: "Ch06", block: "G00–G09 Inflammatory diseases of the central nervous system", title: "Bacterial meningitis, not elsewhere classified", subcodes: [{ code: "G00.9", title: "Bacterial meningitis, unspecified" }] },
+      { code: "G01*", chapter: "Ch06", block: "G00–G09 Inflammatory diseases of the central nervous system", title: "Meningitis in bacterial diseases classified elsewhere", subcodes: [{ code: "G01*", title: "Meningitis in other specified bacterial diseases (e.g. A17.0†)", pairCode: "A17.0†" }] },
+      { code: "G20", chapter: "Ch06", block: "G20–G26 Extrapyramidal and movement disorders", title: "Parkinson disease" },
+      { code: "G30", chapter: "Ch06", block: "G30–G32 Other degenerative diseases of the nervous system", title: "Alzheimer disease", subcodes: [{ code: "G30.9", title: "Alzheimer disease, unspecified" }] },
+      { code: "G40", chapter: "Ch06", block: "G40–G47 Episodic and paroxysmal disorders", title: "Epilepsy", subcodes: [{ code: "G40.9", title: "Epilepsy, unspecified" }] },
+      { code: "G43", chapter: "Ch06", block: "G40–G47 Episodic and paroxysmal disorders", title: "Migraine", subcodes: [{ code: "G43.9", title: "Migraine, unspecified" }] },
+
+      { code: "H10", chapter: "Ch07", block: "H10–H13 Disorders of conjunctiva", title: "Conjunctivitis", subcodes: [{ code: "H10.9", title: "Conjunctivitis, unspecified" }] },
+      { code: "H25", chapter: "Ch07", block: "H25–H28 Disorders of lens", title: "Senile cataract", subcodes: [{ code: "H25.9", title: "Senile cataract, unspecified" }] },
+      { code: "H40", chapter: "Ch07", block: "H40–H42 Glaucoma", title: "Glaucoma", subcodes: [{ code: "H40.9", title: "Glaucoma, unspecified" }] },
+
+      { code: "H65", chapter: "Ch08", block: "H65–H75 Diseases of middle ear and mastoid", title: "Nonsuppurative otitis media", subcodes: [{ code: "H65.9", title: "Nonsuppurative otitis media, unspecified" }] },
+      { code: "H66", chapter: "Ch08", block: "H65–H75 Diseases of middle ear and mastoid", title: "Suppurative and unspecified otitis media", subcodes: [{ code: "H66.9", title: "Otitis media, unspecified" }] },
+      { code: "H91", chapter: "Ch08", block: "H90–H95 Other disorders of ear", title: "Other hearing loss", subcodes: [{ code: "H91.9", title: "Hearing loss, unspecified" }] },
+
+      { code: "I10", chapter: "Ch09", block: "I10–I15 Hypertensive diseases", title: "Essential (primary) hypertension" },
+      { code: "I20", chapter: "Ch09", block: "I20–I25 Ischaemic heart diseases", title: "Angina pectoris", subcodes: [{ code: "I20.9", title: "Angina pectoris, unspecified" }] },
+      { code: "I21", chapter: "Ch09", block: "I20–I25 Ischaemic heart diseases", title: "Acute myocardial infarction", subcodes: [{ code: "I21.9", title: "Acute myocardial infarction, unspecified" }] },
+      { code: "I48", chapter: "Ch09", block: "I30–I52 Other forms of heart disease", title: "Atrial fibrillation and flutter" },
+      { code: "I50", chapter: "Ch09", block: "I30–I52 Other forms of heart disease", title: "Heart failure", subcodes: [{ code: "I50.9", title: "Heart failure, unspecified" }] },
+      { code: "I63", chapter: "Ch09", block: "I60–I69 Cerebrovascular diseases", title: "Cerebral infarction", subcodes: [{ code: "I63.9", title: "Cerebral infarction, unspecified" }] },
+      { code: "I64", chapter: "Ch09", block: "I60–I69 Cerebrovascular diseases", title: "Stroke, not specified as haemorrhage or infarction" },
+
+      { code: "J06", chapter: "Ch10", block: "J00–J06 Acute upper respiratory infections", title: "Acute upper respiratory infections of multiple and unspecified sites", subcodes: [{ code: "J06.9", title: "Acute upper respiratory infection, unspecified" }] },
+      { code: "J18", chapter: "Ch10", block: "J09–J18 Influenza and pneumonia", title: "Pneumonia, organism unspecified", subcodes: [{ code: "J18.9", title: "Pneumonia, unspecified" }] },
+      { code: "J20", chapter: "Ch10", block: "J20–J22 Other acute lower respiratory infections", title: "Acute bronchitis", subcodes: [{ code: "J20.9", title: "Acute bronchitis, unspecified" }] },
+      { code: "J44", chapter: "Ch10", block: "J40–J47 Chronic lower respiratory diseases", title: "Other chronic obstructive pulmonary disease", subcodes: [{ code: "J44.9", title: "Chronic obstructive pulmonary disease, unspecified" }] },
+      { code: "J45", chapter: "Ch10", block: "J40–J47 Chronic lower respiratory diseases", title: "Asthma", subcodes: [{ code: "J45.9", title: "Asthma, unspecified" }] },
+
+      { code: "K21", chapter: "Ch11", block: "K20–K31 Diseases of oesophagus, stomach and duodenum", title: "Gastro-oesophageal reflux disease", subcodes: [{ code: "K21.9", title: "Gastro-oesophageal reflux disease without oesophagitis" }] },
+      { code: "K29", chapter: "Ch11", block: "K20–K31 Diseases of oesophagus, stomach and duodenum", title: "Gastritis and duodenitis", subcodes: [{ code: "K29.7", title: "Gastritis, unspecified" }] },
+      { code: "K35", chapter: "Ch11", block: "K35–K38 Diseases of appendix", title: "Acute appendicitis", subcodes: [{ code: "K35.8", title: "Acute appendicitis, other and unspecified" }] },
+      { code: "K59", chapter: "Ch11", block: "K55–K63 Other diseases of intestines", title: "Other functional intestinal disorders", subcodes: [{ code: "K59.0", title: "Constipation" }] },
+      { code: "K76", chapter: "Ch11", block: "K70–K77 Diseases of liver", title: "Other diseases of liver", subcodes: [{ code: "K76.0", title: "Fatty (change of) liver, not elsewhere classified" }] },
+      { code: "K80", chapter: "Ch11", block: "K80–K87 Disorders of gallbladder, biliary tract and pancreas", title: "Cholelithiasis", subcodes: [{ code: "K80.2", title: "Calculus of gallbladder without cholecystitis" }] },
+
+      { code: "L03", chapter: "Ch12", block: "L00–L08 Infections of the skin and subcutaneous tissue", title: "Cellulitis", subcodes: [{ code: "L03.9", title: "Cellulitis, unspecified" }] },
+      { code: "L20", chapter: "Ch12", block: "L20–L30 Dermatitis and eczema", title: "Atopic dermatitis", subcodes: [{ code: "L20.9", title: "Atopic dermatitis, unspecified" }] },
+      { code: "L40", chapter: "Ch12", block: "L40–L45 Papulosquamous disorders", title: "Psoriasis", subcodes: [{ code: "L40.9", title: "Psoriasis, unspecified" }] },
+
+      { code: "M06", chapter: "Ch13", block: "M05–M14 Inflammatory polyarthropathies", title: "Other rheumatoid arthritis", subcodes: [{ code: "M06.9", title: "Rheumatoid arthritis, unspecified" }] },
+      { code: "M17", chapter: "Ch13", block: "M15–M19 Arthrosis", title: "Gonarthrosis [arthrosis of knee]", subcodes: [{ code: "M17.9", title: "Gonarthrosis, unspecified" }] },
+      { code: "M54", chapter: "Ch13", block: "M50–M54 Other dorsopathies", title: "Dorsalgia", subcodes: [{ code: "M54.5", title: "Low back pain" }] },
+      { code: "M81", chapter: "Ch13", block: "M80–M85 Disorders of bone density and structure", title: "Osteoporosis without pathological fracture", subcodes: [{ code: "M81.9", title: "Osteoporosis, unspecified" }] },
+
+      { code: "N17", chapter: "Ch14", block: "N17–N19 Renal failure", title: "Acute renal failure", subcodes: [{ code: "N17.9", title: "Acute renal failure, unspecified" }] },
+      { code: "N18", chapter: "Ch14", block: "N17–N19 Renal failure", title: "Chronic kidney disease", subcodes: [{ code: "N18.9", title: "Chronic kidney disease, unspecified" }] },
+      { code: "N39", chapter: "Ch14", block: "N30–N39 Other diseases of urinary system", title: "Other disorders of urinary system", subcodes: [{ code: "N39.0", title: "Urinary tract infection, site not specified" }] },
+      { code: "N40", chapter: "Ch14", block: "N40–N51 Diseases of male genital organs", title: "Hyperplasia of prostate" },
+
+      { code: "O80", chapter: "Ch15", block: "O80–O84 Delivery", title: "Single spontaneous delivery", subcodes: [{ code: "O80.9", title: "Single spontaneous delivery, unspecified" }] },
+      { code: "O82", chapter: "Ch15", block: "O80–O84 Delivery", title: "Single delivery by caesarean section", subcodes: [{ code: "O82.9", title: "Delivery by caesarean section, unspecified" }] },
+
+      { code: "P07", chapter: "Ch16", block: "P05–P08 Disorders related to length of gestation and fetal growth", title: "Disorders related to short gestation and low birth weight, not elsewhere classified", subcodes: [{ code: "P07.3", title: "Other preterm infants" }] },
+      { code: "P22", chapter: "Ch16", block: "P20–P29 Respiratory and cardiovascular disorders specific to the perinatal period", title: "Respiratory distress of newborn", subcodes: [{ code: "P22.9", title: "Respiratory distress of newborn, unspecified" }] },
+
+      { code: "Q21", chapter: "Ch17", block: "Q20–Q28 Congenital malformations of the circulatory system", title: "Congenital malformations of cardiac septa", subcodes: [{ code: "Q21.0", title: "Ventricular septal defect" }] },
+      { code: "Q90", chapter: "Ch17", block: "Q90–Q99 Chromosomal abnormalities, not elsewhere classified", title: "Down syndrome", subcodes: [{ code: "Q90.9", title: "Down syndrome, unspecified" }] },
+
+      { code: "R05", chapter: "Ch18", block: "R00–R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Cough" },
+      { code: "R07", chapter: "Ch18", block: "R00–R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Pain in throat and chest", subcodes: [{ code: "R07.4", title: "Chest pain, unspecified" }] },
+      { code: "R10", chapter: "Ch18", block: "R10–R19 Symptoms and signs involving the digestive system and abdomen", title: "Abdominal and pelvic pain", subcodes: [{ code: "R10.4", title: "Other and unspecified abdominal pain" }] },
+      { code: "R50", chapter: "Ch18", block: "R50–R69 General symptoms and signs", title: "Fever of other and unknown origin", subcodes: [{ code: "R50.9", title: "Fever, unspecified" }] },
+
+      { code: "S06", chapter: "Ch19", block: "S00–S09 Injuries to the head", title: "Intracranial injury", subcodes: [{ code: "S06.9", title: "Intracranial injury, unspecified" }] },
+      { code: "S72", chapter: "Ch19", block: "S70–S79 Injuries to the hip and thigh", title: "Fracture of femur", subcodes: [{ code: "S72.9", title: "Fracture of femur, part unspecified" }] },
+      { code: "T14", chapter: "Ch19", block: "T08–T14 Injuries to unspecified body region", title: "Injury of unspecified body region", subcodes: [{ code: "T14.9", title: "Injury, unspecified" }] },
+      { code: "T78", chapter: "Ch19", block: "T66–T78 Other and unspecified effects of external causes", title: "Adverse effects, not elsewhere classified", subcodes: [{ code: "T78.4", title: "Allergy, unspecified" }] },
+
+      { code: "V89", chapter: "Ch20", block: "V80–V89 Other land transport accidents", title: "Motor- or non-motor-vehicle accident, type of vehicle unspecified", subcodes: [{ code: "V89.2", title: "Person injured in unspecified motor-vehicle accident, traffic" }] },
+      { code: "W19", chapter: "Ch20", block: "W00–W19 Falls", title: "Unspecified fall" },
+      { code: "X59", chapter: "Ch20", block: "X58–X59 Accidental exposure to other and unspecified factors", title: "Exposure to unspecified factor", subcodes: [{ code: "X59.9", title: "Exposure to unspecified factor causing unspecified injury" }] },
+
+      { code: "Z00", chapter: "Ch21", block: "Z00–Z13 Persons encountering health services for examination and investigation", title: "General examination and investigation of persons without complaint and reported diagnosis", subcodes: [{ code: "Z00.0", title: "General medical examination" }] },
+      { code: "Z21", chapter: "Ch21", block: "Z20–Z29 Persons with potential health hazards related to communicable diseases", title: "Asymptomatic human immunodeficiency virus [HIV] infection status" },
+      { code: "Z51", chapter: "Ch21", block: "Z40–Z54 Persons encountering health services for other procedures and health care", title: "Other medical care", subcodes: [{ code: "Z51.1", title: "Encounter for chemotherapy session for neoplasm" }] },
+
+      { code: "U04", chapter: "Ch22", block: "U00–U49 Provisional assignment of new diseases of uncertain aetiology or emergency use", title: "Severe acute respiratory syndrome [SARS]", subcodes: [{ code: "U04.9", title: "Severe acute respiratory syndrome [SARS], unspecified" }] },
+      { code: "U07", chapter: "Ch22", block: "U00–U49 Provisional assignment of new diseases of uncertain aetiology or emergency use", title: "Emergency use of U07", subcodes: [{ code: "U07.1", title: "COVID-19, virus identified" }, { code: "U07.2", title: "COVID-19, virus unidentified" }] }
     ];
 
-    const SAMPLE_CASES = {
-      1: {
-        text: "Sepsis due to Staphylococcus aureus with iron deficiency anaemia",
-        note: "ตัวอย่างเคส 1: ภาวะติดเชื้อในกระแสเลือดจาก Staphylococcus aureus (A41.0) ร่วมกับภาวะโลหิตจางจากการขาดธาตุเหล็ก (D50.9)"
-      },
-      2: {
-        text: "Malignant neoplasm of upper-outer quadrant of breast with secondary malignant neoplasm of bone",
-        note: "ตัวอย่างเคส 2: มะเร็งเต้านมส่วนบนนอก (C50.4) ร่วมกับการแพร่กระจายไปกระดูก (C79.5)"
-      },
-      3: {
-        text: "Tuberculous meningitis with beta thalassaemia",
-        note: "ตัวอย่างเคส 3: เยื่อหุ้มสมองอักเสบจากวัณโรค (A17.0† / G01*) ร่วมกับเบต้าธาลัสซีเมีย (D56.1)"
-      }
-    };
-
-    function escapeHtml(str) {
-      return String(str || "")
+    function escapeHtml(value) {
+      return String(value ?? "")
         .replace(/&/g, "&amp;")
         .replace(/</g, "&lt;")
         .replace(/>/g, "&gt;")
@@ -4650,47 +4721,52 @@
         .replace(/'/g, "&#39;");
     }
 
+    function escapeRegExp(string) {
+      return string.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }
+
+    function highlightText(text, query) {
+      const safe = escapeHtml(text);
+      const q = (query || "").trim();
+      if (!q || q.length < 2) return safe;
+      const tokens = q.split(/\s+/).filter((t) => t.length >= 2);
+      if (!tokens.length) return safe;
+      const pattern = new RegExp(`(${tokens.map(escapeRegExp).join("|")})`, "gi");
+      return safe.replace(pattern, '<mark class="bg-amber-200/90 text-slate-950 rounded px-0.5">$1</mark>');
+    }
+
     function showToast(message) {
       const toast = document.getElementById("toast");
-      const msgEl = document.getElementById("toastMessage");
-      if (!toast || !msgEl) return;
-      msgEl.textContent = message;
-      toast.classList.remove("translate-y-20", "opacity-0");
+      const msg = document.getElementById("toastMessage");
+      if (!toast || !msg) return;
+      msg.textContent = message || "คัดลอกรหัสแล้ว";
+      toast.classList.remove("translate-y-20", "opacity-0", "pointer-events-none");
       toast.classList.add("translate-y-0", "opacity-100");
       clearTimeout(window.__toastTimer);
       window.__toastTimer = setTimeout(() => {
         toast.classList.remove("translate-y-0", "opacity-100");
-        toast.classList.add("translate-y-20", "opacity-0");
+        toast.classList.add("translate-y-20", "opacity-0", "pointer-events-none");
       }, 2000);
     }
 
     function copyCode(code) {
-      const cleanCode = String(code || "").trim();
-      if (!cleanCode) return;
+      if (!code) return;
       if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(cleanCode).then(() => {
-          showToast("คัดลอกรหัส " + cleanCode + " แล้ว");
-        }).catch(() => {
-          fallbackCopy(cleanCode);
-        });
+        navigator.clipboard.writeText(code).catch(() => fallbackCopy(code));
       } else {
-        fallbackCopy(cleanCode);
+        fallbackCopy(code);
       }
+      showToast(`คัดลอกรหัส ${code} แล้ว`);
     }
 
-    function fallbackCopy(text) {
+    function fallbackCopy(code) {
       const ta = document.createElement("textarea");
-      ta.value = text;
+      ta.value = code;
       ta.style.position = "fixed";
       ta.style.opacity = "0";
       document.body.appendChild(ta);
       ta.select();
-      try {
-        document.execCommand("copy");
-        showToast("คัดลอกรหัส " + text + " แล้ว");
-      } catch (e) {
-        showToast("รหัส: " + text);
-      }
+      try { document.execCommand("copy"); } catch (e) {}
       document.body.removeChild(ta);
     }
 
@@ -4698,7 +4774,7 @@
       const select = document.getElementById("chapterFilter");
       if (!select) return;
       const options = [
-        '<option value="ALL">ทุกบท (Chapter I–III)</option>',
+        '<option value="ALL">ทุกบท (Chapter I–XXII)</option>',
         ...ICD10_CHAPTERS.map(
           (ch) => `<option value="${escapeHtml(ch.id)}">${escapeHtml(ch.code)} (${escapeHtml(ch.range)}) — ${escapeHtml(ch.title)}</option>`
         )
@@ -4706,71 +4782,47 @@
       select.innerHTML = options.join("");
     }
 
-    function countDatabaseEntries() {
-      let categoryCount = ICD10_DATABASE.length;
-      let subcodeCount = 0;
-      for (const item of ICD10_DATABASE) {
-        if (Array.isArray(item.subcodes)) {
-          subcodeCount += item.subcodes.length;
-        }
-      }
-      return {
-        categoryCount,
-        subcodeCount,
-        totalEntries: categoryCount + subcodeCount
-      };
-    }
-
-    function updateDatabaseStatus() {
-      const stats = countDatabaseEntries();
-      const badge = document.getElementById("dbCountBadge");
-      if (badge) {
-        badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400"></span>${stats.categoryCount} หมวดหลัก • ${stats.subcodeCount} รหัสย่อย (${stats.totalEntries} รายการ)`;
-      }
+    function getChapterMeta(chId) {
+      return ICD10_CHAPTERS.find((c) => c.id === chId) || { id: chId, code: chId, range: "", title: "" };
     }
 
     function renderTabularList() {
       const container = document.getElementById("tabularListContainer");
       const meta = document.getElementById("tabularResultMeta");
-      const chapterVal = document.getElementById("chapterFilter")?.value || "ALL";
-      const queryRaw = (document.getElementById("tabularSearchInput")?.value || "").trim().toLowerCase();
+      const chFilter = document.getElementById("chapterFilter")?.value || "ALL";
+      const q = (document.getElementById("tabularSearchInput")?.value || "").trim().toLowerCase();
 
       if (!container) return;
 
-      const tokens = queryRaw ? queryRaw.split(/[\s,;+/]+/).filter(Boolean) : [];
-
       const filtered = ICD10_DATABASE.filter((item) => {
-        if (chapterVal !== "ALL" && item.chapter !== chapterVal) {
-          return false;
-        }
-        if (tokens.length === 0) return true;
+        if (chFilter !== "ALL" && item.chapter !== chFilter) return false;
+        if (!q) return true;
 
-        const subcodeText = Array.isArray(item.subcodes)
-          ? item.subcodes.map((s) => `${s.code} ${s.title} ${s.pairCode || ""}`).join(" ")
-          : "";
-        const searchable = [
+        const hay = [
           item.code,
-          item.block,
           item.title,
-          Array.isArray(item.includes) ? item.includes.join(" ") : "",
-          Array.isArray(item.excludes) ? item.excludes.join(" ") : "",
-          item.pairCode || "",
-          subcodeText
+          item.block,
+          ...(item.includes || []),
+          ...(item.excludes || []),
+          ...(item.subcodes || []).flatMap((s) => [s.code, s.title, s.pairCode || ""])
         ]
           .join(" ")
           .toLowerCase();
 
-        return tokens.every((tok) => searchable.includes(tok));
+        const terms = q.split(/\s+/).filter(Boolean);
+        return terms.every((t) => hay.includes(t));
       });
 
+      const totalSub = filtered.reduce((acc, item) => acc + ((item.subcodes && item.subcodes.length) || 0), 0);
       if (meta) {
-        meta.textContent = `แสดง ${filtered.length} หมวดหลัก (จากทั้งหมด ${ICD10_DATABASE.length} หมวด)`;
+        meta.textContent = `แสดง ${filtered.length} หมวดหลัก • ${totalSub} รหัสย่อย (จากทั้งหมด ${ICD10_DATABASE.length} หมวด)`;
       }
 
-      if (filtered.length === 0) {
+      if (!filtered.length) {
         container.innerHTML = `
-          <div class="p-8 text-center text-sm text-slate-500">
-            ไม่พบรหัสโรคหรือคำวินิจฉัยที่ตรงกับคำค้นหา "${escapeHtml(queryRaw)}"
+          <div class="p-10 text-center space-y-2">
+            <p class="text-sm font-semibold text-slate-700">ไม่พบรหัสหรือคำวินิจฉัยที่ตรงกับ "${escapeHtml(q)}"</p>
+            <p class="text-xs text-slate-500">ลองเปลี่ยนคำค้นหา หรือเลือก "ทุกบท (Chapter I–XXII)"</p>
           </div>
         `;
         return;
@@ -4778,70 +4830,67 @@
 
       container.innerHTML = filtered
         .map((item) => {
-          const includesHtml = Array.isArray(item.includes) && item.includes.length
-            ? `<div class="mt-2 text-xs text-emerald-800 bg-emerald-50/80 border border-emerald-200/70 rounded-lg px-3 py-1.5"><span class="font-bold">Includes:</span> ${escapeHtml(item.includes.join("; "))}</div>`
+          const chMeta = getChapterMeta(item.chapter);
+          const includesHtml = item.includes && item.includes.length
+            ? `<div class="mt-2 text-xs text-emerald-800 bg-emerald-50/80 border border-emerald-200/70 rounded-lg px-3 py-1.5">
+                 <span class="font-bold">Includes:</span> ${highlightText(item.includes.join("; "), q)}
+               </div>`
             : "";
 
-          const excludesHtml = Array.isArray(item.excludes) && item.excludes.length
-            ? `<div class="mt-2 text-xs text-rose-800 bg-rose-50/80 border border-rose-200/70 rounded-lg px-3 py-1.5"><span class="font-bold">Excludes:</span> ${escapeHtml(item.excludes.join("; "))}</div>`
+          const excludesHtml = item.excludes && item.excludes.length
+            ? `<div class="mt-1.5 text-xs text-rose-800 bg-rose-50/80 border border-rose-200/70 rounded-lg px-3 py-1.5">
+                 <span class="font-bold">Excludes:</span> ${highlightText(item.excludes.join("; "), q)}
+               </div>`
             : "";
 
-          const pairBadge = item.pairCode
-            ? `<button type="button" onclick="copyCode('${escapeHtml(item.pairCode)}')" class="ml-2 px-2 py-0.5 text-[11px] font-mono-code font-semibold rounded bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300/80 transition cursor-pointer" title="คลิกเพื่อคัดลอกรหัสคู่">คู่: ${escapeHtml(item.pairCode)}</button>`
-            : "";
-
-          const subcodesHtml = Array.isArray(item.subcodes) && item.subcodes.length
+          const subcodesHtml = item.subcodes && item.subcodes.length
             ? `<div class="mt-3 pl-3 sm:pl-4 border-l-2 border-slate-200 space-y-1.5">
-                ${item.subcodes
-                  .map((sub) => {
-                    const subPair = sub.pairCode
-                      ? `<button type="button" onclick="copyCode('${escapeHtml(sub.pairCode)}')" class="ml-1.5 px-1.5 py-0.5 text-[10px] font-mono-code font-semibold rounded bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300/70 transition cursor-pointer">→ ${escapeHtml(sub.pairCode)}</button>`
-                      : "";
-                    return `
-                      <div class="flex flex-wrap items-baseline justify-between gap-2 text-xs sm:text-sm py-0.5">
-                        <div class="flex flex-wrap items-baseline gap-2">
-                          <button
-                            type="button"
-                            onclick="copyCode('${escapeHtml(sub.code)}')"
-                            class="font-mono-code font-bold text-teal-800 hover:text-teal-950 hover:underline cursor-pointer"
-                            title="คลิกเพื่อคัดลอกรหัส"
-                          >
-                            ${escapeHtml(sub.code)}
-                          </button>
-                          <span class="text-slate-700">${escapeHtml(sub.title)}</span>
-                          ${subPair}
-                        </div>
-                      </div>
-                    `;
-                  })
-                  .join("")}
-              </div>`
+                 ${item.subcodes.map((sub) => {
+                   const pairBadge = sub.pairCode
+                     ? `<button type="button" onclick="event.stopPropagation(); copyCode('${escapeHtml(sub.pairCode)}')" class="ml-1.5 px-1.5 py-0.5 text-[11px] font-mono-code font-semibold rounded bg-amber-100 hover:bg-amber-200 text-amber-900 border border-amber-300/70 cursor-pointer" title="คลิกเพื่อคัดลอกรหัสคู่">${escapeHtml(sub.pairCode)}</button>`
+                     : "";
+                   return `
+                     <div class="flex flex-wrap sm:flex-nowrap items-baseline gap-2 py-1 px-2 rounded-lg hover:bg-slate-50 transition">
+                       <button
+                         type="button"
+                         onclick="copyCode('${escapeHtml(sub.code)}')"
+                         class="font-mono-code text-xs sm:text-sm font-bold text-teal-800 hover:text-teal-950 hover:underline shrink-0 cursor-pointer"
+                         title="คลิกเพื่อคัดลอกรหัส ${escapeHtml(sub.code)}"
+                       >
+                         ${highlightText(sub.code, q)}
+                       </button>
+                       <div class="text-xs sm:text-sm text-slate-700 leading-snug">
+                         ${highlightText(sub.title, q)}${pairBadge}
+                       </div>
+                     </div>
+                   `;
+                 }).join("")}
+               </div>`
             : "";
 
           return `
-            <article class="p-4 sm:p-5 hover:bg-slate-50/70 transition">
-              <div class="flex flex-wrap items-start justify-between gap-2">
-                <div class="space-y-1">
-                  <div class="flex flex-wrap items-center gap-2">
-                    <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-slate-100 text-slate-600">
-                      ${escapeHtml(item.chapter)}
-                    </span>
-                    <span class="text-xs text-slate-500">${escapeHtml(item.block)}</span>
-                  </div>
-                  <div class="flex flex-wrap items-baseline gap-2">
-                    <button
-                      type="button"
-                      onclick="copyCode('${escapeHtml(item.code)}')"
-                      class="font-mono-code text-base font-bold px-2.5 py-0.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white shadow-2xs transition cursor-pointer"
-                      title="คลิกเพื่อคัดลอกรหัสหลัก"
-                    >
-                      ${escapeHtml(item.code)}
-                    </button>
-                    <h3 class="text-sm sm:text-base font-bold text-slate-900">${escapeHtml(item.title)}</h3>
-                    ${pairBadge}
-                  </div>
-                </div>
+            <article class="p-4 sm:p-6 hover:bg-slate-50/40 transition">
+              <div class="flex flex-wrap items-center gap-2 text-[11px] text-slate-500 mb-1.5">
+                <span class="font-semibold px-2 py-0.5 rounded bg-slate-100 text-slate-700">${escapeHtml(item.chapter)}</span>
+                <span>${escapeHtml(item.block)}</span>
+                <span class="hidden sm:inline text-slate-300">•</span>
+                <span class="hidden sm:inline">${escapeHtml(chMeta.code)} (${escapeHtml(chMeta.range)})</span>
               </div>
+
+              <div class="flex items-baseline gap-3">
+                <button
+                  type="button"
+                  onclick="copyCode('${escapeHtml(item.code)}')"
+                  class="font-mono-code text-sm sm:text-base font-bold px-2.5 py-1 rounded-lg bg-teal-700 hover:bg-teal-800 text-white shrink-0 shadow-2xs transition cursor-pointer"
+                  title="คลิกเพื่อคัดลอกรหัส ${escapeHtml(item.code)}"
+                >
+                  ${highlightText(item.code, q)}
+                </button>
+                <h3 class="text-sm sm:text-base font-bold text-slate-900 leading-snug">
+                  ${highlightText(item.title, q)}
+                </h3>
+              </div>
+
               ${includesHtml}
               ${excludesHtml}
               ${subcodesHtml}
@@ -4851,77 +4900,82 @@
         .join("");
     }
 
-    function loadSampleCase(num) {
-      const sample = SAMPLE_CASES[num];
-      if (!sample) return;
-      const input = document.getElementById("clinicalInput");
-      if (input) {
-        input.value = sample.text;
-      }
-      analyzeClinicalText();
-      showToast(sample.note);
-    }
-
     function handleLiveSearchSync() {
-      const val = document.getElementById("clinicalInput")?.value || "";
+      const clinicalVal = document.getElementById("clinicalInput")?.value || "";
       const tabInput = document.getElementById("tabularSearchInput");
-      if (tabInput) {
-        tabInput.value = val;
+      if (tabInput && document.activeElement !== tabInput) {
+        tabInput.value = clinicalVal;
         renderTabularList();
       }
     }
 
     function filterInTabularNow() {
-      handleLiveSearchSync();
-      const tabSection = document.getElementById("tabularListContainer");
-      if (tabSection) {
-        tabSection.scrollIntoView({ behavior: "smooth", block: "start" });
+      const clinicalVal = (document.getElementById("clinicalInput")?.value || "").trim();
+      const tabInput = document.getElementById("tabularSearchInput");
+      if (tabInput) {
+        tabInput.value = clinicalVal;
+        renderTabularList();
+        tabInput.scrollIntoView({ behavior: "smooth", block: "center" });
       }
     }
 
     function clearAllSearch() {
-      const clin = document.getElementById("clinicalInput");
-      const tab = document.getElementById("tabularSearchInput");
-      const chap = document.getElementById("chapterFilter");
+      const cInput = document.getElementById("clinicalInput");
+      const tInput = document.getElementById("tabularSearchInput");
+      const cFilter = document.getElementById("chapterFilter");
       const aiBox = document.getElementById("aiResultContainer");
-      if (clin) clin.value = "";
-      if (tab) tab.value = "";
-      if (chap) chap.value = "ALL";
+
+      if (cInput) cInput.value = "";
+      if (tInput) tInput.value = "";
+      if (cFilter) cFilter.value = "ALL";
       if (aiBox) aiBox.classList.add("hidden");
       renderTabularList();
-      showToast("ล้างค่าการค้นหาแล้ว");
     }
 
-    function renderCandidateGroup(containerId, countId, items, badgeClass) {
-      const listEl = document.getElementById(containerId);
+    function loadSampleCase(num) {
+      const input = document.getElementById("clinicalInput");
+      if (!input) return;
+      if (num === 1) {
+        input.value = "Sepsis due to Staphylococcus aureus with iron deficiency anaemia";
+      } else if (num === 2) {
+        input.value = "Malignant neoplasm of upper-outer quadrant of breast with secondary malignant neoplasm of bone";
+      } else if (num === 3) {
+        input.value = "Tuberculous meningitis with beta thalassaemia";
+      }
+      handleLiveSearchSync();
+      analyzeClinicalText();
+    }
+
+    function renderCandidateList(targetId, countId, items, badgeClass) {
+      const listEl = document.getElementById(targetId);
       const countEl = document.getElementById(countId);
       if (countEl) countEl.textContent = `${items.length} รหัส`;
       if (!listEl) return;
 
-      if (items.length === 0) {
-        listEl.innerHTML = `<div class="text-xs text-slate-400 italic">ไม่พบรหัสในกลุ่มนี้</div>`;
+      if (!items.length) {
+        listEl.innerHTML = `<p class="text-xs text-slate-400 italic py-1">ไม่มีรหัสที่เข้าข่ายในหมวดนี้</p>`;
         return;
       }
 
       listEl.innerHTML = items
         .map(
-          (m) => `
-            <div class="flex items-start justify-between gap-2 rounded-lg bg-slate-50 border border-slate-200/80 p-2.5">
-              <div class="space-y-0.5">
-                <div class="flex items-center gap-1.5">
-                  <button
-                    type="button"
-                    onclick="copyCode('${escapeHtml(m.code)}')"
-                    class="font-mono-code text-xs font-bold px-2 py-0.5 rounded ${badgeClass} cursor-pointer"
-                  >
-                    ${escapeHtml(m.code)}
-                  </button>
-                  ${m.pairCode ? `<span class="text-[11px] font-mono-code text-amber-800 bg-amber-100 px-1.5 py-0.5 rounded">คู่: ${escapeHtml(m.pairCode)}</span>` : ""}
-                </div>
-                <div class="text-xs text-slate-700">${escapeHtml(m.title)}</div>
+          (it) => `
+          <div class="flex items-start justify-between gap-2 p-2 rounded-lg bg-slate-50 border border-slate-200/70">
+            <div class="min-w-0">
+              <div class="flex items-center gap-1.5 flex-wrap">
+                <button
+                  type="button"
+                  onclick="copyCode('${escapeHtml(it.code)}')"
+                  class="font-mono-code text-xs font-bold px-2 py-0.5 rounded ${badgeClass} cursor-pointer"
+                >
+                  ${escapeHtml(it.code)}
+                </button>
+                ${it.pairCode ? `<span class="font-mono-code text-[11px] font-semibold text-amber-800 bg-amber-100 px-1.5 py-0.5 rounded">คู่: ${escapeHtml(it.pairCode)}</span>` : ""}
               </div>
+              <p class="text-xs text-slate-700 mt-1 leading-snug">${escapeHtml(it.title)}</p>
             </div>
-          `
+          </div>
+        `
         )
         .join("");
     }
@@ -4929,82 +4983,69 @@
     function analyzeClinicalText() {
       const raw = (document.getElementById("clinicalInput")?.value || "").trim();
       const container = document.getElementById("aiResultContainer");
-      const reasonEl = document.getElementById("aiReasoningBox");
-      const engineBadge = document.getElementById("analysisEngineBadge");
-
       if (!raw) {
         if (container) container.classList.add("hidden");
         return;
       }
 
-      const lower = raw.toLowerCase();
-      const tokens = lower.split(/[^a-z0-9.†*]+/).filter((t) => t.length >= 2);
+      const q = raw.toLowerCase();
+      const tokens = q.split(/[^a-z0-9ก-๙.+*-]+/i).filter((t) => t.length >= 2);
       const matches = [];
 
-      for (const item of ICD10_DATABASE) {
-        const candidates = [{ code: item.code, title: item.title, pairCode: item.pairCode || null }];
-        if (Array.isArray(item.subcodes)) {
-          for (const sub of item.subcodes) {
-            candidates.push({ code: sub.code, title: sub.title, pairCode: sub.pairCode || null });
-          }
+      ICD10_DATABASE.forEach((item) => {
+        const mainText = `${item.code} ${item.title} ${(item.includes || []).join(" ")}`.toLowerCase();
+        const mainScore = tokens.reduce((s, tok) => s + (mainText.includes(tok) ? 1 : 0), 0);
+        if (mainScore > 0) {
+          matches.push({ code: item.code, title: item.title, pairCode: item.pairCode || null, score: mainScore, chapter: item.chapter });
         }
-        for (const c of candidates) {
-          const hay = `${c.code} ${c.title} ${item.title}`.toLowerCase();
-          let score = 0;
-          if (lower.includes(c.code.toLowerCase())) score += 10;
-          for (const tok of tokens) {
-            if (hay.includes(tok)) score += 2;
+        (item.subcodes || []).forEach((sub) => {
+          const subText = `${sub.code} ${sub.title}`.toLowerCase();
+          const subScore = tokens.reduce((s, tok) => s + (subText.includes(tok) ? 1.2 : 0), 0);
+          if (subScore > 0) {
+            matches.push({ code: sub.code, title: sub.title, pairCode: sub.pairCode || null, score: subScore, chapter: item.chapter });
           }
-          if (score >= 4) {
-            matches.push({ ...c, score });
-          }
-        }
-      }
+        });
+      });
 
       matches.sort((a, b) => b.score - a.score);
       const top = matches.slice(0, 8);
 
-      const pdx = [];
-      const sdx = [];
-      const comp = [];
+      const pdx = top.slice(0, 2);
+      const sdx = top.filter((m) => !pdx.includes(m) && !/secondary|metast|meningit|\*/i.test(m.title)).slice(0, 3);
+      const comp = top.filter((m) => !pdx.includes(m) && (/secondary|metast|meningit|\*/i.test(m.title) || Boolean(m.pairCode))).slice(0, 3);
       const ext = [];
 
-      for (const m of top) {
-        const t = m.title.toLowerCase();
-        if (t.includes("secondary") || t.includes("metast") || m.code.includes("*") || m.pairCode) {
-          comp.push(m);
-        } else if (t.includes("anaemia") || t.includes("anemia") || t.includes("thalassaemia") || t.includes("thalassemia") || m.code.startsWith("D5") || m.code.startsWith("D6")) {
-          sdx.push(m);
-        } else if (pdx.length < 2) {
-          pdx.push(m);
-        } else {
-          sdx.push(m);
-        }
-      }
+      renderCandidateList("pdxList", "pdxCount", pdx, "bg-teal-700 text-white");
+      renderCandidateList("sdxList", "sdxCount", sdx, "bg-sky-700 text-white");
+      renderCandidateList("compList", "compCount", comp, "bg-amber-600 text-white");
+      renderCandidateList("extList", "extCount", ext, "bg-purple-700 text-white");
 
-      renderCandidateGroup("pdxList", "pdxCount", pdx, "bg-teal-700 text-white");
-      renderCandidateGroup("sdxList", "sdxCount", sdx, "bg-sky-700 text-white");
-      renderCandidateGroup("compList", "compCount", comp, "bg-amber-700 text-white");
-      renderCandidateGroup("extList", "extCount", ext, "bg-purple-700 text-white");
-
-      if (reasonEl) {
-        reasonEl.textContent = `ตรวจพบคำสำคัญจากข้อความ "${raw}" — จับคู่รหัสเบื้องต้น ${top.length} รายการ (โปรดตรวจสอบหลักเกณฑ์ ICD-10 และบริบททางคลินิกเสมอ)`;
+      const reasonBox = document.getElementById("aiReasoningBox");
+      const badge = document.getElementById("analysisEngineBadge");
+      if (reasonBox) {
+        reasonBox.textContent = `ตรวจพบคำสำคัญ ${tokens.length} คำ • จับคู่รหัสที่เกี่ยวข้องได้ ${matches.length} รายการ (คลิกที่รหัสเพื่อคัดลอก)`;
       }
-      if (engineBadge) {
-        engineBadge.textContent = "Rule-Based ICD-10 Matcher";
+      if (badge) {
+        badge.textContent = "Rule-Based ICD-10 Matcher";
       }
       if (container) {
         container.classList.remove("hidden");
       }
-
-      handleLiveSearchSync();
     }
 
-    document.addEventListener("DOMContentLoaded", () => {
+    function initApp() {
       populateChapterSelect();
-      updateDatabaseStatus();
       renderTabularList();
-    });
+
+      const badge = document.getElementById("dbCountBadge");
+      const totalSub = ICD10_DATABASE.reduce((acc, item) => acc + ((item.subcodes && item.subcodes.length) || 0), 0);
+      const totalEntries = ICD10_DATABASE.length + totalSub;
+      if (badge) {
+        badge.innerHTML = `<span class="w-2 h-2 rounded-full bg-emerald-400"></span>${ICD10_DATABASE.length} หมวดหลัก • ${totalSub} รหัสย่อย (${totalEntries} รายการ)`;
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", initApp);
   </script>
 </body>
 </html>
