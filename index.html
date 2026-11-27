@@ -1376,6 +1376,26 @@
       return null;
     }
 
+    function splitTitleAndSub(rawTitle) {
+      const parenMatch = rawTitle.match(/^(.+?)\s*\(([^()]+(?:\([^()]*\))*[^()]*)\)\s*$/);
+      if (parenMatch) {
+        const mainPart = parenMatch[1].trim();
+        const subPart = parenMatch[2].trim();
+        if (/^[A-Z]\d{2}(?:\.\d+)?\*$/i.test(subPart)) {
+          const inner = mainPart.match(/^(.+?)\s*\((.+)\)\s*$/);
+          if (inner) {
+            return { main: `${inner[1].trim()} (${subPart})`, sub: inner[2].trim() };
+          }
+        }
+        return { main: mainPart, sub: subPart };
+      }
+      const dashMatch = rawTitle.match(/^(.+?)\s+[—–-]{1,2}\s+(.+)$/);
+      if (dashMatch) {
+        return { main: dashMatch[1].trim(), sub: dashMatch[2].trim() };
+      }
+      return { main: rawTitle.trim(), sub: "" };
+    }
+
     function initApp() {
       const select = document.getElementById("chapterFilter");
       ICD10_CHAPTERS.forEach(ch => {
@@ -1453,28 +1473,41 @@
           : "";
 
         const subcodesHtml = item.subcodes && item.subcodes.length
-          ? `<div class="mt-3 pl-3 sm:pl-4 border-l-2 border-slate-200 space-y-1.5">
-              ${item.subcodes.map(sub => `
-                <div class="flex items-start justify-between gap-2 py-1 px-2 rounded hover:bg-slate-50">
-                  <div class="flex items-baseline gap-2.5">
+          ? `<div class="mt-3 divide-y divide-slate-100 border-t border-slate-100">
+              ${item.subcodes.map(sub => {
+                const parsedTitle = splitTitleAndSub(sub.title);
+                const hasPairTag = sub.code.includes("†") || !!sub.pairCode;
+                return `
+                  <div class="flex items-start gap-3 sm:gap-4 py-3 px-1 sm:px-2 hover:bg-slate-50/80 transition">
                     <button
                       type="button"
                       onclick="copyCode('${sub.code}')"
                       title="คลิกเพื่อคัดลอกรหัส ${sub.code}"
-                      class="font-mono-code text-xs sm:text-sm font-semibold text-teal-700 bg-teal-50 hover:bg-teal-100 border border-teal-200 px-2 py-0.5 rounded transition shrink-0 cursor-pointer"
+                      class="font-mono-code text-xs sm:text-sm font-bold text-white bg-slate-800 hover:bg-teal-700 px-3 py-1 rounded-md transition shrink-0 cursor-pointer mt-0.5"
                     >
                       ${sub.code}
                     </button>
-                    <span class="text-xs sm:text-sm text-slate-700">${sub.title}</span>
+                    <div class="min-w-0 flex-1 space-y-1">
+                      <div class="text-xs sm:text-sm font-bold text-slate-900 leading-snug">
+                        ${parsedTitle.main}
+                      </div>
+                      ${parsedTitle.sub ? `<div class="text-xs text-slate-500 leading-relaxed">${parsedTitle.sub}</div>` : ""}
+                      ${hasPairTag ? `
+                        <div class="pt-0.5">
+                          <span class="inline-block text-[11px] font-semibold text-amber-800 bg-amber-50 border border-amber-300/80 px-2 py-0.5 rounded">
+                            Dagger / Asterisk †/*
+                          </span>
+                        </div>
+                      ` : ""}
+                    </div>
                   </div>
-                  ${sub.pairCode ? `<span class="text-[11px] font-mono-code text-indigo-600 bg-indigo-50 px-1.5 py-0.5 rounded shrink-0">Pair: ${sub.pairCode}</span>` : ""}
-                </div>
-              `).join("")}
+                `;
+              }).join("")}
             </div>`
           : "";
 
         return `
-          <div id="code-card-${item.code.replace(/[^a-zA-Z0-9]/g, '')}" class="p-4 sm:p-5 hover:bg-slate-50/50 transition">
+          <div id="code-card-${item.code.replace(/[^a-zA-Z0-9]/g, '')}" class="p-4 sm:p-5 hover:bg-slate-50/40 transition">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
               <div class="flex items-center gap-2">
                 <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">
@@ -1493,7 +1526,7 @@
                 type="button"
                 onclick="copyCode('${item.code}')"
                 title="คลิกเพื่อคัดลอกรหัส ${item.code}"
-                class="font-mono-code text-sm sm:text-base font-bold text-slate-900 bg-slate-100 hover:bg-slate-900 hover:text-white border border-slate-300 hover:border-slate-900 px-2.5 py-0.5 rounded-md transition shrink-0 cursor-pointer"
+                class="font-mono-code text-sm sm:text-base font-bold text-white bg-slate-800 hover:bg-slate-950 px-3 py-0.5 rounded-md transition shrink-0 cursor-pointer"
               >
                 ${item.code}
               </button>
