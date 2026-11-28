@@ -7133,11 +7133,341 @@
   ]},
   { code: "I99", chapter: "Ch09", block: "I95-I99 Other and unspecified disorders of the circulatory system", title: "Other and unspecified disorders of circulatory system" },      { code: "J06", chapter: "Ch10", block: "J00–J06 Acute upper respiratory infections", title: "Acute upper respiratory infections of multiple and unspecified sites", subcodes: [{ code: "J06.9", title: "Acute upper respiratory infection, unspecified" }] },
      
-      { code: "J18", chapter: "Ch10", block: "J09–J18 Influenza and pneumonia", title: "Pneumonia, organism unspecified", subcodes: [{ code: "J18.9", title: "Pneumonia, unspecified" }] },
-      { code: "J20", chapter: "Ch10", block: "J20–J22 Other acute lower respiratory infections", title: "Acute bronchitis", subcodes: [{ code: "J20.9", title: "Acute bronchitis, unspecified" }] },
-      { code: "J44", chapter: "Ch10", block: "J40–J47 Chronic lower respiratory diseases", title: "Other chronic obstructive pulmonary disease", subcodes: [{ code: "J44.9", title: "Chronic obstructive pulmonary disease, unspecified" }] },
-      { code: "J45", chapter: "Ch10", block: "J40–J47 Chronic lower respiratory diseases", title: "Asthma", subcodes: [{ code: "J45.9", title: "Asthma, unspecified" }] },
+  { code: "J00", chapter: "Ch10", block: "J00-J06 Acute upper respiratory infections", title: "Acute nasopharyngitis [common cold] (Coryza (acute); Nasal catarrh, acute; Nasopharyngitis: NOS, acute, infective NOS; Rhinitis: acute, infective)", excludes: ["nasopharyngitis, chronic (J31.1); pharyngitis: acute (J02.-), chronic (J31.2); rhinitis: NOS (J31.0), allergic (J30.1-J30.4), chronic (J31.0), vasomotor (J30.0); sore throat: NOS (J02.9), acute (J02.-), chronic (J31.2)"] },
+  { code: "J01", chapter: "Ch10", block: "J00-J06 Acute upper respiratory infections", title: "Acute sinusitis", excludes: ["sinusitis, chronic or NOS (J32.-)"], subcodes: [
+    { code: "J01.0", title: "Acute maxillary sinusitis (Acute antritis)" },
+    { code: "J01.1", title: "Acute frontal sinusitis" },
+    { code: "J01.2", title: "Acute ethmoidal sinusitis" },
+    { code: "J01.3", title: "Acute sphenoidal sinusitis" },
+    { code: "J01.4", title: "Acute pansinusitis" },
+    { code: "J01.8", title: "Other acute sinusitis (Acute sinusitis involving more than one sinus but not pansinusitis)" },
+    { code: "J01.9", title: "Acute sinusitis, unspecified" }
+  ]},
+  { code: "J02", chapter: "Ch10", block: "J00-J06 Acute upper respiratory infections", title: "Acute pharyngitis", excludes: ["abscess: peritonsillar (J36), pharyngeal (J39.0), retropharyngeal (J39.0); acute pharyngotonsillitis (J03.-); pharyngitis: chronic (J31.2), herpesviral [herpes simplex] (B00.2), vesicular enteroviral (B08.5)"], subcodes: [
+    { code: "J02.0", title: "Streptococcal pharyngitis (Scarlatinal sore throat; Streptococcal sore throat)", excludes: ["scarlet fever (A38)"] },
+    { code: "J02.8", title: "Acute pharyngitis due to other specified organisms" },
+    { code: "J02.9", title: "Acute pharyngitis, unspecified (Pharyngitis (acute): NOS, gangrenous, infective NOS, suppurative, ulcerative; Sore throat (acute) NOS)" }
+  ]},
+  { code: "J03", chapter: "Ch10", block: "J00-J06 Acute upper respiratory infections", title: "Acute tonsillitis", excludes: ["peritonsillar abscess (J36); sore throat: NOS (J02.9), acute (J02.-), streptococcal (J02.0)"], subcodes: [
+    { code: "J03.0", title: "Streptococcal tonsillitis" },
+    { code: "J03.8", title: "Acute tonsillitis due to other specified organisms" },
+    { code: "J03.9", title: "Acute tonsillitis, unspecified (Tonsillitis (acute): NOS, follicular, gangrenous, infective, suppurative, ulcerative)" }
+  ]},
+  { code: "J04", chapter: "Ch10", block: "J00-J06 Acute upper respiratory infections", title: "Acute laryngitis and tracheitis", excludes: ["chronic laryngitis and laryngotracheitis (J37.-); influenzal laryngitis and tracheitis - see influenza; laryngismus (stridulus) (J38.5)"], subcodes: [
+    { code: "J04.0", title: "Acute laryngitis (Laryngitis (acute): NOS, oedematous, subglottic, suppurative, ulcerative)" },
+    { code: "J04.1", title: "Acute tracheitis (Tracheitis (acute): NOS, catarrhal; Acute tracheitis with laryngitis)" },
+    { code: "J04.2", title: "Acute laryngotracheitis (Laryngotracheitis NOS; Tracheitis (acute) with laryngitis)" }
+  ]},
+  { code: "J05", chapter: "Ch10", block: "J00-J06 Acute upper respiratory infections", title: "Acute obstructive laryngitis [croup] and epiglottitis", excludes: ["epiglottitis, chronic (J37.0)"], subcodes: [
+    { code: "J05.0", title: "Acute obstructive laryngitis [croup] (Obstructive laryngitis NOS)" },
+    { code: "J05.1", title: "Acute epiglottitis (Epiglottitis NOS)" }
+  ]},
+  { code: "J06", chapter: "Ch10", block: "J00-J06 Acute upper respiratory infections", title: "Acute upper respiratory infections of multiple and unspecified sites", excludes: ["acute respiratory infection NOS (J22); influenza virus - see influenza"], subcodes: [
+    { code: "J06.0", title: "Acute laryngopharyngitis" },
+    { code: "J06.8", title: "Other acute upper respiratory infections of multiple sites" },
+    { code: "J06.9", title: "Acute upper respiratory infection, unspecified (Upper respiratory: acute infection NOS, infection NOS)" }
+  ]},
 
+  { code: "J09", chapter: "Ch10", block: "J09-J18 Influenza and pneumonia", title: "Influenza due to certain identified influenza virus", subcodes: [
+    { code: "J09", title: "Influenza due to certain identified influenza virus" }
+  ]},
+  { code: "J10", chapter: "Ch10", block: "J09-J18 Influenza and pneumonia", title: "Influenza due to other identified influenza virus", excludes: ["Haemophilus influenzae [H. influenzae]: meningitis (G00.0); pneumonia (J14); infection NOS (A49.2)"], subcodes: [
+    { code: "J10.0", title: "Influenza with pneumonia, other influenza virus identified" },
+    { code: "J10.1", title: "Influenza with other respiratory manifestations, other influenza virus identified (Influenza NOS; Influenzal: laryngitis, pharyngitis, pleural effusion)" },
+    { code: "J10.8", title: "Influenza with other manifestations, other influenza virus identified (Influenzal: encephalopathy, gastroenteritis, myocarditis)" }
+  ]},
+  { code: "J11", chapter: "Ch10", block: "J09-J18 Influenza and pneumonia", title: "Influenza, virus not identified", subcodes: [
+    { code: "J11.0", title: "Influenza with pneumonia, virus not identified" },
+    { code: "J11.1", title: "Influenza with other respiratory manifestations, virus not identified (Flu NOS; Influenza NOS; Influenzal: laryngitis, pharyngitis, pleural effusion)" },
+    { code: "J11.8", title: "Influenza with other manifestations, virus not identified (Influenzal: encephalopathy, gastroenteritis, myocarditis)" }
+  ]},
+  { code: "J12", chapter: "Ch10", block: "J09-J18 Influenza and pneumonia", title: "Viral pneumonia, not elsewhere classified", excludes: ["congenital rubella pneumonitis (P35.0); pneumonia in: herpesviral [herpes simplex] (B00.8†), measles (B05.2†), varicella (B01.2†), zoster (B02.2†); pneumonia complicating influenza (J10.0, J11.0); aspiration pneumonia (J69.-)"], subcodes: [
+    { code: "J12.0", title: "Adenoviral pneumonia" },
+    { code: "J12.1", title: "Respiratory syncytial virus pneumonia" },
+    { code: "J12.2", title: "Parainfluenza virus pneumonia" },
+    { code: "J12.8", title: "Other viral pneumonia" },
+    { code: "J12.9", title: "Viral pneumonia, unspecified" }
+  ]},
+  { code: "J13", chapter: "Ch10", block: "J09-J18 Influenza and pneumonia", title: "Pneumonia due to Streptococcus pneumoniae (Bronchopneumonia due to S. pneumoniae)" },
+  { code: "J14", chapter: "Ch10", block: "J09-J18 Influenza and pneumonia", title: "Pneumonia due to Haemophilus influenzae (Bronchopneumonia due to H. influenzae)" },
+  { code: "J15", chapter: "Ch10", block: "J09-J18 Influenza and pneumonia", title: "Bacterial pneumonia, not elsewhere classified", excludes: ["chlamydial pneumonia (J16.0); legionnaires' disease (A48.1); pneumonia in: actinomycosis (A42.0†), anthrax (A22.1†), gonorrhoea (A54.8†), nocardiosis (A43.0†), salmonellosis (A02.2†), syphilis (A52.7†), tularaemia (A21.2†), typhoid fever (A01.0†), whooping cough (A37.-†)"], subcodes: [
+    { code: "J15.0", title: "Pneumonia due to Klebsiella pneumoniae" },
+    { code: "J15.1", title: "Pneumonia due to Pseudomonas" },
+    { code: "J15.2", title: "Pneumonia due to staphylococcus" },
+    { code: "J15.3", title: "Pneumonia due to streptococcus, group B" },
+    { code: "J15.4", title: "Pneumonia due to other streptococci", excludes: ["pneumonia due to: Streptococcus pneumoniae (J13), streptococcus group B (J15.3)"] },
+    { code: "J15.5", title: "Pneumonia due to Escherichia coli" },
+    { code: "J15.6", title: "Pneumonia due to other aerobic Gram-negative bacteria (Pneumonia due to Serratia marcescens)" },
+    { code: "J15.7", title: "Pneumonia due to Mycoplasma pneumoniae" },
+    { code: "J15.8", title: "Other bacterial pneumonia" },
+    { code: "J15.9", title: "Bacterial pneumonia, unspecified" }
+  ]},
+  { code: "J16", chapter: "Ch10", block: "J09-J18 Influenza and pneumonia", title: "Pneumonia due to other infectious organisms, not elsewhere classified", excludes: ["ornithosis (A70); pneumonia in: candidiasis (B37.1†), coccidioidomycosis (B38.0†), histoplasmosis (B39.0†); pneumocystosis (B59†)"], subcodes: [
+    { code: "J16.0", title: "Chlamydial pneumonia" },
+    { code: "J16.8", title: "Pneumonia due to other specified infectious organisms" }
+  ]},
+  { code: "J17*", chapter: "Ch10", block: "J09-J18 Influenza and pneumonia", title: "Pneumonia in diseases classified elsewhere", subcodes: [
+    { code: "J17.0*", title: "Pneumonia in bacterial diseases classified elsewhere (Pneumonia in: actinomycosis (A42.0†), anthrax (A22.1†), gonorrhoea (A54.8†), salmonellosis (A02.2†), typhoid fever (A01.0†), whooping cough (A37.-†))" },
+    { code: "J17.1*", title: "Pneumonia in viral diseases classified elsewhere (Pneumonia in: herpesviral [herpes simplex] infection (B00.8†), measles (B05.2†), rubella (B06.8†), varicella (B01.2†), zoster (B02.2†))" },
+    { code: "J17.2*", title: "Pneumonia in mycoses (Pneumonia in: aspergillosis (B44.0-B44.1†), candidiasis (B37.1†), coccidioidomycosis (B38.0†), histoplasmosis (B39.0-B39.2†))" },
+    { code: "J17.3*", title: "Pneumonia in parasitic diseases (Pneumonia in: ascariasis (B77.8†), schistosomiasis (B65.-†), toxoplasmosis (B58.8†))" },
+    { code: "J17.8*", title: "Pneumonia in other diseases classified elsewhere (Pneumonia in: ornithosis (A70†), Q fever (A78†), rheumatic fever (I00†), spirochaetal infection NEC (A69.8†))" }
+  ]},
+  { code: "J18", chapter: "Ch10", block: "J09-J18 Influenza and pneumonia", title: "Pneumonia, organism unspecified", excludes: ["abscess of lung with pneumonia (J85.1); chronic pneumonitis due to external agents (J67.-, J70.-); drug-induced interstitial lung disorders (J70.2-J70.4); lipoid pneumonia (J69.1); neonatal pneumonia (P23.-); pneumonia due to solids and liquids (J69.-)", "usual interstitial pneumonia (J84.1)"], subcodes: [
+    { code: "J18.0", title: "Bronchopneumonia, unspecified" },
+    { code: "J18.1", title: "Lobar pneumonia, unspecified" },
+    { code: "J18.2", title: "Hypostatic pneumonia, unspecified" },
+    { code: "J18.8", title: "Other pneumonia, organism unspecified" },
+    { code: "J18.9", title: "Pneumonia, unspecified" }
+  ]},
+
+  { code: "J20", chapter: "Ch10", block: "J20-J22 Other acute lower respiratory infections", title: "Acute bronchitis", excludes: ["bronchitis: NOS (J40), allergic NOS (J45.9), chronic NOS (J42), emphysematous (J43.-), obliterative (J44.8), asthmatic NOS (J45.9); tracheobronchitis: NOS (J40), chronic (J42)", "acute tracheobronchitis other than streptococcal (J20.8)"], subcodes: [
+    { code: "J20.0", title: "Acute bronchitis due to Mycoplasma pneumoniae" },
+    { code: "J20.1", title: "Acute bronchitis due to Haemophilus influenzae" },
+    { code: "J20.2", title: "Acute bronchitis due to streptococcus" },
+    { code: "J20.3", title: "Acute bronchitis due to coxsackievirus" },
+    { code: "J20.4", title: "Acute bronchitis due to parainfluenza virus" },
+    { code: "J20.5", title: "Acute bronchitis due to respiratory syncytial virus" },
+    { code: "J20.6", title: "Acute bronchitis due to rhinovirus" },
+    { code: "J20.7", title: "Acute bronchitis due to echovirus" },
+    { code: "J20.8", title: "Acute bronchitis due to other specified organisms (Acute tracheobronchitis)" },
+    { code: "J20.9", title: "Acute bronchitis, unspecified (Bronchitis (acute): NOS, fibrinous, membranous, purulent, septic, tracheobronchitis; Tracheobronchitis, acute)" }
+  ]},
+  { code: "J21", chapter: "Ch10", block: "J20-J22 Other acute lower respiratory infections", title: "Acute bronchiolitis", subcodes: [
+    { code: "J21.0", title: "Acute bronchiolitis due to respiratory syncytial virus" },
+    { code: "J21.8", title: "Acute bronchiolitis due to other specified organisms" },
+    { code: "J21.9", title: "Acute bronchiolitis, unspecified (Bronchiolitis (acute) with bronchospasm)" }
+  ]},
+  { code: "J22", chapter: "Ch10", block: "J20-J22 Other acute lower respiratory infections", title: "Unspecified acute lower respiratory infection", excludes: ["acute upper respiratory infection (J06.9); influenza - see influenza"], subcodes: [
+    { code: "J22", title: "Unspecified acute lower respiratory infection (Acute: lower respiratory tract infection NOS, respiratory (infection) NOS)" }
+  ]},
+
+  { code: "J30", chapter: "Ch10", block: "J30-J39 Other diseases of upper respiratory tract", title: "Vasomotor and allergic rhinitis", excludes: ["allergic rhinitis with asthma (J45.-); rhinitis NOS (J31.0)"], subcodes: [
+    { code: "J30.0", title: "Vasomotor rhinitis" },
+    { code: "J30.1", title: "Allergic rhinitis due to pollen (Hay fever; Pollinosis)" },
+    { code: "J30.2", title: "Other seasonal allergic rhinitis" },
+    { code: "J30.3", title: "Other allergic rhinitis (Perennial allergic rhinitis)" },
+    { code: "J30.4", title: "Allergic rhinitis, unspecified" }
+  ]},
+  { code: "J31", chapter: "Ch10", block: "J30-J39 Other diseases of upper respiratory tract", title: "Chronic rhinitis, nasopharyngitis and pharyngitis", excludes: ["acute nasopharyngitis or pharyngitis (J00, J02.-)"], subcodes: [
+    { code: "J31.0", title: "Chronic rhinitis (Atrophic rhinitis; Hypertrophic rhinitis; Obstructive rhinitis; Ozaena; Purulent rhinitis; Rhinitis NOS; Ulcerative rhinitis)" },
+    { code: "J31.1", title: "Chronic nasopharyngitis (Nasopharyngitis NOS)" },
+    { code: "J31.2", title: "Chronic pharyngitis (Atrophic pharyngitis; Chronic sore throat; Granular pharyngitis; Hypertrophic pharyngitis; Pharyngitis NOS)" }
+  ]},
+  { code: "J32", chapter: "Ch10", block: "J30-J39 Other diseases of upper respiratory tract", title: "Chronic sinusitis", excludes: ["acute sinusitis (J01.-)"], subcodes: [
+    { code: "J32.0", title: "Chronic maxillary sinusitis (Antritis (chronic); Maxillary sinusitis NOS)" },
+    { code: "J32.1", title: "Chronic frontal sinusitis (Frontal sinusitis NOS)" },
+    { code: "J32.2", title: "Chronic ethmoidal sinusitis (Ethmoidal sinusitis NOS)" },
+    { code: "J32.3", title: "Chronic sphenoidal sinusitis (Sphenoidal sinusitis NOS)" },
+    { code: "J32.4", title: "Chronic pansinusitis (Pansinusitis NOS)" },
+    { code: "J32.8", title: "Other chronic sinusitis (Sinusitis (chronic) involving more than one sinus but not pansinusitis)" },
+    { code: "J32.9", title: "Chronic sinusitis, unspecified (Sinusitis (chronic) NOS)" }
+  ]},
+  { code: "J33", chapter: "Ch10", block: "J30-J39 Other diseases of upper respiratory tract", title: "Nasal polyp", excludes: ["adenomatous polyps (D14.0)"], subcodes: [
+    { code: "J33.0", title: "Polyp of nasal cavity" },
+    { code: "J33.1", title: "Polypoid sinus degeneration (Woakes ethmoiditis or syndrome)" },
+    { code: "J33.8", title: "Other polyp of sinus (Polyp of sinus: accessory, ethmoidal, maxillary, sphenoidal)" },
+    { code: "J33.9", title: "Nasal polyp, unspecified" }
+  ]},
+  { code: "J34", chapter: "Ch10", block: "J30-J39 Other diseases of upper respiratory tract", title: "Other disorders of nose and nasal sinuses", excludes: ["furuncle or boil of nose (J34.0); varicose ulcer of nasal septum (I86.8)"], subcodes: [
+    { code: "J34.0", title: "Abscess, furuncle and carbuncle of nose (Cellulitis of nose; Necrosis of nose; Septal abscess)" },
+    { code: "J34.1", title: "Cyst and mucocele of nose and nasal sinus" },
+    { code: "J34.2", title: "Deviated nasal septum (Deflection or deviation of septum (acquired))" },
+    { code: "J34.3", title: "Hypertrophy of nasal turbinates" },
+    { code: "J34.8", title: "Other specified disorders of nose and nasal sinuses (Concha bullosa; Perforation of nasal septum NOS; Rhinolith; Sinusitis (chronic) excluded)" }
+  ]},
+  { code: "J35", chapter: "Ch10", block: "J30-J39 Other diseases of upper respiratory tract", title: "Chronic diseases of tonsils and adenoids", excludes: ["abscess of tonsil (J36); acute tonsillitis (J03.-); tonsillitis NOS (J03.9)"], subcodes: [
+    { code: "J35.0", title: "Chronic tonsillitis" },
+    { code: "J35.1", title: "Hypertrophy of tonsils (Enlargement of tonsils)" },
+    { code: "J35.2", title: "Hypertrophy of adenoids (Enlargement of adenoids)" },
+    { code: "J35.3", title: "Hypertrophy of tonsils with hypertrophy of adenoids" },
+    { code: "J35.8", title: "Other chronic diseases of tonsils and adenoids (Adenoid vegetations; Amygdalolith; Calculus of tonsil; Cicatrix of tonsil (and adenoids); Tonsillar tag; Ulcer of tonsil)" },
+    { code: "J35.9", title: "Chronic disease of tonsils and adenoids, unspecified" }
+  ]},
+  { code: "J36", chapter: "Ch10", block: "J30-J39 Other diseases of upper respiratory tract", title: "Peritonsillar abscess (Abscess of tonsil; Peritonsillar cellulitis; Quinsy)", excludes: ["retropharyngeal abscess (J39.0); tonsillitis: acute or chronic (J03.-, J35.0)"] },
+  { code: "J37", chapter: "Ch10", block: "J30-J39 Other diseases of upper respiratory tract", title: "Chronic laryngitis and laryngotracheitis", excludes: ["acute laryngitis (J04.0); acute laryngotracheitis (J04.2); acute obstructive laryngitis [croup] (J05.0)"], subcodes: [
+    { code: "J37.0", title: "Chronic laryngitis (Catarrhal, hypertrophic, sicca laryngitis)" },
+    { code: "J37.1", title: "Chronic laryngotracheitis (Chronic tracheitis with laryngitis; Laryngotracheitis, chronic)" }
+  ]},
+  { code: "J38", chapter: "Ch10", block: "J30-J39 Other diseases of upper respiratory tract", title: "Diseases of vocal cords and larynx, not elsewhere classified", excludes: ["congenital malformations of larynx (Q31.-); stridor: congenital laryngeal NOS (Q31.5), NOS (R06.1)"], subcodes: [
+    { code: "J38.0", title: "Paralysis of vocal cords and larynx (Laryngeal paralysis; Paralysis of glottis)" },
+    { code: "J38.1", title: "Polyp of vocal cord and larynx", excludes: ["adenomatous polyps (D14.1)"] },
+    { code: "J38.2", title: "Nodules of vocal cords (Singer's nodes; Teacher's nodes)" },
+    { code: "J38.3", title: "Other diseases of vocal cords (Abscess, cellulitis, granuloma, leukoplakia, oedema of vocal cord)" },
+    { code: "J38.4", title: "Oedema of larynx (Oedema of: glottis, subglottic, supraglottic)", excludes: ["acute obstructive laryngitis [croup] (J05.0); acute oedematous laryngitis (J04.0)"] },
+    { code: "J38.5", title: "Laryngeal spasm (Laryngismus (stridulus))" },
+    { code: "J38.6", title: "Stenosis of larynx (Acquired stenosis of larynx)" },
+    { code: "J38.7", title: "Other diseases of larynx (Abscess, cellulitis, disease NOS, necrosis, perichondritis, ulcer of larynx)" }
+  ]},
+  { code: "J39", chapter: "Ch10", block: "J30-J39 Other diseases of upper respiratory tract", title: "Other diseases of upper respiratory tract", excludes: ["acute respiratory infection NOS (J22); upper respiratory infection (acute) NOS (J06.9)"], subcodes: [
+    { code: "J39.0", title: "Retropharyngeal and parapharyngeal abscess", excludes: ["peritonsillar abscess (J36)"] },
+    { code: "J39.1", title: "Other abscess of pharynx (Cellulitis of pharynx)" },
+    { code: "J39.2", title: "Other diseases of pharynx (Cyst, oedema, haemorrhage, spasm, stenosis of pharynx)" },
+    { code: "J39.3", title: "Upper respiratory tract hypersensitivity reaction, site unspecified" },
+    { code: "J39.8", title: "Other specified diseases of upper respiratory tract" },
+    { code: "J39.9", title: "Disease of upper respiratory tract, unspecified" }
+  ]},
+
+  { code: "J40", chapter: "Ch10", block: "J40-J47 Chronic lower respiratory diseases", title: "Bronchitis, not specified as acute or chronic (Bronchitis: NOS, catarrhal, with tracheitis NOS; Tracheobronchitis NOS)", excludes: ["bronchitis: allergic NOS (J45.9), asthmatic NOS (J45.9), emphysematous (J43.-)"] },
+  { code: "J41", chapter: "Ch10", block: "J40-J47 Chronic lower respiratory diseases", title: "Simple and mucopurulent chronic bronchitis", excludes: ["chronic bronchitis: NOS (J42), emphysematous (J43.-), obstructive (J44.-)"], subcodes: [
+    { code: "J41.0", title: "Simple chronic bronchitis" },
+    { code: "J41.1", title: "Mucopurulent chronic bronchitis" },
+    { code: "J41.8", title: "Mixed simple and mucopurulent chronic bronchitis" }
+  ]},
+  { code: "J42", chapter: "Ch10", block: "J40-J47 Chronic lower respiratory diseases", title: "Unspecified chronic bronchitis (Chronic: bronchitis NOS, tracheitis, tracheobronchitis)", excludes: ["chronic: asthmatic bronchitis (J44.-), emphysematous bronchitis (J43.-), obstructive bronchitis (J44.-), pulmonary disease NOS (J44.9)"] },
+  { code: "J43", chapter: "Ch10", block: "J40-J47 Chronic lower respiratory diseases", title: "Emphysema", excludes: ["compensatory emphysema (J98.2); emphysema: due to inhalation of chemicals, gases, fumes and vapours (J68.4), interstitial (J98.2), mediastinal (J98.2), surgical (subcutaneous) (T81.8), traumatic subcutaneous (T79.7); emphysematous (obstructive) bronchitis (J44.-); MacLeod syndrome (J43.0); unilateral hyperlucent lung (J43.0)"], subcodes: [
+    { code: "J43.0", title: "MacLeod syndrome (Unilateral emphysema; Unilateral hyperlucent lung)" },
+    { code: "J43.1", title: "Panlobular emphysema (Panacinar emphysema)" },
+    { code: "J43.2", title: "Centrilobular emphysema (Centriacinar emphysema)" },
+    { code: "J43.8", title: "Other emphysema" },
+    { code: "J43.9", title: "Emphysema, unspecified (Emphysema (lung)(pulmonary): NOS, bullous, vesicular; Emphysematous bleb; Ruptured emphysematous bulla)" }
+  ]},
+  { code: "J44", chapter: "Ch10", block: "J40-J47 Chronic lower respiratory diseases", title: "Other chronic obstructive pulmonary disease (Chronic: bronchitis with airways obstruction, emphysematous bronchitis, obstructive bronchitis, obstructive pulmonary disease, obstructive tracheobronchitis)", excludes: ["asthma (J45.-); asthmatic bronchitis NOS (J45.9); bronchiectasis (J47); chronic: bronchitis: simple and mucopurulent (J41.-), NOS (J42); emphysema (J43.-); lung diseases due to external agents (J60-J70)"], subcodes: [
+    { code: "J44.0", title: "Chronic obstructive pulmonary disease with acute lower respiratory infection", excludes: ["with influenza (J10-J11)"] },
+    { code: "J44.1", title: "Chronic obstructive pulmonary disease with acute exacerbation, unspecified" },
+    { code: "J44.8", title: "Other specified chronic obstructive pulmonary disease (Chronic: asthmatic bronchitis NOS, emphysematous bronchitis, obstructive bronchitis)" },
+    { code: "J44.9", title: "Chronic obstructive pulmonary disease, unspecified (Chronic obstructive: airway disease NOS, lung disease NOS)" }
+  ]},
+  { code: "J45", chapter: "Ch10", block: "J40-J47 Chronic lower respiratory diseases", title: "Asthma", excludes: ["acute severe asthma (J46); chronic asthmatic bronchitis (J44.8); chronic obstructive asthma (J44.-); eosinophilic asthma (J82); status asthmaticus (J46)"], subcodes: [
+    { code: "J45.0", title: "Predominantly allergic asthma (Allergic: bronchitis NOS, rhinitis with asthma; Atopic asthma; Extrinsic allergic asthma; Hay fever with asthma)" },
+    { code: "J45.1", title: "Nonallergic asthma (Idiosyncratic asthma; Intrinsic nonallergic asthma)" },
+    { code: "J45.8", title: "Mixed asthma" },
+    { code: "J45.9", title: "Asthma, unspecified (Asthmatic bronchitis NOS; Late-onset asthma)" }
+  ]},
+  { code: "J46", chapter: "Ch10", block: "J40-J47 Chronic lower respiratory diseases", title: "Status asthmaticus (Acute severe asthma)" },
+  { code: "J47", chapter: "Ch10", block: "J40-J47 Chronic lower respiratory diseases", title: "Bronchiectasis (Bronchiolectasis)", excludes: ["congenital bronchiectasis (Q33.4); tuberculous bronchiectasis (current disease) (A15.0-A15.3)" ] },
+
+  { code: "J60", chapter: "Ch10", block: "J60-J70 Lung diseases due to external agents", title: "Coalworker's pneumoconiosis (Anthracosilicosis; Anthracosis; Coalworker's lung)", excludes: ["with tuberculosis (J65)"] },
+  { code: "J61", chapter: "Ch10", block: "J60-J70 Lung diseases due to external agents", title: "Pneumoconiosis due to asbestos and other mineral fibres (Asbestosis)", excludes: ["pleural plaque with asbestos (J92.0); with tuberculosis (J65)"] },
+  { code: "J62", chapter: "Ch10", block: "J60-J70 Lung diseases due to external agents", title: "Pneumoconiosis due to dust containing silica", excludes: ["with tuberculosis (J65)"], subcodes: [
+    { code: "J62.0", title: "Pneumoconiosis due to talc dust" },
+    { code: "J62.8", title: "Pneumoconiosis due to other dust containing silica (Silicosis NOS)" }
+  ]},
+  { code: "J63", chapter: "Ch10", block: "J60-J70 Lung diseases due to external agents", title: "Pneumoconiosis due to other inorganic dusts", excludes: ["with tuberculosis (J65)"], subcodes: [
+    { code: "J63.0", title: "Aluminosis (of lung)" },
+    { code: "J63.1", title: "Bauxite fibrosis (of lung)" },
+    { code: "J63.2", title: "Berylliosis" },
+    { code: "J63.3", title: "Graphite fibrosis (of lung)" },
+    { code: "J63.4", title: "Siderosis" },
+    { code: "J63.5", title: "Stannosis" },
+    { code: "J63.8", title: "Pneumoconiosis due to other specified inorganic dusts" }
+  ]},
+  { code: "J64", chapter: "Ch10", block: "J60-J70 Lung diseases due to external agents", title: "Unspecified pneumoconiosis", excludes: ["with tuberculosis (J65)"] },
+  { code: "J65", chapter: "Ch10", block: "J60-J70 Lung diseases due to external agents", title: "Pneumoconiosis associated with tuberculosis (Any condition in J60-J64 with any condition in A15-A16)" },
+  { code: "J66", chapter: "Ch10", block: "J60-J70 Lung diseases due to external agents", title: "Airway disease due to specific organic dust", excludes: ["bagassosis (J67.1); bird fancier's lung (J67.2); farmer's lung (J67.0); hypersensitivity pneumonitis due to organic dust (J67.-)"], subcodes: [
+    { code: "J66.0", title: "Byssinosis (Airway disease due to cotton dust)" },
+    { code: "J66.1", title: "Flax-dresser's disease" },
+    { code: "J66.2", title: "Cannabinosis" },
+    { code: "J66.8", title: "Airway disease due to other specific organic dusts" }
+  ]},
+  { code: "J67", chapter: "Ch10", block: "J60-J70 Lung diseases due to external agents", title: "Hypersensitivity pneumonitis due to organic dust (Allergic alveolitis and pneumonitis due to inhaled organic dust and particles of fungal, thermophilic actinomycete or other origin)", subcodes: [
+    { code: "J67.0", title: "Farmer's lung (Harvester's lung; Haymaker's lung; Mouldy hay lung)" },
+    { code: "J67.1", title: "Bagassosis (Bagasse: disease, pneumonitis)" },
+    { code: "J67.2", title: "Bird fancier's lung (Budgerigar fancier's or breeder's lung; Pigeon fancier's or breeder's lung)" },
+    { code: "J67.3", title: "Suberosis (Corkworker's lung)" },
+    { code: "J67.4", title: "Maltworker's lung (Alveolitis due to Aspergillus clavatus)" },
+    { code: "J67.5", title: "Mushroom-worker's lung" },
+    { code: "J67.6", title: "Maple-bark-stripper's lung (Alveolitis due to Cryptostroma corticale)" },
+    { code: "J67.7", title: "Air-conditioner and humidifier lung (Allergic alveolitis due to fungal, thermophilic actinomycete and other organisms growing in ventilation [air-conditioning] systems)" },
+    { code: "J67.8", title: "Hypersensitivity pneumonitis due to other organic dusts (Pituitary snuff-taker's lung; Sequoiosis; Wood-dust pneumonitis)" },
+    { code: "J67.9", title: "Hypersensitivity pneumonitis due to unspecified organic dust (Allergic alveolitis (extrinsic) NOS; Pneumonitis (hypersensitivity) due to organic dust NOS)" }
+  ]},
+  { code: "J68", chapter: "Ch10", block: "J60-J70 Lung diseases due to external agents", title: "Respiratory conditions due to inhalation of chemicals, gases, fumes and vapours", subcodes: [
+    { code: "J68.0", title: "Bronchitis and pneumonitis due to chemicals, gases, fumes and vapours (Chemical bronchitis (acute))" },
+    { code: "J68.1", title: "Pulmonary oedema due to chemicals, gases, fumes and vapours (Chemical pulmonary oedema (acute))" },
+    { code: "J68.2", title: "Upper respiratory inflammation due to chemicals, gases, fumes and vapours, not elsewhere classified" },
+    { code: "J68.3", title: "Other acute and subacute respiratory conditions due to chemicals, gases, fumes and vapours (Reactive airways dysfunction syndrome)" },
+    { code: "J68.4", title: "Chronic respiratory conditions due to chemicals, gases, fumes and vapours (Emphysema (diffuse) due to inhalation of chemicals, gases, fumes and vapours; Obliterative bronchiolitis due to chemicals, gases, fumes and vapours; Pulmonary fibrosis (chronic) due to inhalation of chemicals, gases, fumes and vapours)" },
+    { code: "J68.8", title: "Other respiratory conditions due to chemicals, gases, fumes and vapours" },
+    { code: "J68.9", title: "Unspecified respiratory condition due to chemicals, gases, fumes and vapours" }
+  ]},
+  { code: "J69", chapter: "Ch10", block: "J60-J70 Lung diseases due to external agents", title: "Pneumonitis due to solids and liquids", excludes: ["neonatal aspiration syndromes (P24.-)"], subcodes: [
+    { code: "J69.0", title: "Pneumonitis due to food and vomit (Aspiration pneumonia (due to): food (regurgitated), gastric secretions, milk, vomit)" },
+    { code: "J69.1", title: "Pneumonitis due to oils and essences (Lipoid pneumonia)" },
+    { code: "J69.8", title: "Pneumonitis due to other solids and liquids (Pneumonitis due to aspiration of blood)" }
+  ]},
+  { code: "J70", chapter: "Ch10", block: "J60-J70 Lung diseases due to external agents", title: "Respiratory conditions due to other external agents", subcodes: [
+    { code: "J70.0", title: "Acute pulmonary manifestations due to radiation" },
+    { code: "J70.1", title: "Chronic and other pulmonary manifestations due to radiation (Fibrosis of lung following radiation)" },
+    { code: "J70.2", title: "Acute drug-induced interstitial lung disorders" },
+    { code: "J70.3", title: "Chronic drug-induced interstitial lung disorders" },
+    { code: "J70.4", title: "Drug-induced interstitial lung disorders, unspecified" },
+    { code: "J70.8", title: "Respiratory conditions due to other specified external agents" },
+    { code: "J70.9", title: "Respiratory condition due to unspecified external agent" }
+  ]},
+
+  { code: "J80", chapter: "Ch10", block: "J80-J84 Other respiratory diseases principally affecting the interstitium", title: "Adult respiratory distress syndrome (ARDS)" },
+  { code: "J81", chapter: "Ch10", block: "J80-J84 Other respiratory diseases principally affecting the interstitium", title: "Pulmonary oedema (Acute oedema of lung; Pulmonary oedema, passive)", excludes: ["hypostatic pneumonia (J18.2); pulmonary oedema: due to chemicals, gases, fumes and vapours (J68.1); specified as cardiogenic or due to external agents (J68.1, I50.1)"] },
+  { code: "J82", chapter: "Ch10", block: "J80-J84 Other respiratory diseases principally affecting the interstitium", title: "Pulmonary eosinophilia, not elsewhere classified (Eosinophilic asthma; Löffler pneumonia; Tropical (pulmonary) eosinophilia NOS)" },
+  { code: "J84", chapter: "Ch10", block: "J80-J84 Other respiratory diseases principally affecting the interstitium", title: "Other interstitial pulmonary diseases", excludes: ["drug-induced interstitial lung disorders (J70.2-J70.4); interstitial emphysema (J98.2); lung diseases due to external agents (J60-J70); lymphoid interstitial pneumonitis due to human immunodeficiency virus [HIV] disease (B22.1)"], subcodes: [
+    { code: "J84.0", title: "Alveolar and parietoalveolar conditions (Alveolar proteinosis; Pulmonary alveolar microlithiasis)" },
+    { code: "J84.1", title: "Other interstitial pulmonary diseases with fibrosis (Diffuse pulmonary fibrosis; Fibrosing alveolitis (cryptogenic); Hamman-Rich syndrome; Idiopathic pulmonary fibrosis; Usual interstitial pneumonia)" },
+    { code: "J84.8", title: "Other specified interstitial pulmonary diseases" },
+    { code: "J84.9", title: "Interstitial pulmonary disease, unspecified (Interstitial pneumonia NOS)" }
+  ]},
+
+  { code: "J85", chapter: "Ch10", block: "J85-J86 Suppurative and necrotic conditions of lower respiratory tract", title: "Abscess of lung and mediastinum", subcodes: [
+    { code: "J85.0", title: "Gangrene and necrosis of lung" },
+    { code: "J85.1", title: "Abscess of lung with pneumonia", excludes: ["with organism specified - see pneumonia by organism"] },
+    { code: "J85.2", title: "Abscess of lung without pneumonia (Abscess of lung NOS)" },
+    { code: "J85.3", title: "Abscess of mediastinum (Mediastinitis: NOS, purulent)" }
+  ]},
+  { code: "J86", chapter: "Ch10", block: "J85-J86 Suppurative and necrotic conditions of lower respiratory tract", title: "Pyothorax (Abscess of: pleura, thorax; Empyema (pleural)(thoracic); Pyopneumothorax; Seropneumothorax)", excludes: ["due to tuberculosis (A15.6)"], subcodes: [
+    { code: "J86.0", title: "Pyothorax with fistula" },
+    { code: "J86.9", title: "Pyothorax without fistula" }
+  ]},
+
+  { code: "J90", chapter: "Ch10", block: "J90-J94 Other diseases of pleura", title: "Pleural effusion, not elsewhere classified (Pleurisy with effusion)", excludes: ["chylous (pleural) effusion (J94.0); tuberculous pleurisy (A15.-, A16.-)" ] },
+  { code: "J91*", chapter: "Ch10", block: "J90-J94 Other diseases of pleura", title: "Pleural effusion in conditions classified elsewhere" },
+  { code: "J92", chapter: "Ch10", block: "J90-J94 Other diseases of pleura", title: "Pleural plaque", subcodes: [
+    { code: "J92.0", title: "Pleural plaque with presence of asbestos" },
+    { code: "J92.9", title: "Pleural plaque without asbestos" }
+  ]},
+  { code: "J93", chapter: "Ch10", block: "J90-J94 Other diseases of pleura", title: "Pneumothorax", excludes: ["pneumothorax: neonatal (P25.1), traumatic (S27.0), tuberculous (current disease) (A15.-); pyopneumothorax (J86.-)"], subcodes: [
+    { code: "J93.0", title: "Spontaneous tension pneumothorax" },
+    { code: "J93.1", title: "Other spontaneous pneumothorax" },
+    { code: "J93.8", title: "Other pneumothorax" },
+    { code: "J93.9", title: "Pneumothorax, unspecified" }
+  ]},
+  { code: "J94", chapter: "Ch10", block: "J90-J94 Other diseases of pleura", title: "Other pleural conditions", excludes: ["pleurisy NOS (R09.1)"], subcodes: [
+    { code: "J94.0", title: "Chylous effusion (Chylothorax)" },
+    { code: "J94.1", title: "Fibrothorax" },
+    { code: "J94.2", title: "Haemothorax (Haemopneumothorax)", excludes: ["traumatic haemothorax (S27.1)"] },
+    { code: "J94.8", title: "Other specified pleural conditions (Hydrothorax)" },
+    { code: "J94.9", title: "Pleural condition, unspecified" }
+  ]},
+
+  { code: "J95", chapter: "Ch10", block: "J95-J99 Other diseases of the respiratory system", title: "Postprocedural respiratory disorders, not elsewhere classified", excludes: ["emphysema (subcutaneous) resulting from a procedure (T81.8); hypostatic pneumonia (J18.2); pulmonary embolism following: abortion, ectopic or molar pregnancy (O00-O07, O08.2), pregnancy, childbirth and the puerperium (O88.2)"], subcodes: [
+    { code: "J95.0", title: "Malfunctioning of tracheostomy" },
+    { code: "J95.1", title: "Acute pulmonary insufficiency following thoracic surgery" },
+    { code: "J95.2", title: "Acute pulmonary insufficiency following nonthoracic surgery" },
+    { code: "J95.3", title: "Chronic pulmonary insufficiency following surgery" },
+    { code: "J95.4", title: "Mendelson syndrome (Chemical pneumonitis due to anaesthesia)" },
+    { code: "J95.5", title: "Postprocedural subglottic stenosis" },
+    { code: "J95.8", title: "Other postprocedural respiratory disorders" },
+    { code: "J95.9", title: "Postprocedural respiratory disorder, unspecified" }
+  ]},
+  { code: "J96", chapter: "Ch10", block: "J95-J99 Other diseases of the respiratory system", title: "Respiratory failure, not elsewhere classified", excludes: ["cardiorespiratory failure (R09.2); postprocedural respiratory insufficiency (J95.1-J95.3); respiratory arrest (R09.2); respiratory distress: adult (J80), of newborn (P22.-)"], subcodes: [
+    { code: "J96.0", title: "Acute respiratory failure" },
+    { code: "J96.1", title: "Chronic respiratory failure" },
+    { code: "J96.9", title: "Respiratory failure, unspecified" }
+  ]},
+  { code: "J98", chapter: "Ch10", block: "J95-J99 Other diseases of the respiratory system", title: "Other respiratory disorders", excludes: ["apnoea: NOS (R06.8), sleep (G47.3), of newborn (P28.4); respiratory arrest (R09.2)"], subcodes: [
+    { code: "J98.0", title: "Diseases of bronchus, not elsewhere classified (Broncholithiasis; Calcification, stenosis, ulcer of bronchus; Tracheobronchial dyskinesia)" },
+    { code: "J98.1", title: "Pulmonary collapse (Atelectasis; Collapse of lung)", excludes: ["atelectasis (neonatal) (P28.0-P28.1); tuberculous atelectasis (current disease) (A15.-)"] },
+    { code: "J98.2", title: "Interstitial emphysema (Mediastinal emphysema)", excludes: ["emphysema: fetus or newborn (P25.0), surgical (subcutaneous) (T81.8), traumatic subcutaneous (T79.7)"] },
+    { code: "J98.3", title: "Compensatory emphysema" },
+    { code: "J98.4", title: "Other disorders of lung (Calcification of lung; Cystic lung disease (acquired); Lung disease NOS; Pathology of lung NOS; Pulmolithiasis)" },
+    { code: "J98.5", title: "Diseases of mediastinum, not elsewhere classified (Fibrosis of mediastinum; Hernia of mediastinum; Mediastinitis NOS; Retraction of mediastinum)", excludes: ["abscess of mediastinum (J85.3)"] },
+    { code: "J98.6", title: "Disorders of diaphragm (Diaphragmatitis; Paralysis of diaphragm; Relaxation of diaphragm)", excludes: ["congenital malformation of diaphragm (Q79.0-Q79.1); diaphragmatic hernia (K44.-), congenital (Q79.0)"] },
+    { code: "J98.8", title: "Other specified respiratory disorders" },
+    { code: "J98.9", title: "Respiratory disorder, unspecified (Respiratory disease (chronic) NOS)" }
+  ]},
+  { code: "J99*", chapter: "Ch10", block: "J95-J99 Other diseases of the respiratory system", title: "Respiratory disorders in diseases classified elsewhere", subcodes: [
+    { code: "J99.0*", title: "Rheumatoid lung disease (M05.1†)" },
+    { code: "J99.1*", title: "Respiratory disorders in other diffuse connective tissue disorders (Respiratory disorders in: dermatomyositis (M33.0-M33.1†), polymyositis (M33.2†), Sjögren syndrome (M35.0†), systemic lupus erythematosus (M32.1†), systemic sclerosis (M34.8†))" },
+    { code: "J99.8*", title: "Respiratory disorders in other diseases classified elsewhere (Respiratory disorders in: amoebiasis (A06.5†), ankylosing spondylitis (M45†), cryoglobulinaemia (D89.1†), sarcoidosis (D86.8†), sporotrichosis (B42.8†), syphilis (A52.7†))" }
+  ]},
       { code: "K21", chapter: "Ch11", block: "K20–K31 Diseases of oesophagus, stomach and duodenum", title: "Gastro-oesophageal reflux disease", subcodes: [{ code: "K21.9", title: "Gastro-oesophageal reflux disease without oesophagitis" }] },
       { code: "K29", chapter: "Ch11", block: "K20–K31 Diseases of oesophagus, stomach and duodenum", title: "Gastritis and duodenitis", subcodes: [{ code: "K29.7", title: "Gastritis, unspecified" }] },
       { code: "K35", chapter: "Ch11", block: "K35–K38 Diseases of appendix", title: "Acute appendicitis", subcodes: [{ code: "K35.8", title: "Acute appendicitis, other and unspecified" }] },
