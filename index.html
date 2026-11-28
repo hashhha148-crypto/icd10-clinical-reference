@@ -9787,9 +9787,577 @@
     { code: "N99.8", title: "Other postprocedural disorders of genitourinary system" },
     { code: "N99.9", title: "Postprocedural disorder of genitourinary system, unspecified" }
   ]},
-      { code: "O80", chapter: "Ch15", block: "O80–O84 Delivery", title: "Single spontaneous delivery", subcodes: [{ code: "O80.9", title: "Single spontaneous delivery, unspecified" }] },
-      { code: "O82", chapter: "Ch15", block: "O80–O84 Delivery", title: "Single delivery by caesarean section", subcodes: [{ code: "O82.9", title: "Delivery by caesarean section, unspecified" }] },
+     { code: "O00", chapter: "Ch15", block: "O00-O08 Pregnancy with abortive outcome", title: "Ectopic pregnancy", subcodes: [
+    { code: "O00.0", title: "Abdominal pregnancy" },
+    { code: "O00.1", title: "Tubal pregnancy (Fallopian tube pregnancy; Rupture of tubal pregnancy; Tubal abortion)" },
+    { code: "O00.2", title: "Ovarian pregnancy" },
+    { code: "O00.8", title: "Other ectopic pregnancy (Cervical, cornual, intraligamentous, mural pregnancy)" },
+    { code: "O00.9", title: "Ectopic pregnancy, unspecified" }
+  ]},
+  { code: "O01", chapter: "Ch15", block: "O00-O08 Pregnancy with abortive outcome", title: "Hydatidiform mole", excludes: ["malignant hydatidiform mole (D39.2)"], subcodes: [
+    { code: "O01.0", title: "Classical hydatidiform mole (Complete hydatidiform mole)" },
+    { code: "O01.1", title: "Incomplete and partial hydatidiform mole" },
+    { code: "O01.9", title: "Hydatidiform mole, unspecified (Trophoblastic disease NOS; Vesicular mole NOS)" }
+  ]},
+  { code: "O02", chapter: "Ch15", block: "O00-O08 Pregnancy with abortive outcome", title: "Other abnormal products of conception", excludes: ["missed abortion (O02.1)"], subcodes: [
+    { code: "O02.0", title: "Blighted ovum and nonhydatidiform mole (Mole: carneous, fleshy, intrauterine NOS, stone)" },
+    { code: "O02.1", title: "Missed abortion (Early fetal death with retention of dead fetus)" },
+    { code: "O02.8", title: "Other specified abnormal products of conception" },
+    { code: "O02.9", title: "Abnormal product of conception, unspecified" }
+  ]},
+  { code: "O03", chapter: "Ch15", block: "O00-O08 Pregnancy with abortive outcome", title: "Spontaneous abortion", subcodes: [
+    { code: "O03.0", title: "Spontaneous abortion: Incomplete, complicated by genital tract and pelvic infection" },
+    { code: "O03.1", title: "Spontaneous abortion: Incomplete, complicated by delayed or excessive haemorrhage" },
+    { code: "O03.2", title: "Spontaneous abortion: Incomplete, complicated by embolism" },
+    { code: "O03.3", title: "Spontaneous abortion: Incomplete, with other and unspecified complications" },
+    { code: "O03.4", title: "Spontaneous abortion: Incomplete, without complication" },
+    { code: "O03.5", title: "Spontaneous abortion: Complete or unspecified, complicated by genital tract and pelvic infection" },
+    { code: "O03.6", title: "Spontaneous abortion: Complete or unspecified, complicated by delayed or excessive haemorrhage" },
+    { code: "O03.7", title: "Spontaneous abortion: Complete or unspecified, complicated by embolism" },
+    { code: "O03.8", title: "Spontaneous abortion: Complete or unspecified, with other and unspecified complications" },
+    { code: "O03.9", title: "Spontaneous abortion: Complete or unspecified, without complication" }
+  ]},
+  { code: "O04", chapter: "Ch15", block: "O00-O08 Pregnancy with abortive outcome", title: "Medical abortion", subcodes: [
+    { code: "O04.0", title: "Medical abortion: Incomplete, complicated by genital tract and pelvic infection" },
+    { code: "O04.1", title: "Medical abortion: Incomplete, complicated by delayed or excessive haemorrhage" },
+    { code: "O04.2", title: "Medical abortion: Incomplete, complicated by embolism" },
+    { code: "O04.3", title: "Medical abortion: Incomplete, with other and unspecified complications" },
+    { code: "O04.4", title: "Medical abortion: Incomplete, without complication" },
+    { code: "O04.5", title: "Medical abortion: Complete or unspecified, complicated by genital tract and pelvic infection" },
+    { code: "O04.6", title: "Medical abortion: Complete or unspecified, complicated by delayed or excessive haemorrhage" },
+    { code: "O04.7", title: "Medical abortion: Complete or unspecified, complicated by embolism" },
+    { code: "O04.8", title: "Medical abortion: Complete or unspecified, with other and unspecified complications" },
+    { code: "O04.9", title: "Medical abortion: Complete or unspecified, without complication" }
+  ]},
+  { code: "O05", chapter: "Ch15", block: "O00-O08 Pregnancy with abortive outcome", title: "Other abortion", subcodes: [
+    { code: "O05.0", title: "Other abortion: Incomplete, complicated by genital tract and pelvic infection" },
+    { code: "O05.1", title: "Other abortion: Incomplete, complicated by delayed or excessive haemorrhage" },
+    { code: "O05.2", title: "Other abortion: Incomplete, complicated by embolism" },
+    { code: "O05.3", title: "Other abortion: Incomplete, with other and unspecified complications" },
+    { code: "O05.4", title: "Other abortion: Incomplete, without complication" },
+    { code: "O05.5", title: "Other abortion: Complete or unspecified, complicated by genital tract and pelvic infection" },
+    { code: "O05.6", title: "Other abortion: Complete or unspecified, complicated by delayed or excessive haemorrhage" },
+    { code: "O05.7", title: "Other abortion: Complete or unspecified, complicated by embolism" },
+    { code: "O05.8", title: "Other abortion: Complete or unspecified, with other and unspecified complications" },
+    { code: "O05.9", title: "Other abortion: Complete or unspecified, without complication" }
+  ]},
+  { code: "O06", chapter: "Ch15", block: "O00-O08 Pregnancy with abortive outcome", title: "Unspecified abortion", subcodes: [
+    { code: "O06.0", title: "Unspecified abortion: Incomplete, complicated by genital tract and pelvic infection" },
+    { code: "O06.1", title: "Unspecified abortion: Incomplete, complicated by delayed or excessive haemorrhage" },
+    { code: "O06.2", title: "Unspecified abortion: Incomplete, complicated by embolism" },
+    { code: "O06.3", title: "Unspecified abortion: Incomplete, with other and unspecified complications" },
+    { code: "O06.4", title: "Unspecified abortion: Incomplete, without complication" },
+    { code: "O06.5", title: "Unspecified abortion: Complete or unspecified, complicated by genital tract and pelvic infection" },
+    { code: "O06.6", title: "Unspecified abortion: Complete or unspecified, complicated by delayed or excessive haemorrhage" },
+    { code: "O06.7", title: "Unspecified abortion: Complete or unspecified, complicated by embolism" },
+    { code: "O06.8", title: "Unspecified abortion: Complete or unspecified, with other and unspecified complications" },
+    { code: "O06.9", title: "Unspecified abortion: Complete or unspecified, without complication" }
+  ]},
+  { code: "O07", chapter: "Ch15", block: "O00-O08 Pregnancy with abortive outcome", title: "Failed attempted abortion", excludes: ["incomplete abortion (O03-O06)"], subcodes: [
+    { code: "O07.0", title: "Failed medical abortion, complicated by genital tract and pelvic infection" },
+    { code: "O07.1", title: "Failed medical abortion, complicated by delayed or excessive haemorrhage" },
+    { code: "O07.2", title: "Failed medical abortion, complicated by embolism" },
+    { code: "O07.3", title: "Failed medical abortion, with other and unspecified complications" },
+    { code: "O07.4", title: "Failed medical abortion, without complication" },
+    { code: "O07.5", title: "Other and unspecified failed attempted abortion, complicated by genital tract and pelvic infection" },
+    { code: "O07.6", title: "Other and unspecified failed attempted abortion, complicated by delayed or excessive haemorrhage" },
+    { code: "O07.7", title: "Other and unspecified failed attempted abortion, complicated by embolism" },
+    { code: "O07.8", title: "Other and unspecified failed attempted abortion, with other and unspecified complications" },
+    { code: "O07.9", title: "Other and unspecified failed attempted abortion, without complication" }
+  ]},
+  { code: "O08", chapter: "Ch15", block: "O00-O08 Pregnancy with abortive outcome", title: "Complications following abortion and ectopic and molar pregnancy", subcodes: [
+    { code: "O08.0", title: "Genital tract and pelvic infection following abortion and ectopic and molar pregnancy" },
+    { code: "O08.1", title: "Delayed or excessive haemorrhage following abortion and ectopic and molar pregnancy" },
+    { code: "O08.2", title: "Embolism following abortion and ectopic and molar pregnancy" },
+    { code: "O08.3", title: "Shock following abortion and ectopic and molar pregnancy" },
+    { code: "O08.4", title: "Renal failure following abortion and ectopic and molar pregnancy" },
+    { code: "O08.5", title: "Metabolic disorders following abortion and ectopic and molar pregnancy" },
+    { code: "O08.6", title: "Damage to pelvic organs and tissues following abortion and ectopic and molar pregnancy" },
+    { code: "O08.7", title: "Other venous complications following abortion and ectopic and molar pregnancy" },
+    { code: "O08.8", title: "Other complications following abortion and ectopic and molar pregnancy" },
+    { code: "O08.9", title: "Complication following abortion and ectopic and molar pregnancy, unspecified" }
+  ]},
 
+  { code: "O10", chapter: "Ch15", block: "O10-O16 Oedema, proteinuria and hypertensive disorders in pregnancy, childbirth and the puerperium", title: "Pre-existing hypertension complicating pregnancy, childbirth and the puerperium", excludes: ["that with superimposed proteinuria (O11)"], subcodes: [
+    { code: "O10.0", title: "Pre-existing essential hypertension complicating pregnancy, childbirth and the puerperium" },
+    { code: "O10.1", title: "Pre-existing hypertensive heart disease complicating pregnancy, childbirth and the puerperium" },
+    { code: "O10.2", title: "Pre-existing hypertensive renal disease complicating pregnancy, childbirth and the puerperium" },
+    { code: "O10.3", title: "Pre-existing hypertensive heart and renal disease complicating pregnancy, childbirth and the puerperium" },
+    { code: "O10.4", title: "Pre-existing secondary hypertension complicating pregnancy, childbirth and the puerperium" },
+    { code: "O10.9", title: "Unspecified pre-existing hypertension complicating pregnancy, childbirth and the puerperium" }
+  ]},
+  { code: "O11", chapter: "Ch15", block: "O10-O16 Oedema, proteinuria and hypertensive disorders in pregnancy, childbirth and the puerperium", title: "Pre-existing hypertensive disorder with superimposed proteinuria (Conditions in O10.- complicated by increased proteinuria)" },
+  { code: "O12", chapter: "Ch15", block: "O10-O16 Oedema, proteinuria and hypertensive disorders in pregnancy, childbirth and the puerperium", title: "Gestational [pregnancy-induced] oedema and proteinuria without hypertension", subcodes: [
+    { code: "O12.0", title: "Gestational oedema" },
+    { code: "O12.1", title: "Gestational proteinuria" },
+    { code: "O12.2", title: "Gestational oedema with proteinuria" }
+  ]},
+  { code: "O13", chapter: "Ch15", block: "O10-O16 Oedema, proteinuria and hypertensive disorders in pregnancy, childbirth and the puerperium", title: "Gestational [pregnancy-induced] hypertension without significant proteinuria (Gestational hypertension NOS; Mild pre-eclampsia)" },
+  { code: "O14", chapter: "Ch15", block: "O10-O16 Oedema, proteinuria and hypertensive disorders in pregnancy, childbirth and the puerperium", title: "Gestational [pregnancy-induced] hypertension with significant proteinuria", excludes: ["superimposed pre-eclampsia (O11)"], subcodes: [
+    { code: "O14.0", title: "Moderate pre-eclampsia" },
+    { code: "O14.1", title: "Severe pre-eclampsia" },
+    { code: "O14.9", title: "Pre-eclampsia, unspecified" }
+  ]},
+  { code: "O15", chapter: "Ch15", block: "O10-O16 Oedema, proteinuria and hypertensive disorders in pregnancy, childbirth and the puerperium", title: "Eclampsia (Convulsions following conditions in O10-O14 and O16)", subcodes: [
+    { code: "O15.0", title: "Eclampsia in pregnancy" },
+    { code: "O15.1", title: "Eclampsia in labour" },
+    { code: "O15.2", title: "Eclampsia in the puerperium" },
+    { code: "O15.9", title: "Eclampsia, unspecified as to time period" }
+  ]},
+  { code: "O16", chapter: "Ch15", block: "O10-O16 Oedema, proteinuria and hypertensive disorders in pregnancy, childbirth and the puerperium", title: "Unspecified maternal hypertension" },
+
+  { code: "O20", chapter: "Ch15", block: "O20-O29 Other maternal disorders predominantly related to pregnancy", title: "Haemorrhage in early pregnancy", excludes: ["pregnancy with abortive outcome (O00-O08)"], subcodes: [
+    { code: "O20.0", title: "Threatened abortion" },
+    { code: "O20.8", title: "Other haemorrhage in early pregnancy" },
+    { code: "O20.9", title: "Haemorrhage in early pregnancy, unspecified" }
+  ]},
+  { code: "O21", chapter: "Ch15", block: "O20-O29 Other maternal disorders predominantly related to pregnancy", title: "Excessive vomiting in pregnancy", subcodes: [
+    { code: "O21.0", title: "Mild hyperemesis gravidarum" },
+    { code: "O21.1", title: "Hyperemesis gravidarum with metabolic disturbance (Dehydration; Electrolyte imbalance; Ketonuria)" },
+    { code: "O21.2", title: "Late vomiting of pregnancy (Excessive vomiting starting after 22 completed weeks of gestation)" },
+    { code: "O21.8", title: "Other vomiting complicating pregnancy (Vomiting due to diseases classifiable elsewhere)" },
+    { code: "O21.9", title: "Vomiting of pregnancy, unspecified" }
+  ]},
+  { code: "O22", chapter: "Ch15", block: "O20-O29 Other maternal disorders predominantly related to pregnancy", title: "Venous complications in pregnancy", excludes: ["obstetric embolism (O88.-); puerperal venous complications (O87.-)"], subcodes: [
+    { code: "O22.0", title: "Varicose veins of lower extremities in pregnancy" },
+    { code: "O22.1", title: "Genital varices in pregnancy (Varices of: perineum, vagina, vulva in pregnancy)" },
+    { code: "O22.2", title: "Superficial thrombophlebitis in pregnancy" },
+    { code: "O22.3", title: "Deep phlebothrombosis in pregnancy (Deep-vein thrombosis, antenatal)" },
+    { code: "O22.4", title: "Haemorrhoids in pregnancy" },
+    { code: "O22.5", title: "Cerebral venous thrombosis in pregnancy" },
+    { code: "O22.8", title: "Other venous complications in pregnancy" },
+    { code: "O22.9", title: "Venous complication in pregnancy, unspecified (Gestational: phlebitis NOS, phlebothrombosis NOS, thrombosis NOS)" }
+  ]},
+  { code: "O23", chapter: "Ch15", block: "O20-O29 Other maternal disorders predominantly related to pregnancy", title: "Infections of genitourinary tract in pregnancy", excludes: ["puerperal genitourinary tract infections (O86.-)"], subcodes: [
+    { code: "O23.0", title: "Infections of kidney in pregnancy" },
+    { code: "O23.1", title: "Infections of bladder in pregnancy" },
+    { code: "O23.2", title: "Infections of urethra in pregnancy" },
+    { code: "O23.3", title: "Infections of other parts of urinary tract in pregnancy" },
+    { code: "O23.4", title: "Unspecified infection of urinary tract in pregnancy" },
+    { code: "O23.5", title: "Infections of the genital tract in pregnancy" },
+    { code: "O23.9", title: "Other and unspecified genitourinary tract infection in pregnancy" }
+  ]},
+  { code: "O24", chapter: "Ch15", block: "O20-O29 Other maternal disorders predominantly related to pregnancy", title: "Diabetes mellitus in pregnancy", excludes: ["neonatal: diabetic embryopathy (P70.2), hypoglycaemia (P70.0), insulin resistance (P70.2)"], subcodes: [
+    { code: "O24.0", title: "Pre-existing diabetes mellitus, insulin-dependent" },
+    { code: "O24.1", title: "Pre-existing diabetes mellitus, non-insulin-dependent" },
+    { code: "O24.2", title: "Pre-existing malnutrition-related diabetes mellitus" },
+    { code: "O24.3", title: "Pre-existing diabetes mellitus, unspecified" },
+    { code: "O24.4", title: "Diabetes mellitus arising in pregnancy (Gestational diabetes mellitus)" },
+    { code: "O24.9", title: "Diabetes mellitus in pregnancy, unspecified" }
+  ]},
+  { code: "O25", chapter: "Ch15", block: "O20-O29 Other maternal disorders predominantly related to pregnancy", title: "Malnutrition in pregnancy" },
+  { code: "O26", chapter: "Ch15", block: "O20-O29 Other maternal disorders predominantly related to pregnancy", title: "Maternal care for other conditions predominantly related to pregnancy", subcodes: [
+    { code: "O26.0", title: "Excessive weight gain in pregnancy" },
+    { code: "O26.1", title: "Low weight gain in pregnancy" },
+    { code: "O26.2", title: "Pregnancy care of habitual aborter", excludes: ["with current abortion (O03-O06); habitual aborter without current pregnancy (N96)"] },
+    { code: "O26.3", title: "Retained intrauterine contraceptive device in pregnancy" },
+    { code: "O26.4", title: "Herpes gestationis" },
+    { code: "O26.5", title: "Maternal hypotension syndrome (Supine hypotensive syndrome)" },
+    { code: "O26.6", title: "Liver disorders in pregnancy, childbirth and the puerperium (Cholestasis (intrahepatic) in pregnancy; Hepatocellular damage in pregnancy; Obstetric cholestasis)" },
+    { code: "O26.7", title: "Subluxation of symphysis (pubis) in pregnancy, childbirth and the puerperium" },
+    { code: "O26.8", title: "Other specified pregnancy-related conditions (Exhaustion and fatigue complicating pregnancy; Peripheral neuritis in pregnancy; Renal disease arising during pregnancy)" },
+    { code: "O26.9", title: "Pregnancy-related condition, unspecified" }
+  ]},
+  { code: "O28", chapter: "Ch15", block: "O20-O29 Other maternal disorders predominantly related to pregnancy", title: "Abnormal findings on antenatal screening of mother", excludes: ["diagnostic screening - see Z36.-"], subcodes: [
+    { code: "O28.0", title: "Abnormal haematological finding on antenatal screening of mother" },
+    { code: "O28.1", title: "Abnormal biochemical finding on antenatal screening of mother" },
+    { code: "O28.2", title: "Abnormal cytological finding on antenatal screening of mother" },
+    { code: "O28.3", title: "Abnormal ultrasonic finding on antenatal screening of mother" },
+    { code: "O28.4", title: "Abnormal radiological finding on antenatal screening of mother" },
+    { code: "O28.5", title: "Abnormal chromosomal and genetic finding on antenatal screening of mother" },
+    { code: "O28.8", title: "Other abnormal findings on antenatal screening of mother" },
+    { code: "O28.9", title: "Abnormal finding on antenatal screening of mother, unspecified" }
+  ]},
+  { code: "O29", chapter: "Ch15", block: "O20-O29 Other maternal disorders predominantly related to pregnancy", title: "Complications of anaesthesia during pregnancy", subcodes: [
+    { code: "O29.0", title: "Pulmonary complications of anaesthesia during pregnancy" },
+    { code: "O29.1", title: "Cardiac complications of anaesthesia during pregnancy" },
+    { code: "O29.2", title: "Central nervous system complications of anaesthesia during pregnancy" },
+    { code: "O29.3", title: "Toxic reaction to local anaesthesia during pregnancy" },
+    { code: "O29.4", title: "Spinal and epidural anaesthesia-induced headache during pregnancy" },
+    { code: "O29.5", title: "Other complications of spinal and epidural anaesthesia during pregnancy" },
+    { code: "O29.6", title: "Failed or difficult intubation during pregnancy" },
+    { code: "O29.8", title: "Other complications of anaesthesia during pregnancy" },
+    { code: "O29.9", title: "Complication of anaesthesia during pregnancy, unspecified" }
+  ]},
+
+  { code: "O30", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Multiple gestation", excludes: ["complications specific to multiple gestation (O31.-)"], subcodes: [
+    { code: "O30.0", title: "Twin pregnancy" },
+    { code: "O30.1", title: "Triplet pregnancy" },
+    { code: "O30.2", title: "Quadruplet pregnancy" },
+    { code: "O30.8", title: "Other multiple gestation" },
+    { code: "O30.9", title: "Multiple gestation, unspecified" }
+  ]},
+  { code: "O31", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Complications specific to multiple gestation", excludes: ["when termination of pregnancy of one or more fetuses is performed (O30.-)"], subcodes: [
+    { code: "O31.0", title: "Papyraceous fetus" },
+    { code: "O31.1", title: "Continuing pregnancy after abortion of one fetus or more" },
+    { code: "O31.2", title: "Continuing pregnancy after intrauterine death of one fetus or more" },
+    { code: "O31.8", title: "Other complications specific to multiple gestation" }
+  ]},
+  { code: "O32", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Maternal care for known or suspected malpresentation of fetus", excludes: ["with obstructed labour (O64.-)"], subcodes: [
+    { code: "O32.0", title: "Maternal care for unstable lie" },
+    { code: "O32.1", title: "Maternal care for breech presentation" },
+    { code: "O32.2", title: "Maternal care for transverse and oblique lie" },
+    { code: "O32.3", title: "Maternal care for face, brow and chin presentation" },
+    { code: "O32.4", title: "Maternal care for high head at term" },
+    { code: "O32.5", title: "Maternal care for multiple gestation with malpresentation of one fetus or more" },
+    { code: "O32.6", title: "Maternal care for compound presentation" },
+    { code: "O32.8", title: "Maternal care for other malpresentation of fetus" },
+    { code: "O32.9", title: "Maternal care for malpresentation of fetus, unspecified" }
+  ]},
+  { code: "O33", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Maternal care for known or suspected disproportion", excludes: ["with obstructed labour (O65.-)"], subcodes: [
+    { code: "O33.0", title: "Maternal care for disproportion due to deformity of maternal pelvic bones" },
+    { code: "O33.1", title: "Maternal care for disproportion due to generally contracted pelvis" },
+    { code: "O33.2", title: "Maternal care for disproportion due to inlet contraction of pelvis" },
+    { code: "O33.3", title: "Maternal care for disproportion due to outlet contraction of pelvis" },
+    { code: "O33.4", title: "Maternal care for disproportion of mixed maternal and fetal origin" },
+    { code: "O33.5", title: "Maternal care for disproportion due to unusually large fetus" },
+    { code: "O33.6", title: "Maternal care for disproportion due to hydrocephalic fetus" },
+    { code: "O33.7", title: "Maternal care for disproportion due to other fetal deformity" },
+    { code: "O33.8", title: "Maternal care for disproportion of other origin" },
+    { code: "O33.9", title: "Maternal care for disproportion, unspecified" }
+  ]},
+  { code: "O34", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Maternal care for known or suspected abnormality of pelvic organs", excludes: ["with obstructed labour (O65.5)"], subcodes: [
+    { code: "O34.0", title: "Maternal care for congenital malformation of uterus" },
+    { code: "O34.1", title: "Maternal care for tumour of corpus uteri" },
+    { code: "O34.2", title: "Maternal care due to uterine scar from previous surgery" },
+    { code: "O34.3", title: "Maternal care for cervical incompetence" },
+    { code: "O34.4", title: "Maternal care for other abnormalities of cervix" },
+    { code: "O34.5", title: "Maternal care for other abnormalities of gravid uterus" },
+    { code: "O34.6", title: "Maternal care for abnormality of vagina" },
+    { code: "O34.7", title: "Maternal care for abnormality of vulva and perineum" },
+    { code: "O34.8", title: "Maternal care for other abnormalities of pelvic organs" },
+    { code: "O34.9", title: "Maternal care for abnormality of pelvic organ, unspecified" }
+  ]},
+  { code: "O35", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Maternal care for known or suspected fetal abnormality and damage", subcodes: [
+    { code: "O35.0", title: "Maternal care for (suspected) central nervous system malformation in fetus" },
+    { code: "O35.1", title: "Maternal care for (suspected) chromosomal abnormality in fetus" },
+    { code: "O35.2", title: "Maternal care for (suspected) hereditary disease in fetus" },
+    { code: "O35.3", title: "Maternal care for (suspected) damage to fetus from viral disease in mother" },
+    { code: "O35.4", title: "Maternal care for (suspected) damage to fetus from alcohol" },
+    { code: "O35.5", title: "Maternal care for (suspected) damage to fetus by drugs" },
+    { code: "O35.6", title: "Maternal care for (suspected) damage to fetus by radiation" },
+    { code: "O35.7", title: "Maternal care for (suspected) damage to fetus by other medical procedures" },
+    { code: "O35.8", title: "Maternal care for other (suspected) fetal abnormality and damage" },
+    { code: "O35.9", title: "Maternal care for (suspected) fetal abnormality and damage, unspecified" }
+  ]},
+  { code: "O36", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Maternal care for other known or suspected fetal problems", subcodes: [
+    { code: "O36.0", title: "Maternal care for rhesus isoimmunization" },
+    { code: "O36.1", title: "Maternal care for other isoimmunization" },
+    { code: "O36.2", title: "Maternal care for hydrops fetalis" },
+    { code: "O36.3", title: "Maternal care for signs of fetal hypoxia" },
+    { code: "O36.4", title: "Maternal care for intrauterine death" },
+    { code: "O36.5", title: "Maternal care for poor fetal growth" },
+    { code: "O36.6", title: "Maternal care for excessive fetal growth" },
+    { code: "O36.7", title: "Maternal care for viable fetus in abdominal pregnancy" },
+    { code: "O36.8", title: "Maternal care for other specified fetal problems" },
+    { code: "O36.9", title: "Maternal care for fetal problem, unspecified" }
+  ]},
+  { code: "O40", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Polyhydramnios" },
+  { code: "O41", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Other disorders of amniotic fluid and membranes", subcodes: [
+    { code: "O41.0", title: "Oligohydramnios" },
+    { code: "O41.1", title: "Infection of amniotic sac and membranes (Amnionitis; Chorioamnionitis; Membranitis; Placentitis)" },
+    { code: "O41.8", title: "Other specified disorders of amniotic fluid and membranes" },
+    { code: "O41.9", title: "Disorder of amniotic fluid and membranes, unspecified" }
+  ]},
+  { code: "O42", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Premature rupture of membranes", subcodes: [
+    { code: "O42.0", title: "Premature rupture of membranes, onset of labour within 24 hours" },
+    { code: "O42.1", title: "Premature rupture of membranes, onset of labour after 24 hours" },
+    { code: "O42.2", title: "Premature rupture of membranes, labour delayed by therapy" },
+    { code: "O42.9", title: "Premature rupture of membranes, unspecified" }
+  ]},
+  { code: "O43", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Placental disorders", excludes: ["maternal care for rhesus isoimmunization (O36.0); placenta praevia (O44.-); premature separation of placenta [abruptio placentae] (O45.-)"], subcodes: [
+    { code: "O43.0", title: "Placental transfusion syndromes" },
+    { code: "O43.1", title: "Malformation of placenta (Circumvallate placenta; Velamentous insertion of cord)" },
+    { code: "O43.2", title: "Morbidly adherent placenta (Placenta: accreta, increta, percreta)" },
+    { code: "O43.8", title: "Other placental disorders (Placental: dysfunction, infarction)" },
+    { code: "O43.9", title: "Placental disorder, unspecified" }
+  ]},
+  { code: "O44", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Placenta praevia", subcodes: [
+    { code: "O44.0", title: "Placenta praevia specified as without haemorrhage" },
+    { code: "O44.1", title: "Placenta praevia with haemorrhage" }
+  ]},
+  { code: "O45", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Premature separation of placenta [abruptio placentae]", subcodes: [
+    { code: "O45.0", title: "Premature separation of placenta with coagulation defect" },
+    { code: "O45.8", title: "Other premature separation of placenta" },
+    { code: "O45.9", title: "Premature separation of placenta, unspecified" }
+  ]},
+  { code: "O46", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Antepartum haemorrhage, not elsewhere classified", excludes: ["haemorrhage in early pregnancy (O20.-); placenta praevia (O44.-); premature separation of placenta [abruptio placentae] (O45.-)"], subcodes: [
+    { code: "O46.0", title: "Antepartum haemorrhage with coagulation defect" },
+    { code: "O46.8", title: "Other antepartum haemorrhage" },
+    { code: "O46.9", title: "Antepartum haemorrhage, unspecified" }
+  ]},
+  { code: "O47", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "False labour", subcodes: [
+    { code: "O47.0", title: "False labour before 37 completed weeks of gestation" },
+    { code: "O47.1", title: "False labour at or after 37 completed weeks of gestation" },
+    { code: "O47.9", title: "False labour, unspecified" }
+  ]},
+  { code: "O48", chapter: "Ch15", block: "O30-O48 Maternal care related to the fetus and amniotic cavity and possible delivery problems", title: "Prolonged pregnancy (Post-term)" },
+
+  { code: "O60", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Preterm labour and delivery", subcodes: [
+    { code: "O60.0", title: "Preterm labour without delivery" },
+    { code: "O60.1", title: "Preterm spontaneous labour with preterm delivery" },
+    { code: "O60.2", title: "Preterm labour with term delivery" },
+    { code: "O60.3", title: "Preterm delivery without spontaneous labour" }
+  ]},
+  { code: "O61", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Failed induction of labour", subcodes: [
+    { code: "O61.0", title: "Failed medical induction of labour" },
+    { code: "O61.1", title: "Failed instrumental induction of labour" },
+    { code: "O61.8", title: "Other failed induction of labour" },
+    { code: "O61.9", title: "Failed induction of labour, unspecified" }
+  ]},
+  { code: "O62", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Abnormalities of forces of labour", subcodes: [
+    { code: "O62.0", title: "Primary inadequate contractions" },
+    { code: "O62.1", title: "Secondary uterine inertia" },
+    { code: "O62.2", title: "Other uterine inertia (Atony of uterus during labour)" },
+    { code: "O62.3", title: "Precipitate labour" },
+    { code: "O62.4", title: "Hypertonic, incoordinated, and prolonged uterine contractions" },
+    { code: "O62.8", title: "Other abnormalities of forces of labour" },
+    { code: "O62.9", title: "Abnormality of forces of labour, unspecified" }
+  ]},
+  { code: "O63", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Long labour", subcodes: [
+    { code: "O63.0", title: "Prolonged first stage (of labour)" },
+    { code: "O63.1", title: "Prolonged second stage (of labour)" },
+    { code: "O63.2", title: "Delayed delivery of second twin, triplet, etc." },
+    { code: "O63.9", title: "Long labour, unspecified" }
+  ]},
+  { code: "O64", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Obstructed labour due to malposition and malpresentation of fetus", subcodes: [
+    { code: "O64.0", title: "Obstructed labour due to incomplete rotation of fetal head" },
+    { code: "O64.1", title: "Obstructed labour due to breech presentation" },
+    { code: "O64.2", title: "Obstructed labour due to face presentation" },
+    { code: "O64.3", title: "Obstructed labour due to brow presentation" },
+    { code: "O64.4", title: "Obstructed labour due to shoulder presentation (Prolapsed arm)" },
+    { code: "O64.5", title: "Obstructed labour due to compound presentation" },
+    { code: "O64.8", title: "Obstructed labour due to other malposition and malpresentation" },
+    { code: "O64.9", title: "Obstructed labour due to malposition and malpresentation, unspecified" }
+  ]},
+  { code: "O65", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Obstructed labour due to other maternal and fetal abnormalities", subcodes: [
+    { code: "O65.0", title: "Obstructed labour due to deformed pelvis" },
+    { code: "O65.1", title: "Obstructed labour due to generally contracted pelvis" },
+    { code: "O65.2", title: "Obstructed labour due to pelvic inlet contraction" },
+    { code: "O65.3", title: "Obstructed labour due to pelvic outlet contraction" },
+    { code: "O65.4", title: "Obstructed labour due to fetopelvic disproportion, unspecified" },
+    { code: "O65.5", title: "Obstructed labour due to abnormality of maternal pelvic organs" },
+    { code: "O65.8", title: "Obstructed labour due to other maternal and fetal abnormalities" },
+    { code: "O65.9", title: "Obstructed labour, unspecified" }
+  ]},
+  { code: "O66", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Other obstructed labour", subcodes: [
+    { code: "O66.0", title: "Obstructed labour due to shoulder dystocia" },
+    { code: "O66.1", title: "Obstructed labour due to locked twins" },
+    { code: "O66.2", title: "Obstructed labour due to unusually large fetus" },
+    { code: "O66.3", title: "Obstructed labour due to other fetal abnormalities" },
+    { code: "O66.4", title: "Failed trial of labour, unspecified" },
+    { code: "O66.5", title: "Attempted application of vacuum extractor and forceps" },
+    { code: "O66.8", title: "Other specified obstructed labour" },
+    { code: "O66.9", title: "Obstructed labour, unspecified" }
+  ]},
+  { code: "O67", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Labour and delivery complicated by intrapartum haemorrhage, not elsewhere classified", excludes: ["antepartum haemorrhage NEC (O46.-); placenta praevia (O44.-); premature separation of placenta [abruptio placentae] (O45.-)"], subcodes: [
+    { code: "O67.0", title: "Intrapartum haemorrhage with coagulation defect" },
+    { code: "O67.8", title: "Other intrapartum haemorrhage" },
+    { code: "O67.9", title: "Intrapartum haemorrhage, unspecified" }
+  ]},
+  { code: "O68", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Labour and delivery complicated by fetal stress [distress]", subcodes: [
+    { code: "O68.0", title: "Labour and delivery complicated by fetal heart rate anomaly" },
+    { code: "O68.1", title: "Labour and delivery complicated by meconium in amniotic fluid" },
+    { code: "O68.2", title: "Labour and delivery complicated by fetal heart rate anomaly with meconium in amniotic fluid" },
+    { code: "O68.3", title: "Labour and delivery complicated by biochemical evidence of fetal stress" },
+    { code: "O68.8", title: "Labour and delivery complicated by other evidence of fetal stress" },
+    { code: "O68.9", title: "Labour and delivery complicated by fetal stress, unspecified" }
+  ]},
+  { code: "O69", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Labour and delivery complicated by umbilical cord complications", subcodes: [
+    { code: "O69.0", title: "Labour and delivery complicated by prolapse of cord" },
+    { code: "O69.1", title: "Labour and delivery complicated by cord around neck, with compression" },
+    { code: "O69.2", title: "Labour and delivery complicated by other cord entanglement" },
+    { code: "O69.3", title: "Labour and delivery complicated by short cord" },
+    { code: "O69.4", title: "Labour and delivery complicated by vasa praevia" },
+    { code: "O69.5", title: "Labour and delivery complicated by vascular lesion of cord" },
+    { code: "O69.8", title: "Labour and delivery complicated by other cord complications" },
+    { code: "O69.9", title: "Labour and delivery complicated by cord complication, unspecified" }
+  ]},
+  { code: "O70", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Perineal laceration during delivery", excludes: ["paraurethral laceration (O71.8)"], subcodes: [
+    { code: "O70.0", title: "First degree perineal laceration during delivery" },
+    { code: "O70.1", title: "Second degree perineal laceration during delivery" },
+    { code: "O70.2", title: "Third degree perineal laceration during delivery" },
+    { code: "O70.3", title: "Fourth degree perineal laceration during delivery" },
+    { code: "O70.9", title: "Perineal laceration during delivery, unspecified" }
+  ]},
+  { code: "O71", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Other obstetric trauma", subcodes: [
+    { code: "O71.0", title: "Rupture of uterus before onset of labour" },
+    { code: "O71.1", title: "Rupture of uterus during labour" },
+    { code: "O71.2", title: "Inversion of uterus, postpartal" },
+    { code: "O71.3", title: "Laceration of cervix uteri" },
+    { code: "O71.4", title: "High vaginal laceration alone" },
+    { code: "O71.5", title: "Other injury to pelvic organs" },
+    { code: "O71.6", title: "Obstetric damage to pelvic joints and ligaments" },
+    { code: "O71.7", title: "Pelvic haematoma" },
+    { code: "O71.8", title: "Other specified obstetric trauma" },
+    { code: "O71.9", title: "Obstetric trauma, unspecified" }
+  ]},
+  { code: "O72", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Postpartum haemorrhage", subcodes: [
+    { code: "O72.0", title: "Third-stage haemorrhage (Haemorrhage associated with retained, trapped or adherent placenta)" },
+    { code: "O72.1", title: "Other immediate postpartum haemorrhage" },
+    { code: "O72.2", title: "Delayed and secondary postpartum haemorrhage" },
+    { code: "O72.3", title: "Postpartum coagulation defects" }
+  ]},
+  { code: "O73", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Retained placenta and membranes, without haemorrhage", excludes: ["with haemorrhage (O72.0)"], subcodes: [
+    { code: "O73.0", title: "Retained placenta without haemorrhage" },
+    { code: "O73.1", title: "Retained portions of placenta and membranes, without haemorrhage" }
+  ]},
+  { code: "O74", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Complications of anaesthesia during labour and delivery", subcodes: [
+    { code: "O74.0", title: "Aspiration pneumonitis due to anaesthesia during labour and delivery" },
+    { code: "O74.1", title: "Other pulmonary complications of anaesthesia during labour and delivery" },
+    { code: "O74.2", title: "Cardiac complications of anaesthesia during labour and delivery" },
+    { code: "O74.3", title: "Central nervous system complications of anaesthesia during labour and delivery" },
+    { code: "O74.4", title: "Toxic reaction to local anaesthesia during labour and delivery" },
+    { code: "O74.5", title: "Spinal and epidural anaesthesia-induced headache during labour and delivery" },
+    { code: "O74.6", title: "Other complications of spinal and epidural anaesthesia during labour and delivery" },
+    { code: "O74.7", title: "Failed or difficult intubation during labour and delivery" },
+    { code: "O74.8", title: "Other complications of anaesthesia during labour and delivery" },
+    { code: "O74.9", title: "Complication of anaesthesia during labour and delivery, unspecified" }
+  ]},
+  { code: "O75", chapter: "Ch15", block: "O60-O75 Complications of labour and delivery", title: "Other complications of labour and delivery, not elsewhere classified", excludes: ["puerperal infection or sepsis (O85, O86.-)"], subcodes: [
+    { code: "O75.0", title: "Maternal distress during labour and delivery" },
+    { code: "O75.1", title: "Shock during or following labour and delivery" },
+    { code: "O75.2", title: "Pyrexia during labour, not elsewhere classified" },
+    { code: "O75.3", title: "Other infection during labour" },
+    { code: "O75.4", title: "Other complications of obstetric surgery and procedures (Cardiac arrest or failure following cesarean section or other obstetric surgery or procedures)" },
+    { code: "O75.5", title: "Delayed delivery after artificial rupture of membranes" },
+    { code: "O75.6", title: "Delayed delivery after spontaneous or unspecified rupture of membranes" },
+    { code: "O75.7", title: "Vaginal delivery following previous caesarean section" },
+    { code: "O75.8", title: "Other specified complications of labour and delivery" },
+    { code: "O75.9", title: "Complication of labour and delivery, unspecified" }
+  ]},
+
+  { code: "O80", chapter: "Ch15", block: "O80-O84 Delivery", title: "Single spontaneous delivery", subcodes: [
+    { code: "O80.0", title: "Spontaneous vertex delivery" },
+    { code: "O80.1", title: "Spontaneous breech delivery" },
+    { code: "O80.8", title: "Other single spontaneous delivery" },
+    { code: "O80.9", title: "Single spontaneous delivery, unspecified" }
+  ]},
+  { code: "O81", chapter: "Ch15", block: "O80-O84 Delivery", title: "Single delivery by forceps and vacuum extractor", subcodes: [
+    { code: "O81.0", title: "Low forceps delivery" },
+    { code: "O81.1", title: "Mid forceps delivery" },
+    { code: "O81.2", title: "Other and unspecified forceps delivery" },
+    { code: "O81.3", title: "Other and unspecified forceps delivery" },
+    { code: "O81.4", title: "Vacuum extractor delivery" },
+    { code: "O81.5", title: "Delivery by combination of forceps and vacuum extractor" }
+  ]},
+  { code: "O82", chapter: "Ch15", block: "O80-O84 Delivery", title: "Single delivery by caesarean section", subcodes: [
+    { code: "O82.0", title: "Delivery by elective caesarean section" },
+    { code: "O82.1", title: "Delivery by emergency caesarean section" },
+    { code: "O82.2", title: "Delivery by caesarean hysterectomy" },
+    { code: "O82.8", title: "Other single delivery by caesarean section" },
+    { code: "O82.9", title: "Delivery by caesarean section, unspecified" }
+  ]},
+  { code: "O83", chapter: "Ch15", block: "O80-O84 Delivery", title: "Other assisted single delivery", subcodes: [
+    { code: "O83.0", title: "Breech extraction" },
+    { code: "O83.1", title: "Other assisted breech delivery" },
+    { code: "O83.2", title: "Other manipulation-assisted delivery" },
+    { code: "O83.3", title: "Delivery of viable fetus in abdominal pregnancy" },
+    { code: "O83.4", title: "Destructive operation for delivery" },
+    { code: "O83.8", title: "Other specified assisted single delivery" },
+    { code: "O83.9", title: "Assisted single delivery, unspecified" }
+  ]},
+  { code: "O84", chapter: "Ch15", block: "O80-O84 Delivery", title: "Multiple delivery", subcodes: [
+    { code: "O84.0", title: "Multiple delivery, all spontaneous" },
+    { code: "O84.1", title: "Multiple delivery, all by forceps and vacuum extractor" },
+    { code: "O84.2", title: "Multiple delivery, all by caesarean section" },
+    { code: "O84.8", title: "Other multiple delivery" },
+    { code: "O84.9", title: "Multiple delivery, unspecified" }
+  ]},
+
+  { code: "O85", chapter: "Ch15", block: "O85-O92 Complications predominantly related to the puerperium", title: "Puerperal sepsis (Puerperal: endometritis, fever, peritonitis, sepsis)" },
+  { code: "O86", chapter: "Ch15", block: "O85-O92 Complications predominantly related to the puerperium", title: "Other puerperal infections", subcodes: [
+    { code: "O86.0", title: "Infection of obstetric surgical wound" },
+    { code: "O86.1", title: "Other infection of genital tract following delivery" },
+    { code: "O86.2", title: "Urinary tract infection following delivery" },
+    { code: "O86.3", title: "Other genitourinary tract infections following delivery" },
+    { code: "O86.4", title: "Pyrexia of unknown origin following delivery" },
+    { code: "O86.8", title: "Other specified puerperal infections" }
+  ]},
+  { code: "O87", chapter: "Ch15", block: "O85-O92 Complications predominantly related to the puerperium", title: "Venous complications in the puerperium", excludes: ["obstetric embolism (O88.-); venous complications during pregnancy (O22.-)"], subcodes: [
+    { code: "O87.0", title: "Superficial thrombophlebitis in the puerperium" },
+    { code: "O87.1", title: "Deep phlebothrombosis in the puerperium (Deep-vein thrombosis, postpartum; Pelvic thrombophlebitis, postpartum)" },
+    { code: "O87.2", title: "Haemorrhoids in the puerperium" },
+    { code: "O87.3", title: "Cerebral venous thrombosis in the puerperium" },
+    { code: "O87.8", title: "Other venous complications in the puerperium" },
+    { code: "O87.9", title: "Venous complication in the puerperium, unspecified (Puerperal: phlebitis NOS, phlebothrombosis NOS, thrombosis NOS)" }
+  ]},
+  { code: "O88", chapter: "Ch15", block: "O85-O92 Complications predominantly related to the puerperium", title: "Obstetric embolism", excludes: ["embolism complicating abortion or ectopic or molar pregnancy (O00-O07, O08.2)"], subcodes: [
+    { code: "O88.0", title: "Obstetric air embolism" },
+    { code: "O88.1", title: "Amniotic fluid embolism" },
+    { code: "O88.2", title: "Obstetric blood-clot embolism" },
+    { code: "O88.3", title: "Obstetric pyaemic and septic embolism" },
+    { code: "O88.8", title: "Other obstetric embolism" }
+  ]},
+  { code: "O89", chapter: "Ch15", block: "O85-O92 Complications predominantly related to the puerperium", title: "Complications of anaesthesia during the puerperium", subcodes: [
+    { code: "O89.0", title: "Pulmonary complications of anaesthesia during the puerperium" },
+    { code: "O89.1", title: "Cardiac complications of anaesthesia during the puerperium" },
+    { code: "O89.2", title: "Central nervous system complications of anaesthesia during the puerperium" },
+    { code: "O89.3", title: "Toxic reaction to local anaesthesia during the puerperium" },
+    { code: "O89.4", title: "Spinal and epidural anaesthesia-induced headache during the puerperium" },
+    { code: "O89.5", title: "Other complications of spinal and epidural anaesthesia during the puerperium" },
+    { code: "O89.6", title: "Failed or difficult intubation during the puerperium" },
+    { code: "O89.8", title: "Other complications of anaesthesia during the puerperium" },
+    { code: "O89.9", title: "Complication of anaesthesia during the puerperium, unspecified" }
+  ]},
+  { code: "O90", chapter: "Ch15", block: "O85-O92 Complications predominantly related to the puerperium", title: "Complications of the puerperium, not elsewhere classified", subcodes: [
+    { code: "O90.0", title: "Disruption of caesarean section wound" },
+    { code: "O90.1", title: "Disruption of perineal obstetric wound" },
+    { code: "O90.2", title: "Haematoma of obstetric wound" },
+    { code: "O90.3", title: "Cardiomyopathy in the puerperium" },
+    { code: "O90.4", title: "Postpartum acute renal failure" },
+    { code: "O90.5", title: "Postpartum thyroiditis" },
+    { code: "O90.8", title: "Other complications of the puerperium, not elsewhere classified (Placental polyp)" },
+    { code: "O90.9", title: "Complication of the puerperium, unspecified" }
+  ]},
+  { code: "O91", chapter: "Ch15", block: "O85-O92 Complications predominantly related to the puerperium", title: "Infections of breast associated with childbirth", subcodes: [
+    { code: "O91.0", title: "Infection of nipple associated with childbirth" },
+    { code: "O91.1", title: "Abscess of breast associated with childbirth" },
+    { code: "O91.2", title: "Nonpurulent mastitis associated with childbirth" }
+  ]},
+  { code: "O92", chapter: "Ch15", block: "O85-O92 Complications predominantly related to the puerperium", title: "Other disorders of breast and lactation associated with childbirth", subcodes: [
+    { code: "O92.0", title: "Retracted nipple associated with childbirth" },
+    { code: "O92.1", title: "Cracked nipple associated with childbirth" },
+    { code: "O92.2", title: "Other and unspecified disorders of breast associated with childbirth" },
+    { code: "O92.3", title: "Agalactia" },
+    { code: "O92.4", title: "Hypogalactia" },
+    { code: "O92.5", title: "Suppressed lactation" },
+    { code: "O92.6", title: "Galactorrhoea" },
+    { code: "O92.7", title: "Other and unspecified disorders of lactation" }
+  ]},
+
+  { code: "O94", chapter: "Ch15", block: "O94-O99 Other obstetric conditions, not elsewhere classified", title: "Sequelae of complication of pregnancy, childbirth and the puerperium", subcodes: [
+    { code: "O94", title: "Sequelae of complication of pregnancy, childbirth and the puerperium" }
+  ]},
+  { code: "O95", chapter: "Ch15", block: "O94-O99 Other obstetric conditions, not elsewhere classified", title: "Obstetric death of unspecified cause" },
+  { code: "O96", chapter: "Ch15", block: "O94-O99 Other obstetric conditions, not elsewhere classified", title: "Death from any obstetric cause occurring more than 42 days but less than one year after delivery", subcodes: [
+    { code: "O96.0", title: "Death from direct obstetric cause occurring more than 42 days but less than one year after delivery" },
+    { code: "O96.1", title: "Death from indirect obstetric cause occurring more than 42 days but less than one year after delivery" },
+    { code: "O96.9", title: "Death from unspecified obstetric cause occurring more than 42 days but less than one year after delivery" }
+  ]},
+  { code: "O97", chapter: "Ch15", block: "O94-O99 Other obstetric conditions, not elsewhere classified", title: "Death from sequelae of direct obstetric causes" },
+  { code: "O98", chapter: "Ch15", block: "O94-O99 Other obstetric conditions, not elsewhere classified", title: "Maternal infectious and parasitic diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium", excludes: ["when the reason for maternal care is that the condition is known or suspected to have affected the fetus (O35.3); puerperal: infection (O86.-), sepsis (O85)"], subcodes: [
+    { code: "O98.0", title: "Tuberculosis complicating pregnancy, childbirth and the puerperium" },
+    { code: "O98.1", title: "Syphilis complicating pregnancy, childbirth and the puerperium" },
+    { code: "O98.2", title: "Gonorrhoea complicating pregnancy, childbirth and the puerperium" },
+    { code: "O98.3", title: "Other infections with a predominantly sexual mode of transmission complicating pregnancy, childbirth and the puerperium" },
+    { code: "O98.4", title: "Viral hepatitis complicating pregnancy, childbirth and the puerperium" },
+    { code: "O98.5", title: "Other viral diseases complicating pregnancy, childbirth and the puerperium" },
+    { code: "O98.6", title: "Protozoal diseases complicating pregnancy, childbirth and the puerperium" },
+    { code: "O98.8", title: "Other maternal infectious and parasitic diseases complicating pregnancy, childbirth and the puerperium" },
+    { code: "O98.9", title: "Unspecified maternal infectious or parasitic disease complicating pregnancy, childbirth and the puerperium" }
+  ]},
+  { code: "O99", chapter: "Ch15", block: "O94-O99 Other obstetric conditions, not elsewhere classified", title: "Other maternal diseases classifiable elsewhere but complicating pregnancy, childbirth and the puerperium", excludes: ["when the reason for maternal care is that the condition is known or suspected to have affected the fetus (O35-O36)"], subcodes: [
+    { code: "O99.0", title: "Anaemia complicating pregnancy, childbirth and the puerperium" },
+    { code: "O99.1", title: "Other diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism complicating pregnancy, childbirth and the puerperium" },
+    { code: "O99.2", title: "Endocrine, nutritional and metabolic diseases complicating pregnancy, childbirth and the puerperium" },
+    { code: "O99.3", title: "Mental disorders and diseases of the nervous system complicating pregnancy, childbirth and the puerperium" },
+    { code: "O99.4", title: "Diseases of the circulatory system complicating pregnancy, childbirth and the puerperium" },
+    { code: "O99.5", title: "Diseases of the respiratory system complicating pregnancy, childbirth and the puerperium" },
+    { code: "O99.6", title: "Diseases of the digestive system complicating pregnancy, childbirth and the puerperium" },
+    { code: "O99.7", title: "Diseases of the skin and subcutaneous tissue complicating pregnancy, childbirth and the puerperium" },
+    { code: "O99.8", title: "Other specified diseases and conditions complicating pregnancy, childbirth and the puerperium" }
+  ]},
       { code: "P07", chapter: "Ch16", block: "P05–P08 Disorders related to length of gestation and fetal growth", title: "Disorders related to short gestation and low birth weight, not elsewhere classified", subcodes: [{ code: "P07.3", title: "Other preterm infants" }] },
       { code: "P22", chapter: "Ch16", block: "P20–P29 Respiratory and cardiovascular disorders specific to the perinatal period", title: "Respiratory distress of newborn", subcodes: [{ code: "P22.9", title: "Respiratory distress of newborn, unspecified" }] },
 
