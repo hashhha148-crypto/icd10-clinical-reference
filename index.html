@@ -11608,11 +11608,462 @@
     { code: "Q99.8", title: "Other specified chromosome abnormalities" },
     { code: "Q99.9", title: "Chromosomal abnormality, unspecified" }
   ]},
-      { code: "R05", chapter: "Ch18", block: "R00–R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Cough" },
-      { code: "R07", chapter: "Ch18", block: "R00–R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Pain in throat and chest", subcodes: [{ code: "R07.4", title: "Chest pain, unspecified" }] },
-      { code: "R10", chapter: "Ch18", block: "R10–R19 Symptoms and signs involving the digestive system and abdomen", title: "Abdominal and pelvic pain", subcodes: [{ code: "R10.4", title: "Other and unspecified abdominal pain" }] },
-      { code: "R50", chapter: "Ch18", block: "R50–R69 General symptoms and signs", title: "Fever of other and unknown origin", subcodes: [{ code: "R50.9", title: "Fever, unspecified" }] },
+     { code: "R00", chapter: "Ch18", block: "R00-R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Abnormalities of heart beat", excludes: ["abnormalities originating in the perinatal period (P29.1); specified dysrhythmias (I47-I49)"], subcodes: [
+    { code: "R00.0", title: "Tachycardia, unspecified (Rapid heart beat; Tachycardia: sinoauricular NOS, sinus NOS)" },
+    { code: "R00.1", title: "Bradycardia, unspecified (Bradycardia: sinoauricular NOS, sinus NOS, vagal; Slow heart beat)" },
+    { code: "R00.2", title: "Palpitations (Awareness of heart beat)" },
+    { code: "R00.8", title: "Other and unspecified abnormalities of heart beat" }
+  ]},
+  { code: "R01", chapter: "Ch18", block: "R00-R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Cardiac murmurs and other cardiac sounds", excludes: ["fetal heartbeat anomaly (O68.0, P20.-); originating in the perinatal period (P29.-)"], subcodes: [
+    { code: "R01.0", title: "Benign and innocent cardiac murmurs (Functional heart murmur)" },
+    { code: "R01.1", title: "Cardiac murmur, unspecified (Heart murmur NOS)" },
+    { code: "R01.2", title: "Other cardiac sounds (Precordial friction rub; Sound: cardiac, gallop)" }
+  ]},
+  { code: "R02", chapter: "Ch18", block: "R00-R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Gangrene, not elsewhere classified", excludes: ["gangrene in: atherosclerosis (I70.2), diabetes mellitus (E10-E14† with common fourth character .5), other peripheral vascular diseases (I73.-); gangrene of certain specified sites - see Alphabetical Index; gas gangrene (A48.0)" ] },
+  { code: "R03", chapter: "Ch18", block: "R00-R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Abnormal blood-pressure reading, without diagnosis", subcodes: [
+    { code: "R03.0", title: "Elevated blood-pressure reading, without diagnosis of hypertension" },
+    { code: "R03.1", title: "Nonspecific low blood-pressure reading (Hypotension NOS)", excludes: ["maternal hypotension syndrome (O26.5); shock (R57.-)" ] }
+  ]},
+  { code: "R04", chapter: "Ch18", block: "R00-R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Haemorrhage from respiratory passages", excludes: ["haemothorax (J94.2); neonatal haematemesis or melaena due to swallowed maternal blood (P78.2); pulmonary haemorrhage originating in the perinatal period (P26.-)"], subcodes: [
+    { code: "R04.0", title: "Epistaxis (Haemorrhage from nose; Nosebleed)" },
+    { code: "R04.1", title: "Haemorrhage from throat" },
+    { code: "R04.2", title: "Haemoptysis (Blood-stained sputum; Cough with haemorrhage)" },
+    { code: "R04.8", title: "Haemorrhage from other sites in respiratory passages (Pulmonary haemorrhage NOS)" },
+    { code: "R04.9", title: "Haemorrhage from respiratory passages, unspecified" }
+  ]},
+  { code: "R05", chapter: "Ch18", block: "R00-R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Cough", excludes: ["cough with haemorrhage (R04.2); psychogenic cough (F45.3)" ] },
+  { code: "R06", chapter: "Ch18", block: "R00-R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Abnormalities of breathing", excludes: ["apnoea of newborn (P28.4); respiratory: arrest (R09.2), distress of newborn (P22.-), failure of newborn (P28.5), sleep apnoea NOS (G47.3)"], subcodes: [
+    { code: "R06.0", title: "Dyspnoea (Orthopnoea; Shortness of breath)" },
+    { code: "R06.1", title: "Stridor" },
+    { code: "R06.2", title: "Wheezing" },
+    { code: "R06.3", title: "Periodic breathing (Cheyne-Stokes respiration)" },
+    { code: "R06.4", title: "Hyperventilation", excludes: ["psychogenic hyperventilation (F45.3)" ] },
+    { code: "R06.5", title: "Mouth breathing (Snoring)" },
+    { code: "R06.6", title: "Hiccough", excludes: ["psychogenic hiccough (F45.3)" ] },
+    { code: "R06.7", title: "Sneezing" },
+    { code: "R06.8", title: "Other and unspecified abnormalities of breathing (Apnoea NOS; Breath-holding spells; Choking sensation; Sighing)" }
+  ]},
+  { code: "R07", chapter: "Ch18", block: "R00-R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Pain in throat and chest", excludes: ["dysphagia (R13); epidemic myalgia (B33.0); pain in breast (N64.4)"], subcodes: [
+    { code: "R07.0", title: "Pain in throat (Sore throat)" },
+    { code: "R07.1", title: "Chest pain on breathing (Painful respiration)" },
+    { code: "R07.2", title: "Precordial pain" },
+    { code: "R07.3", title: "Other chest pain (Anterior chest-wall pain NOS)" },
+    { code: "R07.4", title: "Chest pain, unspecified" }
+  ]},
+  { code: "R09", chapter: "Ch18", block: "R00-R09 Symptoms and signs involving the circulatory and respiratory systems", title: "Other symptoms and signs involving the circulatory and respiratory systems", excludes: ["pulmonary oedema: NOS (J81), specified as chronic or due to external agents (J60-J70); respiratory: distress (syndrome) of newborn (P22.-), failure NOS (J96.-), failure of newborn (P28.5)"], subcodes: [
+    { code: "R09.0", title: "Asphyxia", excludes: ["asphyxia: intrauterine or birth (P20.-, P21.-), due to: carbon monoxide (T58), foreign body in respiratory tract (T17.-), inhalation of food or vomitus (T17.-)" ] },
+    { code: "R09.1", title: "Pleurisy (Pleuritic pain)" },
+    { code: "R09.2", title: "Respiratory arrest (Cardiorespiratory failure)" },
+    { code: "R09.3", title: "Abnormal sputum", excludes: ["blood-stained sputum (R04.2)" ] },
+    { code: "R09.8", title: "Other specified symptoms and signs involving the circulatory and respiratory systems (Bruit (arterial); Chest heaviness; Thrill; Weak pulse)" }
+  ]},
 
+  { code: "R10", chapter: "Ch18", block: "R10-R19 Symptoms and signs involving the digestive system and abdomen", title: "Abdominal and pelvic pain", excludes: ["dorsalgia (M54.-); flatulence and related conditions (R14); pain associated with female genital organs (N94.-); renal colic (N23)"], subcodes: [
+    { code: "R10.0", title: "Acute abdomen (Severe abdominal pain with abdominal rigidity)" },
+    { code: "R10.1", title: "Pain localized to upper abdomen" },
+    { code: "R10.2", title: "Pelvic and perineal pain" },
+    { code: "R10.3", title: "Pain localized to other parts of lower abdomen" },
+    { code: "R10.4", title: "Other and unspecified abdominal pain (Abdominal tenderness NOS; Colic: NOS, infantile)" }
+  ]},
+  { code: "R11", chapter: "Ch18", block: "R10-R19 Symptoms and signs involving the digestive system and abdomen", title: "Nausea and vomiting", excludes: ["haematemesis (K92.0); neonatal vomiting (P92.0); psychogenic vomiting (F50.5); vomiting: excessive in pregnancy (O21.-), following gastrointestinal surgery (K91.0)" ] },
+  { code: "R12", chapter: "Ch18", block: "R10-R19 Symptoms and signs involving the digestive system and abdomen", title: "Heartburn", excludes: ["dyspepsia (K30)" ] },
+  { code: "R13", chapter: "Ch18", block: "R10-R19 Symptoms and signs involving the digestive system and abdomen", title: "Dysphagia (Difficulty in swallowing)" },
+  { code: "R14", chapter: "Ch18", block: "R10-R19 Symptoms and signs involving the digestive system and abdomen", title: "Flatulence and related conditions (Abdominal distension (gaseous); Bloating; Eructation; Gas pain; Tympanites (abdominal)(intestinal))", excludes: ["psychogenic aerophagia (F45.3)" ] },
+  { code: "R15", chapter: "Ch18", block: "R10-R19 Symptoms and signs involving the digestive system and abdomen", title: "Faecal incontinence (Encopresis NOS)" },
+  { code: "R16", chapter: "Ch18", block: "R10-R19 Symptoms and signs involving the digestive system and abdomen", title: "Hepatomegaly and splenomegaly, not elsewhere classified", subcodes: [
+    { code: "R16.0", title: "Hepatomegaly, not elsewhere classified (Enlargement of liver NOS)" },
+    { code: "R16.1", title: "Splenomegaly, not elsewhere classified (Enlargement of spleen NOS)" },
+    { code: "R16.2", title: "Hepatomegaly with splenomegaly, not elsewhere classified (Hepatosplenomegaly NOS)" }
+  ]},
+  { code: "R17", chapter: "Ch18", block: "R10-R19 Symptoms and signs involving the digestive system and abdomen", title: "Unspecified jaundice", excludes: ["neonatal jaundice (P55-P59)" ] },
+  { code: "R18", chapter: "Ch18", block: "R10-R19 Symptoms and signs involving the digestive system and abdomen", title: "Ascites (Fluid in peritoneal cavity)" },
+  { code: "R19", chapter: "Ch18", block: "R10-R19 Symptoms and signs involving the digestive system and abdomen", title: "Other symptoms and signs involving the digestive system and abdomen", excludes: ["acute abdomen (R10.0); neonatal: haematemesis or melaena (P54.0-P54.1, P78.2)"], subcodes: [
+    { code: "R19.0", title: "Intra-abdominal and pelvic swelling, mass and lump", excludes: ["abdominal distension (R14); ascites (R18); hepatomegaly and splenomegaly (R16.-)" ] },
+    { code: "R19.1", title: "Abnormal bowel sounds (Absent bowel sounds; Hyperperistalsis)" },
+    { code: "R19.2", title: "Visible peristalsis" },
+    { code: "R19.3", title: "Rigidity of abdomen", excludes: ["with severe abdominal pain (R10.0)" ] },
+    { code: "R19.4", title: "Change in bowel habit", excludes: ["constipation (K59.0); diarrhoea NOS (A09.9)" ] },
+    { code: "R19.5", title: "Other faecal abnormalities (Abnormal stool colour; Bulky stools; Melena / Melaena NOS; Mucus in stools; Occult blood in stools)", excludes: ["melena of newborn (P54.1)" ] },
+    { code: "R19.6", title: "Halitosis" },
+    { code: "R19.8", title: "Other specified symptoms and signs involving the digestive system and abdomen" }
+  ]},
+
+  { code: "R20", chapter: "Ch18", block: "R20-R23 Symptoms and signs involving the skin and subcutaneous tissue", title: "Disturbances of skin sensation", excludes: ["dissociative anaesthesia and sensory loss (F44.6); hypoaesthesia or paraesthesia due to peripheral nerve disorder - see Alphabetical Index; psychogenic disturbances (F45.8)"], subcodes: [
+    { code: "R20.0", title: "Anaesthesia of skin" },
+    { code: "R20.1", title: "Hypoaesthesia of skin" },
+    { code: "R20.2", title: "Paraesthesia of skin (Formication; Pins and needles; Tingling skin)" },
+    { code: "R20.3", title: "Hyperaesthesia" },
+    { code: "R20.8", title: "Other and unspecified disturbances of skin sensation" }
+  ]},
+  { code: "R21", chapter: "Ch18", block: "R20-R23 Symptoms and signs involving the skin and subcutaneous tissue", title: "Rash and other nonspecific skin eruption" },
+  { code: "R22", chapter: "Ch18", block: "R20-R23 Symptoms and signs involving the skin and subcutaneous tissue", title: "Localized swelling, mass and lump of skin and subcutaneous tissue", excludes: ["abnormal finding on antenatal screening of mother (O28.-); enlarged lymph nodes (R59.-); hydrops fetalis (P83.2); localized swelling, mass and lump: breast (N63), intra-abdominal or pelvic (R19.0); oedema (R60.-)"], subcodes: [
+    { code: "R22.0", title: "Localized swelling, mass and lump, head" },
+    { code: "R22.1", title: "Localized swelling, mass and lump, neck" },
+    { code: "R22.2", title: "Localized swelling, mass and lump, trunk" },
+    { code: "R22.3", title: "Localized swelling, mass and lump, upper limb" },
+    { code: "R22.4", title: "Localized swelling, mass and lump, lower limb" },
+    { code: "R22.7", title: "Localized swelling, mass and lump, multiple sites" },
+    { code: "R22.9", title: "Localized swelling, mass and lump, unspecified" }
+  ]},
+  { code: "R23", chapter: "Ch18", block: "R20-R23 Symptoms and signs involving the skin and subcutaneous tissue", title: "Other skin changes", subcodes: [
+    { code: "R23.0", title: "Cyanosis", excludes: ["cyanotic attacks of newborn (P28.2)" ] },
+    { code: "R23.1", title: "Pallor" },
+    { code: "R23.2", title: "Flushing (Excessive blushing)" },
+    { code: "R23.3", title: "Spontaneous ecchymoses (Petechiae)", excludes: ["ecchymoses of fetus or newborn (P54.5); purpura (D69.-)" ] },
+    { code: "R23.4", title: "Changes in skin texture (Desquamation; Induration of skin; Parchment skin; Peeling of skin; Roughness of skin)", excludes: ["epidermal thickening NOS (L85.9)" ] },
+    { code: "R23.8", title: "Other and unspecified skin changes" }
+  ]},
+
+  { code: "R25", chapter: "Ch18", block: "R25-R29 Symptoms and signs involving the nervous and musculoskeletal systems", title: "Abnormal involuntary movements", excludes: ["specified movement disorders (G20-G26); specific tic disorders (F95.-); stereotyped movement disorders (F98.4)"], subcodes: [
+    { code: "R25.0", title: "Abnormal head movements" },
+    { code: "R25.1", title: "Tremor, unspecified", excludes: ["chorea NOS (G25.5); essential tremor (G25.0); myoclonus (G25.3)" ] },
+    { code: "R25.2", title: "Cramp and spasm", excludes: ["carpopedal spasm (R29.0); infantile spasms (G40.4); intestinal colic (R10.4)" ] },
+    { code: "R25.3", title: "Fasciculation (Twitching NOS)" },
+    { code: "R25.8", title: "Other and unspecified abnormal involuntary movements" }
+  ]},
+  { code: "R26", chapter: "Ch18", block: "R25-R29 Symptoms and signs involving the nervous and musculoskeletal systems", title: "Abnormalities of gait and mobility", excludes: ["ataxia: NOS (R27.0), hereditary (G11.-), locomotor (syphilitic) (A52.1); immobility syndrome (M62.3)"], subcodes: [
+    { code: "R26.0", title: "Ataxic gait (Staggering gait)" },
+    { code: "R26.1", title: "Paralytic gait (Spastic gait)" },
+    { code: "R26.2", title: "Difficulty in walking, not elsewhere classified" },
+    { code: "R26.3", title: "Immobility (Bedridden; Chairbound)" },
+    { code: "R26.8", title: "Other and unspecified abnormalities of gait and mobility" }
+  ]},
+  { code: "R27", chapter: "Ch18", block: "R25-R29 Symptoms and signs involving the nervous and musculoskeletal systems", title: "Other lack of coordination", excludes: ["ataxic gait (R26.0); hereditary ataxia (G11.-)"], subcodes: [
+    { code: "R27.0", title: "Ataxia, unspecified" },
+    { code: "R27.8", title: "Other and unspecified lack of coordination" }
+  ]},
+  { code: "R29", chapter: "Ch18", block: "R25-R29 Symptoms and signs involving the nervous and musculoskeletal systems", title: "Other symptoms and signs involving the nervous and musculoskeletal systems", subcodes: [
+    { code: "R29.0", title: "Tetany (Carpopedal spasm)", excludes: ["neonatal tetany (P71.3); tetany: hysterical (F44.5), parathyroid (E20.-)" ] },
+    { code: "R29.1", title: "Meningismus" },
+    { code: "R29.2", title: "Abnormal reflex" },
+    { code: "R29.3", title: "Abnormal posture" },
+    { code: "R29.4", title: "Clicking hip", excludes: ["congenital deformities of hip (Q65.-)" ] },
+    { code: "R29.8", title: "Other and unspecified symptoms and signs involving the nervous and musculoskeletal systems" }
+  ]},
+
+  { code: "R30", chapter: "Ch18", block: "R30-R39 Symptoms and signs involving the urinary system", title: "Pain associated with micturition", subcodes: [
+    { code: "R30.0", title: "Dysuria (Painful micturition)" },
+    { code: "R30.1", title: "Vesical tenesmus" },
+    { code: "R30.9", title: "Painful micturition, unspecified (Strangury NOS)" }
+  ]},
+  { code: "R31", chapter: "Ch18", block: "R30-R39 Symptoms and signs involving the urinary system", title: "Unspecified haematuria", excludes: ["recurrent and persistent haematuria (N02.-)" ] },
+  { code: "R32", chapter: "Ch18", block: "R30-R39 Symptoms and signs involving the urinary system", title: "Unspecified urinary incontinence (Enuresis NOS)", excludes: ["nonorganic enuresis (F98.0); specified urinary incontinence (N39.3-N39.4)" ] },
+  { code: "R33", chapter: "Ch18", block: "R30-R39 Symptoms and signs involving the urinary system", title: "Retention of urine" },
+  { code: "R34", chapter: "Ch18", block: "R30-R39 Symptoms and signs involving the urinary system", title: "Anuria and oliguria", excludes: ["complicating: abortion or ectopic or molar pregnancy (O00-O07, O08.4), pregnancy, childbirth or the puerperium (O26.8, O90.4)" ] },
+  { code: "R35", chapter: "Ch18", block: "R30-R39 Symptoms and signs involving the urinary system", title: "Polyuria (Frequency of micturition; Nocturia)" },
+  { code: "R36", chapter: "Ch18", block: "R30-R39 Symptoms and signs involving the urinary system", title: "Urethral discharge (Penile discharge; Urethrorrhoea)" },
+  { code: "R39", chapter: "Ch18", block: "R30-R39 Symptoms and signs involving the urinary system", title: "Other symptoms and signs involving the urinary system", subcodes: [
+    { code: "R39.0", title: "Extravasation of urine" },
+    { code: "R39.1", title: "Other difficulties with micturition (Hesitancy of micturition; Poor urinary stream; Splitting of urinary stream)" },
+    { code: "R39.2", title: "Extrarenal uraemia" },
+    { code: "R39.8", title: "Other and unspecified symptoms and signs involving the urinary system (Calculus of bladder without lower urinary tract symptoms)" }
+  ]},
+
+  { code: "R40", chapter: "Ch18", block: "R40-R46 Symptoms and signs involving cognition, perception, emotional state and behaviour", title: "Somnolence, stupor and coma", excludes: ["coma: diabetic (E10-E14† with common fourth character .0), hypoglycaemic (E15, E16.0), hepatic (K72.-), neonatal (P91.5), uraemic (N19)" ], subcodes: [
+    { code: "R40.0", title: "Somnolence (Drowsiness)" },
+    { code: "R40.1", title: "Stupor (Semi-coma)" },
+    { code: "R40.2", title: "Coma, unspecified (Unconsciousness NOS)" }
+  ]},
+  { code: "R41", chapter: "Ch18", block: "R40-R46 Symptoms and signs involving cognition, perception, emotional state and behaviour", title: "Other symptoms and signs involving cognitive functions and awareness", excludes: ["dissociative [conversion] disorders (F44.-); psychogenic confusion (F44.8)"], subcodes: [
+    { code: "R41.0", title: "Disorientation, unspecified (Confusion NOS)" },
+    { code: "R41.1", title: "Anterograde amnesia" },
+    { code: "R41.2", title: "Retrograde amnesia" },
+    { code: "R41.3", title: "Other amnesia (Amnesia NOS; Memory loss NOS)" },
+    { code: "R41.8", title: "Other and unspecified symptoms and signs involving cognitive functions and awareness (Dyscalculia NOS)" }
+  ]},
+  { code: "R42", chapter: "Ch18", block: "R40-R46 Symptoms and signs involving cognition, perception, emotional state and behaviour", title: "Dizziness and giddiness (Light-headedness; Vertigo NOS)", excludes: ["vertiginous syndromes (H81.-)" ] },
+  { code: "R43", chapter: "Ch18", block: "R40-R46 Symptoms and signs involving cognition, perception, emotional state and behaviour", title: "Disturbances of smell and taste", subcodes: [
+    { code: "R43.0", title: "Anosmia" },
+    { code: "R43.1", title: "Parosmia" },
+    { code: "R43.2", title: "Parageusia" },
+    { code: "R43.8", title: "Other and unspecified disturbances of smell and taste (Mixed disturbance of smell and taste)" }
+  ]},
+  { code: "R44", chapter: "Ch18", block: "R40-R46 Symptoms and signs involving cognition, perception, emotional state and behaviour", title: "Other symptoms and signs involving general sensations and perceptions", excludes: ["disturbances of skin sensation (R20.-)"], subcodes: [
+    { code: "R44.0", title: "Auditory hallucinations" },
+    { code: "R44.1", title: "Visual hallucinations" },
+    { code: "R44.2", title: "Other hallucinations" },
+    { code: "R44.3", title: "Hallucinations, unspecified" },
+    { code: "R44.8", title: "Other and unspecified symptoms and signs involving general sensations and perceptions" }
+  ]},
+  { code: "R45", chapter: "Ch18", block: "R40-R46 Symptoms and signs involving cognition, perception, emotional state and behaviour", title: "Symptoms and signs involving emotional state", subcodes: [
+    { code: "R45.0", title: "Nervousness (Nervous tension)" },
+    { code: "R45.1", title: "Restlessness and agitation" },
+    { code: "R45.2", title: "Unhappiness (Worry NOS)" },
+    { code: "R45.3", title: "Demoralization and apathy" },
+    { code: "R45.4", title: "Irritability and anger" },
+    { code: "R45.5", title: "Hostility" },
+    { code: "R45.6", title: "Physical violence" },
+    { code: "R45.7", title: "State of emotional shock and stress, unspecified" },
+    { code: "R45.8", title: "Other symptoms and signs involving emotional state (Suicidal ideation)" }
+  ]},
+  { code: "R46", chapter: "Ch18", block: "R40-R46 Symptoms and signs involving cognition, perception, emotional state and behaviour", title: "Symptoms and signs involving appearance and behaviour", subcodes: [
+    { code: "R46.0", title: "Very low level of personal hygiene" },
+    { code: "R46.1", title: "Bizarre personal appearance" },
+    { code: "R46.2", title: "Strange and inexplicable behaviour" },
+    { code: "R46.3", title: "Overactivity" },
+    { code: "R46.4", title: "Slowness and poor responsiveness" },
+    { code: "R46.5", title: "Suspiciousness and marked evasiveness" },
+    { code: "R46.6", title: "Undue preoccupation with stressful events" },
+    { code: "R46.7", title: "Verbosity and circumstantial detail obscuring reason for contact" },
+    { code: "R46.8", title: "Other symptoms and signs involving appearance and behaviour" }
+  ]},
+
+  { code: "R47", chapter: "Ch18", block: "R47-R49 Symptoms and signs involving speech and voice", title: "Speech disturbances, not elsewhere classified", excludes: ["dyslalia (F80.0); lisp (F80.8); stammering and stuttering (F98.5)"], subcodes: [
+    { code: "R47.0", title: "Dysphasia and aphasia" },
+    { code: "R47.1", title: "Dysarthria and anarthria" },
+    { code: "R47.8", title: "Other and unspecified speech disturbances" }
+  ]},
+  { code: "R48", chapter: "Ch18", block: "R47-R49 Symptoms and signs involving speech and voice", title: "Dyslexia and other symbolic dysfunctions, not elsewhere classified", subcodes: [
+    { code: "R48.0", title: "Dyslexia and alexia" },
+    { code: "R48.1", title: "Agnosia" },
+    { code: "R48.2", title: "Apraxia" },
+    { code: "R48.8", title: "Other and unspecified symbolic dysfunctions (Acalculia)" }
+  ]},
+  { code: "R49", chapter: "Ch18", block: "R47-R49 Symptoms and signs involving speech and voice", title: "Voice disturbances", excludes: ["psychogenic voice disturbances (F44.4)"], subcodes: [
+    { code: "R49.0", title: "Dysphonia (Hoarseness)" },
+    { code: "R49.1", title: "Aphonia (Loss of voice)" },
+    { code: "R49.2", title: "Hypernasality and hyponasality" },
+    { code: "R49.8", title: "Other and unspecified voice disturbances" }
+  ]},
+
+  { code: "R50", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Fever of other and unknown origin", excludes: ["fever: of unknown origin in newborn (P81.9), puerperal (O86.4)"], subcodes: [
+    { code: "R50.2", title: "Drug-induced fever" },
+    { code: "R50.8", title: "Other specified fever (Fever with chills; Fever with rigors; Persistent fever)" },
+    { code: "R50.9", title: "Fever, unspecified (Hyperpyrexia NOS; Pyrexia NOS)" }
+  ]},
+  { code: "R51", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Headache", excludes: ["atypical facial pain (G50.1); migraine and other headache syndromes (G43-G44); trigeminal neuralgia (G50.0)" ] },
+  { code: "R52", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Pain, not elsewhere classified", excludes: ["pain: abdominal (R10.-), back (M54.9), breast (N64.4), chest (R07.1-R07.4), ear (H92.0), eye (H57.1), headache (R51), joint (M25.5), limb (M79.6), lumbar region (M54.5), pelvic and perineal (R10.2), psychogenic (F45.4), spine (M54.-), throat (R07.0), tongue (K14.6), tooth (K08.8); renal colic (N23)"], subcodes: [
+    { code: "R52.0", title: "Acute pain" },
+    { code: "R52.1", title: "Chronic intractable pain" },
+    { code: "R52.2", title: "Other chronic pain" },
+    { code: "R52.9", title: "Pain, unspecified (Generalized pain NOS)" }
+  ]},
+  { code: "R53", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Malaise and fatigue", excludes: ["chronic fatigue syndrome (G93.3); exhaustion and fatigue: due to excessive exertion (T73.3), senile (R54), in pregnancy (O26.8); combat fatigue (F43.0); neurasthenia (F48.0)" ] },
+  { code: "R54", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Senility (Old age; Senile: asthenia, debility, exhaustion)", excludes: ["senile psychosis (F03)" ] },
+  { code: "R55", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Syncope and collapse (Blackout; Fainting)", excludes: ["neurocirculatory asthenia (F45.3); orthostatic hypotension (I95.1); shock: NOS (R57.9), cardiogenic (R57.0); syncope: carotid sinus (G90.0), psychogenic (F48.8)" ] },
+  { code: "R56", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Convulsions, not elsewhere classified", excludes: ["convulsions and seizures: dissociative (F44.5), epileptic (G40.-), neonatal (P90)" ], subcodes: [
+    { code: "R56.0", title: "Febrile convulsions" },
+    { code: "R56.8", title: "Other and unspecified convulsions (Fit NOS; Seizure (convulsive) NOS)" }
+  ]},
+  { code: "R57", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Shock, not elsewhere classified", excludes: ["anaesthetic shock (T88.2); anaphylactic shock: NOS (T78.2), due to: adverse food reaction (T78.0), serum (T80.5); electric shock (T75.4); lightning shock (T75.0); obstetric shock (O75.1); postoperative shock (T81.1); shock: following abortion or ectopic or molar pregnancy (O08.3), endotoxic (A41.9), gram-negative (A41.5), septic (A41.9), surgical (T81.1), traumatic (T79.4)", ], subcodes: [
+    { code: "R57.0", title: "Cardiogenic shock" },
+    { code: "R57.1", title: "Hypovolaemic shock" },
+    { code: "R57.8", title: "Other shock (Endotoxic shock; Septic shock)" },
+    { code: "R57.9", title: "Shock, unspecified (Failure of peripheral circulation NOS)" }
+  ]},
+  { code: "R58", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Haemorrhage, not elsewhere classified (Bleeding NOS)" },
+  { code: "R59", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Enlarged lymph nodes", excludes: ["lymphadenitis: NOS (I88.9), acute (L04.-), chronic (I88.1), mesenteric (I88.0)" ], subcodes: [
+    { code: "R59.0", title: "Localized enlarged lymph nodes" },
+    { code: "R59.1", title: "Generalized enlarged lymph nodes (Lymphadenopathy NOS)" },
+    { code: "R59.9", title: "Enlarged lymph nodes, unspecified" }
+  ]},
+  { code: "R60", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Oedema, not elsewhere classified", excludes: ["ascites (R18); hydrops fetalis (P83.2); hydrothorax (J94.2); oedema due to hypertension (I10-I15); oedema: hereditary (Q82.0), in pregnancy, childbirth or the puerperium (O12.0, O12.2, O14-O15), neonatal (P83.3), nutritional (E40-E46)", ], subcodes: [
+    { code: "R60.0", title: "Localized oedema" },
+    { code: "R60.1", title: "Generalized oedema" },
+    { code: "R60.9", title: "Oedema, unspecified (Fluid retention NOS)" }
+  ]},
+  { code: "R61", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Hyperhidrosis", excludes: ["night sweats (R61.1); localized hyperhidrosis (R61.0)" ], subcodes: [
+    { code: "R61.0", title: "Localized hyperhidrosis" },
+    { code: "R61.1", title: "Generalized hyperhidrosis" },
+    { code: "R61.9", title: "Hyperhidrosis, unspecified (Excessive sweating NOS)" }
+  ]},
+  { code: "R62", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Lack of expected normal physiological development", excludes: ["delayed puberty (E30.0); specific developmental disorders of: childhood speech and language (F80.-), scholastic skills (F81.-)" ], subcodes: [
+    { code: "R62.0", title: "Delayed milestone (Late talker; Late walker)" },
+    { code: "R62.8", title: "Other lack of expected normal physiological development (Failure to thrive; Infantilism NOS; Lack of growth; Physical retardation; Short stature NOS)" },
+    { code: "R62.9", title: "Lack of expected normal physiological development, unspecified" }
+  ]},
+  { code: "R63", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Symptoms and signs concerning food and fluid intake", excludes: ["bulimia NOS (F50.2); eating disorders (F50.-); pica: adult (F50.8), infancy or childhood (F98.3); polyphagia (R63.2)" ], subcodes: [
+    { code: "R63.0", title: "Anorexia", excludes: ["anorexia nervosa (F50.0); loss of appetite (R63.0)" ] },
+    { code: "R63.1", title: "Polydipsia (Excessive thirst)" },
+    { code: "R63.2", title: "Polyphagia (Excessive eating)" },
+    { code: "R63.3", title: "Feeding difficulties and mismanagement", excludes: ["feeding problems of newborn (P92.-); infant feeding difficulties (R63.3)" ] },
+    { code: "R63.4", title: "Abnormal weight loss" },
+    { code: "R63.5", title: "Abnormal weight gain", excludes: ["excessive weight gain in pregnancy (O26.0); obesity (E66.-)" ] },
+    { code: "R63.8", title: "Other symptoms and signs concerning food and fluid intake" }
+  ]},
+  { code: "R64", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Cachexia (Wasting disease)", excludes: ["HIV disease resulting in wasting syndrome (B22.2); nutritional marasmus (E41)" ] },
+  { code: "R68", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Other general symptoms and signs", subcodes: [
+    { code: "R68.0", title: "Hypothermia, not associated with low environmental temperature", excludes: ["hypothermia: NOS (T68), due to low environmental temperature (T68), neonatal (P80.-)" ] },
+    { code: "R68.1", title: "Nonspecific symptoms peculiar to infancy (Crying (excessive) of infant; Irritability of infant)", excludes: ["neonatal cerebral irritability (P91.3)" ] },
+    { code: "R68.2", title: "Dry mouth, unspecified", excludes: ["dry mouth due to: dehydration (E86), sicca syndrome [Sjögren] (M35.0); prescribed drug - use external cause code (Chapter XX) if desired" ] },
+    { code: "R68.3", title: "Clubbing of fingers (Clubbing of nails)" },
+    { code: "R68.8", title: "Other specified general symptoms and signs" }
+  ]},
+  { code: "R69", chapter: "Ch18", block: "R50-R69 General symptoms and signs", title: "Unknown and unspecified causes of morbidity (Ill-defined condition NOS; Undiagnosed disease NOS)" },
+
+  { code: "R70", chapter: "Ch18", block: "R70-R79 Abnormal findings on examination of blood, without diagnosis", title: "Elevated erythrocyte sedimentation rate and abnormality of plasma viscosity", subcodes: [
+    { code: "R70.0", title: "Elevated erythrocyte sedimentation rate" },
+    { code: "R70.1", title: "Abnormal plasma viscosity" }
+  ]},
+  { code: "R71", chapter: "Ch18", block: "R70-R79 Abnormal findings on examination of blood, without diagnosis", title: "Abnormality of red blood cells (Abnormal red cell: morphology, volume)" },
+  { code: "R72", chapter: "Ch18", block: "R70-R79 Abnormal findings on examination of blood, without diagnosis", title: "Abnormality of white blood cells, not elsewhere classified (Abnormal leucocyte differential; Leucocytosis NOS; Leucopenia NOS)", excludes: ["agranulocytosis (D70)" ] },
+  { code: "R73", chapter: "Ch18", block: "R70-R79 Abnormal findings on examination of blood, without diagnosis", title: "Elevated blood glucose level", excludes: ["diabetes mellitus (E10-E14); neonatal hypoglycaemia (P70.3-P70.4); specific disorders of carbohydrate metabolism (E74.-)" ], subcodes: [
+    { code: "R73.0", title: "Abnormal glucose tolerance test" },
+    { code: "R73.9", title: "Hyperglycaemia, unspecified" }
+  ]},
+  { code: "R74", chapter: "Ch18", block: "R70-R79 Abnormal findings on examination of blood, without diagnosis", title: "Abnormal serum enzyme levels", subcodes: [
+    { code: "R74.0", title: "Elevation of levels of transaminase and lactic acid dehydrogenase [LDH]" },
+    { code: "R74.8", title: "Abnormal levels of other serum enzymes (Abnormal levels of: acid phosphatase, alkaline phosphatase, amylase, lipase)" },
+    { code: "R74.9", title: "Abnormal level of unspecified serum enzyme" }
+  ]},
+  { code: "R75", chapter: "Ch18", block: "R70-R79 Abnormal findings on examination of blood, without diagnosis", title: "Laboratory evidence of human immunodeficiency virus [HIV] (Nonconclusive HIV test finding in infants)", excludes: ["asymptomatic human immunodeficiency virus [HIV] infection status (Z21)" ] },
+  { code: "R76", chapter: "Ch18", block: "R70-R79 Abnormal findings on examination of blood, without diagnosis", title: "Other abnormal immunological findings in serum", excludes: ["isoimmunization: in fetus or newborn (P55.-), complicating pregnancy (O36.0-O36.1)" ], subcodes: [
+    { code: "R76.0", title: "Raised antibody titre" },
+    { code: "R76.1", title: "Abnormal reaction to tuberculin test" },
+    { code: "R76.2", title: "False-positive serological test for syphilis" },
+    { code: "R76.8", title: "Other specified abnormal immunological findings in serum" },
+    { code: "R76.9", title: "Abnormal immunological finding in serum, unspecified" }
+  ]},
+  { code: "R77", chapter: "Ch18", block: "R70-R79 Abnormal findings on examination of blood, without diagnosis", title: "Other abnormalities of plasma proteins", excludes: ["disorders of lipoprotein metabolism (E78.-)" ], subcodes: [
+    { code: "R77.0", title: "Abnormality of albumin" },
+    { code: "R77.1", title: "Abnormality of globulin (Hyperglobulinaemia NOS)" },
+    { code: "R77.2", title: "Abnormality of alphafetoprotein" },
+    { code: "R77.8", title: "Other specified abnormalities of plasma proteins" },
+    { code: "R77.9", title: "Abnormality of plasma protein, unspecified" }
+  ]},
+  { code: "R78", chapter: "Ch18", block: "R70-R79 Abnormal findings on examination of blood, without diagnosis", title: "Findings of drugs and other substances, not normally found in blood", excludes: ["mental and behavioural disorders due to psychoactive substance use (F10-F19)" ], subcodes: [
+    { code: "R78.0", title: "Finding of alcohol in blood" },
+    { code: "R78.1", title: "Finding of opiate drug in blood" },
+    { code: "R78.2", title: "Finding of cocaine in blood" },
+    { code: "R78.3", title: "Finding of hallucinogen in blood" },
+    { code: "R78.4", title: "Finding of other drugs of addictive potential in blood" },
+    { code: "R78.5", title: "Finding of other psychotropic drug in blood" },
+    { code: "R78.6", title: "Finding of steroid agent in blood" },
+    { code: "R78.7", title: "Finding of abnormal level of heavy metals in blood" },
+    { code: "R78.8", title: "Finding of other specified substances, not normally found in blood" },
+    { code: "R78.9", title: "Finding of unspecified substance, not normally found in blood" }
+  ]},
+  { code: "R79", chapter: "Ch18", block: "R70-R79 Abnormal findings on examination of blood, without diagnosis", title: "Other abnormal findings on examination of blood", excludes: ["abnormal finding on antenatal screening of mother (O28.0-O28.1)" ], subcodes: [
+    { code: "R79.0", title: "Abnormal blood mineral level" },
+    { code: "R79.8", title: "Other specified abnormal findings on examination of blood (Abnormal blood-gas level)" },
+    { code: "R79.9", title: "Abnormal finding on examination of blood, unspecified" }
+  ]},
+
+  { code: "R80", chapter: "Ch18", block: "R80-R82 Abnormal findings on examination of urine, without diagnosis", title: "Isolated proteinuria (Albuminuria NOS; Bence Jones proteinuria; Proteinuria NOS)", excludes: ["gestational proteinuria (O12.1); isolated proteinuria with specified morphological lesion (N06.-); orthostatic proteinuria (N39.2); persistent proteinuria NOS (N39.1)" ] },
+  { code: "R81", chapter: "Ch18", block: "R80-R82 Abnormal findings on examination of urine, without diagnosis", title: "Glycosuria", excludes: ["renal glycosuria (E74.8)" ] },
+  { code: "R82", chapter: "Ch18", block: "R80-R82 Abnormal findings on examination of urine, without diagnosis", title: "Other and unspecified abnormal findings on urine", excludes: ["haematuria: NOS (R31), persistent and recurrent (N02.-)" ], subcodes: [
+    { code: "R82.0", title: "Chyluria" },
+    { code: "R82.1", title: "Myoglobinuria" },
+    { code: "R82.2", title: "Biliuria" },
+    { code: "R82.3", title: "Haemoglobinuria" },
+    { code: "R82.4", title: "Acetonuria (Ketonuria)" },
+    { code: "R82.5", title: "Elevated urine levels of drugs, medicaments and biological substances" },
+    { code: "R82.6", title: "Abnormal urine levels of substances chiefly nonmedicinal as to source (Abnormal urinary level of heavy metals)" },
+    { code: "R82.7", title: "Abnormal findings on microbiological examination of urine" },
+    { code: "R82.8", title: "Abnormal findings on cytological and histological examination of urine" },
+    { code: "R82.9", title: "Other and unspecified abnormal findings on urine (Crystalluria; Melaninuria; Cells and casts in urine)" }
+  ]},
+
+  { code: "R83", chapter: "Ch18", block: "R83-R89 Abnormal findings on examination of other body fluids, substances and tissues, without diagnosis", title: "Abnormal findings in cerebrospinal fluid", subcodes: [
+    { code: "R83.0", title: "Abnormal level of enzymes in cerebrospinal fluid" },
+    { code: "R83.1", title: "Abnormal level of hormones in cerebrospinal fluid" },
+    { code: "R83.2", title: "Abnormal level of other drugs, medicaments and biological substances in cerebrospinal fluid" },
+    { code: "R83.3", title: "Abnormal level of substances chiefly nonmedicinal as to source in cerebrospinal fluid" },
+    { code: "R83.4", title: "Abnormal immunological findings in cerebrospinal fluid" },
+    { code: "R83.5", title: "Abnormal findings on microbiological examination of cerebrospinal fluid" },
+    { code: "R83.6", title: "Abnormal findings on cytological examination of cerebrospinal fluid" },
+    { code: "R83.7", title: "Abnormal findings on histological examination of cerebrospinal fluid" },
+    { code: "R83.8", title: "Other abnormal findings in cerebrospinal fluid (Abnormal pressure of cerebrospinal fluid)" },
+    { code: "R83.9", title: "Abnormal finding in cerebrospinal fluid, unspecified" }
+  ]},
+  { code: "R84", chapter: "Ch18", block: "R83-R89 Abnormal findings on examination of other body fluids, substances and tissues, without diagnosis", title: "Abnormal findings in specimens from respiratory organs and thorax", excludes: ["abnormal sputum (R09.3)" ], subcodes: [
+    { code: "R84.0", title: "Abnormal level of enzymes in specimens from respiratory organs and thorax" },
+    { code: "R84.1", title: "Abnormal level of hormones in specimens from respiratory organs and thorax" },
+    { code: "R84.2", title: "Abnormal level of other drugs, medicaments and biological substances in specimens from respiratory organs and thorax" },
+    { code: "R84.3", title: "Abnormal level of substances chiefly nonmedicinal as to source in specimens from respiratory organs and thorax" },
+    { code: "R84.4", title: "Abnormal immunological findings in specimens from respiratory organs and thorax" },
+    { code: "R84.5", title: "Abnormal findings on microbiological examination of specimens from respiratory organs and thorax" },
+    { code: "R84.6", title: "Abnormal findings on cytological examination of specimens from respiratory organs and thorax" },
+    { code: "R84.7", title: "Abnormal findings on histological examination of specimens from respiratory organs and thorax" },
+    { code: "R84.8", title: "Other abnormal findings in specimens from respiratory organs and thorax" },
+    { code: "R84.9", title: "Abnormal finding in specimens from respiratory organs and thorax, unspecified" }
+  ]},
+  { code: "R85", chapter: "Ch18", block: "R83-R89 Abnormal findings on examination of other body fluids, substances and tissues, without diagnosis", title: "Abnormal findings in specimens from digestive organs and abdominal cavity", excludes: ["abnormal faecal findings (R19.5)" ], subcodes: [
+    { code: "R85.0", title: "Abnormal level of enzymes in specimens from digestive organs and abdominal cavity" },
+    { code: "R85.1", title: "Abnormal level of hormones in specimens from digestive organs and abdominal cavity" },
+    { code: "R85.2", title: "Abnormal level of other drugs, medicaments and biological substances in specimens from digestive organs and abdominal cavity" },
+    { code: "R85.3", title: "Abnormal level of substances chiefly nonmedicinal as to source in specimens from digestive organs and abdominal cavity" },
+    { code: "R85.4", title: "Abnormal immunological findings in specimens from digestive organs and abdominal cavity" },
+    { code: "R85.5", title: "Abnormal findings on microbiological examination of specimens from digestive organs and abdominal cavity" },
+    { code: "R85.6", title: "Abnormal findings on cytological examination of specimens from digestive organs and abdominal cavity" },
+    { code: "R85.7", title: "Abnormal findings on histological examination of specimens from digestive organs and abdominal cavity" },
+    { code: "R85.8", title: "Other abnormal findings in specimens from digestive organs and abdominal cavity" },
+    { code: "R85.9", title: "Abnormal finding in specimens from digestive organs and abdominal cavity, unspecified" }
+  ]},
+  { code: "R86", chapter: "Ch18", block: "R83-R89 Abnormal findings on examination of other body fluids, substances and tissues, without diagnosis", title: "Abnormal findings in specimens from male genital organs", subcodes: [
+    { code: "R86.0", title: "Abnormal level of enzymes in specimens from male genital organs" },
+    { code: "R86.1", title: "Abnormal level of hormones in specimens from male genital organs" },
+    { code: "R86.2", title: "Abnormal level of other drugs, medicaments and biological substances in specimens from male genital organs" },
+    { code: "R86.3", title: "Abnormal level of substances chiefly nonmedicinal as to source in specimens from male genital organs" },
+    { code: "R86.4", title: "Abnormal immunological findings in specimens from male genital organs" },
+    { code: "R86.5", title: "Abnormal findings on microbiological examination of specimens from male genital organs" },
+    { code: "R86.6", title: "Abnormal findings on cytological examination of specimens from male genital organs" },
+    { code: "R86.7", title: "Abnormal findings on histological examination of specimens from male genital organs" },
+    { code: "R86.8", title: "Other abnormal findings in specimens from male genital organs" },
+    { code: "R86.9", title: "Abnormal finding in specimens from male genital organs, unspecified" }
+  ]},
+  { code: "R87", chapter: "Ch18", block: "R83-R89 Abnormal findings on examination of other body fluids, substances and tissues, without diagnosis", title: "Abnormal findings in specimens from female genital organs", subcodes: [
+    { code: "R87.0", title: "Abnormal level of enzymes in specimens from female genital organs" },
+    { code: "R87.1", title: "Abnormal level of hormones in specimens from female genital organs" },
+    { code: "R87.2", title: "Abnormal level of other drugs, medicaments and biological substances in specimens from female genital organs" },
+    { code: "R87.3", title: "Abnormal level of substances chiefly nonmedicinal as to source in specimens from female genital organs" },
+    { code: "R87.4", title: "Abnormal immunological findings in specimens from female genital organs" },
+    { code: "R87.5", title: "Abnormal findings on microbiological examination of specimens from female genital organs" },
+    { code: "R87.6", title: "Abnormal findings on cytological examination of specimens from female genital organs (Abnormal cervical smear)" },
+    { code: "R87.7", title: "Abnormal findings on histological examination of specimens from female genital organs" },
+    { code: "R87.8", title: "Other abnormal findings in specimens from female genital organs" },
+    { code: "R87.9", title: "Abnormal finding in specimens from female genital organs, unspecified" }
+  ]},
+  { code: "R89", chapter: "Ch18", block: "R83-R89 Abnormal findings on examination of other body fluids, substances and tissues, without diagnosis", title: "Abnormal findings in specimens from other organs, systems and tissues", subcodes: [
+    { code: "R89.0", title: "Abnormal level of enzymes in specimens from other organs, systems and tissues" },
+    { code: "R89.1", title: "Abnormal level of hormones in specimens from other organs, systems and tissues" },
+    { code: "R89.2", title: "Abnormal level of other drugs, medicaments and biological substances in specimens from other organs, systems and tissues" },
+    { code: "R89.3", title: "Abnormal level of substances chiefly nonmedicinal as to source in specimens from other organs, systems and tissues" },
+    { code: "R89.4", title: "Abnormal immunological findings in specimens from other organs, systems and tissues" },
+    { code: "R89.5", title: "Abnormal findings on microbiological examination of specimens from other organs, systems and tissues" },
+    { code: "R89.6", title: "Abnormal findings on cytological examination of specimens from other organs, systems and tissues" },
+    { code: "R89.7", title: "Abnormal findings on histological examination of specimens from other organs, systems and tissues" },
+    { code: "R89.8", title: "Other abnormal findings in specimens from other organs, systems and tissues (Abnormal wound secretion)" },
+    { code: "R89.9", title: "Abnormal finding in specimens from other organs, systems and tissues, unspecified" }
+  ]},
+
+  { code: "R90", chapter: "Ch18", block: "R90-R94 Abnormal findings on diagnostic imaging and in function studies, without diagnosis", title: "Abnormal findings on diagnostic imaging of central nervous system", subcodes: [
+    { code: "R90.0", title: "Intracranial space-occupying lesion" },
+    { code: "R90.8", title: "Other abnormal findings on diagnostic imaging of central nervous system" }
+  ]},
+  { code: "R91", chapter: "Ch18", block: "R90-R94 Abnormal findings on diagnostic imaging and in function studies, without diagnosis", title: "Abnormal findings on diagnostic imaging of lung (Coin lesion NOS; Shadow on lung)" },
+  { code: "R92", chapter: "Ch18", block: "R90-R94 Abnormal findings on diagnostic imaging and in function studies, without diagnosis", title: "Abnormal findings on diagnostic imaging of breast" },
+  { code: "R93", chapter: "Ch18", block: "R90-R94 Abnormal findings on diagnostic imaging and in function studies, without diagnosis", title: "Abnormal findings on diagnostic imaging of other body structures", excludes: ["abnormal finding on antenatal screening of mother (O28.3-O28.4)" ], subcodes: [
+    { code: "R93.0", title: "Abnormal findings on diagnostic imaging of skull and head, not elsewhere classified" },
+    { code: "R93.1", title: "Abnormal findings on diagnostic imaging of heart and coronary circulation" },
+    { code: "R93.2", title: "Abnormal findings on diagnostic imaging of liver and biliary tract" },
+    { code: "R93.3", title: "Abnormal findings on diagnostic imaging of other parts of digestive tract" },
+    { code: "R93.4", title: "Abnormal findings on diagnostic imaging of urinary organs" },
+    { code: "R93.5", title: "Abnormal findings on diagnostic imaging of other abdominal regions, including retroperitoneum" },
+    { code: "R93.6", title: "Abnormal findings on diagnostic imaging of limbs" },
+    { code: "R93.7", title: "Abnormal findings on diagnostic imaging of other parts of musculoskeletal system" },
+    { code: "R93.8", title: "Abnormal findings on diagnostic imaging of other specified body structures" }
+  ]},
+  { code: "R94", chapter: "Ch18", block: "R90-R94 Abnormal findings on diagnostic imaging and in function studies, without diagnosis", title: "Abnormal results of function studies", excludes: ["abnormal glucose tolerance test (R73.0); abnormal finding on antenatal screening of mother (O28.-)" ], subcodes: [
+    { code: "R94.0", title: "Abnormal results of function studies of central nervous system (Abnormal EEG)" },
+    { code: "R94.1", title: "Abnormal results of function studies of peripheral nervous system and special senses (Abnormal: EMG, ERG, EOG, VEP)" },
+    { code: "R94.2", title: "Abnormal results of pulmonary function studies" },
+    { code: "R94.3", title: "Abnormal results of cardiovascular function studies (Abnormal: ECG, EKG, phonocardiogram, vectorcardiogram)" },
+    { code: "R94.4", title: "Abnormal results of kidney function studies" },
+    { code: "R94.5", title: "Abnormal results of liver function studies" },
+    { code: "R94.6", title: "Abnormal results of thyroid function studies" },
+    { code: "R94.7", title: "Abnormal results of other endocrine function studies" },
+    { code: "R94.8", title: "Abnormal results of other function studies (Abnormal: basal metabolic rate [BMR], bladder function study)" }
+  ]},
+
+  { code: "R95", chapter: "Ch18", block: "R95-R99 Ill-defined and unknown causes of mortality", title: "Sudden infant death syndrome (Cot death; Crib death)" },
+  { code: "R96", chapter: "Ch18", block: "R95-R99 Ill-defined and unknown causes of mortality", title: "Other sudden death, cause unknown", subcodes: [
+    { code: "R96.0", title: "Instantaneous death" },
+    { code: "R96.1", title: "Death occurring less than 24 hours from onset of symptoms, not otherwise explained" }
+  ]},
+  { code: "R98", chapter: "Ch18", block: "R95-R99 Ill-defined and unknown causes of mortality", title: "Unattended death (Found dead; Death in circumstances where body was found and no cause could be discovered)" },
+  { code: "R99", chapter: "Ch18", block: "R95-R99 Ill-defined and unknown causes of mortality", title: "Other ill-defined and unspecified causes of mortality (Cause of death unknown NOS; Died without sign of disease NOS; Found dead NOS)" },
+     
       { code: "S06", chapter: "Ch19", block: "S00–S09 Injuries to the head", title: "Intracranial injury", subcodes: [{ code: "S06.9", title: "Intracranial injury, unspecified" }] },
       { code: "S72", chapter: "Ch19", block: "S70–S79 Injuries to the hip and thigh", title: "Fracture of femur", subcodes: [{ code: "S72.9", title: "Fracture of femur, part unspecified" }] },
       { code: "T14", chapter: "Ch19", block: "T08–T14 Injuries to unspecified body region", title: "Injury of unspecified body region", subcodes: [{ code: "T14.9", title: "Injury, unspecified" }] },
