@@ -8494,16 +8494,1299 @@
     { code: "L99.0*", title: "Amyloidosis of skin (E85.-†) (Lichen amyloidosus; Macular amyloidosis)" },
     { code: "L99.8*", title: "Other specified disorders of skin and subcutaneous tissue in diseases classified elsewhere (Syphilitic alopecia (A51.3†); Syphilitic leukoderma (A51.3†))" }
   ]},
-      { code: "M06", chapter: "Ch13", block: "M05–M14 Inflammatory polyarthropathies", title: "Other rheumatoid arthritis", subcodes: [{ code: "M06.9", title: "Rheumatoid arthritis, unspecified" }] },
-      { code: "M17", chapter: "Ch13", block: "M15–M19 Arthrosis", title: "Gonarthrosis [arthrosis of knee]", subcodes: [{ code: "M17.9", title: "Gonarthrosis, unspecified" }] },
-      { code: "M54", chapter: "Ch13", block: "M50–M54 Other dorsopathies", title: "Dorsalgia", subcodes: [{ code: "M54.5", title: "Low back pain" }] },
-      { code: "M81", chapter: "Ch13", block: "M80–M85 Disorders of bone density and structure", title: "Osteoporosis without pathological fracture", subcodes: [{ code: "M81.9", title: "Osteoporosis, unspecified" }] },
+      { code: "M00", chapter: "Ch13", block: "M00-M03 Infectious arthropathies", title: "Pyogenic arthritis", excludes: ["reactive arthropathies (M02.-)"], subcodes: [
+    { code: "M00.0", title: "Staphylococcal arthritis and polyarthritis" },
+    { code: "M00.1", title: "Pneumococcal arthritis and polyarthritis" },
+    { code: "M00.2", title: "Other streptococcal arthritis and polyarthritis" },
+    { code: "M00.8", title: "Arthritis and polyarthritis due to other specified bacterial agents" },
+    { code: "M00.9", title: "Pyogenic arthritis, unspecified" }
+  ]},
+  { code: "M01*", chapter: "Ch13", block: "M00-M03 Infectious arthropathies", title: "Direct infections of joint in infectious and parasitic diseases classified elsewhere", excludes: ["arthropathy in: Reiter disease (M02.3), postdysenteric (M02.1)"], subcodes: [
+    { code: "M01.0*", title: "Meningococcal arthritis (A39.8†)" },
+    { code: "M01.1*", title: "Tuberculous arthritis (A18.0†)", excludes: ["of spine (M49.0*)"] },
+    { code: "M01.2*", title: "Arthritis in Lyme disease (A69.2†)" },
+    { code: "M01.3*", title: "Arthritis in other bacterial diseases classified elsewhere (Arthritis in: gonorrhoea (A54.4†), Hansen disease [leprosy] (A30.-†), secondary syphilis (A51.4†), typhoid and paratyphoid fever (A01.-†))" },
+    { code: "M01.4*", title: "Rubella arthritis (B06.8†)" },
+    { code: "M01.5*", title: "Arthritis in other viral diseases classified elsewhere (Arthritis in: mumps (B26.8†), O'nyong-nyong fever (A92.1†))" },
+    { code: "M01.6*", title: "Arthritis in mycoses (B35-B49†)" },
+    { code: "M01.8*", title: "Arthritis in other infectious and parasitic diseases classified elsewhere" }
+  ]},
+  { code: "M02", chapter: "Ch13", block: "M00-M03 Infectious arthropathies", title: "Reactive arthropathies", excludes: ["arthropathy in Behçet disease (M35.2)"], subcodes: [
+    { code: "M02.0", title: "Arthropathy following intestinal bypass" },
+    { code: "M02.1", title: "Postdysenteric arthropathy", excludes: ["Reiter disease (M02.3)"] },
+    { code: "M02.2", title: "Postimmunization arthropathy" },
+    { code: "M02.3", title: "Reiter disease" },
+    { code: "M02.8", title: "Other reactive arthropathies" },
+    { code: "M02.9", title: "Reactive arthropathy, unspecified" }
+  ]},
+  { code: "M03*", chapter: "Ch13", block: "M00-M03 Infectious arthropathies", title: "Postinfective and reactive arthropathies in diseases classified elsewhere", subcodes: [
+    { code: "M03.0*", title: "Postmeningococcal arthritis (A39.8†)", excludes: ["meningococcal arthritis (M01.0*)"] },
+    { code: "M03.1*", title: "Postinfective arthropathy in syphilis (Late syphilitic arthropathy (A52.7†))" },
+    { code: "M03.2*", title: "Other postinfective arthropathies in diseases classified elsewhere" },
+    { code: "M03.6*", title: "Reactive arthropathy in other diseases classified elsewhere" }
+  ]},
 
-      { code: "N17", chapter: "Ch14", block: "N17–N19 Renal failure", title: "Acute renal failure", subcodes: [{ code: "N17.9", title: "Acute renal failure, unspecified" }] },
-      { code: "N18", chapter: "Ch14", block: "N17–N19 Renal failure", title: "Chronic kidney disease", subcodes: [{ code: "N18.9", title: "Chronic kidney disease, unspecified" }] },
-      { code: "N39", chapter: "Ch14", block: "N30–N39 Other diseases of urinary system", title: "Other disorders of urinary system", subcodes: [{ code: "N39.0", title: "Urinary tract infection, site not specified" }] },
-      { code: "N40", chapter: "Ch14", block: "N40–N51 Diseases of male genital organs", title: "Hyperplasia of prostate" },
+  { code: "M05", chapter: "Ch13", block: "M05-M14 Inflammatory polyarthropathies", title: "Seropositive rheumatoid arthritis", excludes: ["rheumatic fever (I00); rheumatoid arthritis of spine (M45)"], subcodes: [
+    { code: "M05.0", title: "Felty syndrome (Rheumatoid arthritis with splenoadenomegaly and leukopenia)" },
+    { code: "M05.1*", title: "Rheumatoid lung disease (J99.0*)" },
+    { code: "M05.2", title: "Rheumatoid vasculitis" },
+    { code: "M05.3*", title: "Rheumatoid arthritis with involvement of other organs and systems (Rheumatoid: carditis (I52.8*), myopathy (G73.7*), polyneuropathy (G63.6*))" },
+    { code: "M05.8", title: "Other seropositive rheumatoid arthritis" },
+    { code: "M05.9", title: "Seropositive rheumatoid arthritis, unspecified" }
+  ]},
+  { code: "M06", chapter: "Ch13", block: "M05-M14 Inflammatory polyarthropathies", title: "Other rheumatoid arthritis", subcodes: [
+    { code: "M06.0", title: "Seronegative rheumatoid arthritis" },
+    { code: "M06.1", title: "Adult-onset Still disease" },
+    { code: "M06.2", title: "Rheumatoid bursitis" },
+    { code: "M06.3", title: "Rheumatoid nodule" },
+    { code: "M06.4", title: "Inflammatory polyarthropathy" },
+    { code: "M06.8", title: "Other specified rheumatoid arthritis" },
+    { code: "M06.9", title: "Rheumatoid arthritis, unspecified" }
+  ]},
+  { code: "M07*", chapter: "Ch13", block: "M05-M14 Inflammatory polyarthropathies", title: "Psoriatic and enteropathic arthropathies", excludes: ["juvenile psoriatic and enteropathic arthropathies (M09.-*)"], subcodes: [
+    { code: "M07.0*", title: "Distal interphalangeal psoriatic arthropathy (L40.5†)" },
+    { code: "M07.1*", title: "Arthritis mutilans (L40.5†)" },
+    { code: "M07.2*", title: "Psoriatic spondylitis (L40.5†)" },
+    { code: "M07.3*", title: "Other psoriatic arthropathies (L40.5†)" },
+    { code: "M07.4*", title: "Arthropathy in Crohn disease [regional enteritis] (K50.-†)" },
+    { code: "M07.5*", title: "Arthropathy in ulcerative colitis (K51.-†)" },
+    { code: "M07.6*", title: "Other enteropathic arthropathies" }
+  ]},
+  { code: "M08", chapter: "Ch13", block: "M05-M14 Inflammatory polyarthropathies", title: "Juvenile arthritis", excludes: ["Felty syndrome (M05.0); juvenile dermatomyositis (M33.0)"], subcodes: [
+    { code: "M08.0", title: "Juvenile rheumatoid arthritis" },
+    { code: "M08.1", title: "Juvenile ankylosing spondylitis" },
+    { code: "M08.2", title: "Juvenile arthritis with systemic onset" },
+    { code: "M08.3", title: "Juvenile polyarthritis (seronegative)" },
+    { code: "M08.4", title: "Pauciarticular juvenile arthritis" },
+    { code: "M08.8", title: "Other juvenile arthritis" },
+    { code: "M08.9", title: "Juvenile arthritis, unspecified" }
+  ]},
+  { code: "M09*", chapter: "Ch13", block: "M05-M14 Inflammatory polyarthropathies", title: "Juvenile arthritis in diseases classified elsewhere", excludes: ["arthropathy in Reiter disease (M02.3)"], subcodes: [
+    { code: "M09.0*", title: "Juvenile arthritis in psoriasis (L40.5†)" },
+    { code: "M09.1*", title: "Juvenile arthritis in Crohn disease [regional enteritis] (K50.-†)" },
+    { code: "M09.2*", title: "Juvenile arthritis in ulcerative colitis (K51.-†)" },
+    { code: "M09.8*", title: "Juvenile arthritis in other diseases classified elsewhere" }
+  ]},
+  { code: "M10", chapter: "Ch13", block: "M05-M14 Inflammatory polyarthropathies", title: "Gout", excludes: ["renal tubulopathy (N25.8)"], subcodes: [
+    { code: "M10.0", title: "Idiopathic gout" },
+    { code: "M10.1", title: "Lead-induced gout" },
+    { code: "M10.2", title: "Drug-induced gout" },
+    { code: "M10.3", title: "Gout due to impairment of renal function" },
+    { code: "M10.4", title: "Other secondary gout" },
+    { code: "M10.9", title: "Gout, unspecified" }
+  ]},
+  { code: "M11", chapter: "Ch13", block: "M05-M14 Inflammatory polyarthropathies", title: "Other crystal arthropathies", subcodes: [
+    { code: "M11.0", title: "Hydroxyapatite deposition disease" },
+    { code: "M11.1", title: "Familial chondrocalcinosis" },
+    { code: "M11.2", title: "Other chondrocalcinosis" },
+    { code: "M11.8", title: "Other specified crystal arthropathies" },
+    { code: "M11.9", title: "Crystal arthropathy, unspecified" }
+  ]},
+  { code: "M12", chapter: "Ch13", block: "M05-M14 Inflammatory polyarthropathies", title: "Other specific arthropathies", excludes: ["arthropathy NOS (M13.9); cartilaginous loose bodies in: knee (M23.4), other joints (M24.0); polyarthropathy NOS (M13.0)"], subcodes: [
+    { code: "M12.0", title: "Chronic postrheumatic arthropathy [Jaccoud]" },
+    { code: "M12.1", title: "Kaschin-Beck disease" },
+    { code: "M12.2", title: "Villonodular synovitis (pigmented)" },
+    { code: "M12.3", title: "Palindromic rheumatism" },
+    { code: "M12.4", title: "Intermittent hydrarthrosis" },
+    { code: "M12.5", title: "Traumatic arthropathy" },
+    { code: "M12.8", title: "Other specific arthropathies (Transient arthropathy)" }
+  ]},
+  { code: "M13", chapter: "Ch13", block: "M05-M14 Inflammatory polyarthropathies", title: "Other arthritis", subcodes: [
+    { code: "M13.0", title: "Polyarthritis, unspecified" },
+    { code: "M13.1", title: "Monoarthritis, not elsewhere classified" },
+    { code: "M13.8", title: "Other specified arthritis (Allergic arthritis)" },
+    { code: "M13.9", title: "Arthritis, unspecified" }
+  ]},
+  { code: "M14*", chapter: "Ch13", block: "M05-M14 Inflammatory polyarthropathies", title: "Arthropathies in other diseases classified elsewhere", excludes: ["arthropathy in: neuropathic spondylopathy (M49.4*), psoriatic and enteropathic arthropathies (M07.-*)"], subcodes: [
+    { code: "M14.0*", title: "Gouty arthropathy due to enzyme defects and other inherited disorders (Gouty arthropathy in: Lesch-Nyhan syndrome (E79.1†), sickle-cell disorders (D57.-†))" },
+    { code: "M14.1*", title: "Arthropathy in other metabolic disorders (Arthropathy in: haemochromatosis (E83.1†), Wilson disease (E83.0†))" },
+    { code: "M14.2*", title: "Diabetic arthropathy (E10-E14† with common fourth character .6)" },
+    { code: "M14.3*", title: "Lipoid dermatoarthritis (E78.8†)" },
+    { code: "M14.4*", title: "Arthropathy in amyloidosis (E85.-†)" },
+    { code: "M14.5*", title: "Arthropathies in other endocrine, nutritional and metabolic disorders" },
+    { code: "M14.6*", title: "Neuropathic arthropathy (Charcot or neurogenic arthropathy in: diabetic neuropathy (E10-E14† with common fourth character .4), tabes dorsalis (A52.1†))" },
+    { code: "M14.8*", title: "Arthropathies in other specified diseases classified elsewhere (Arthropathy in: erythema nodosum (L52†), sarcoidosis (D86.8†), Whipple disease (K90.8†))" }
+  ]},
 
+  { code: "M15", chapter: "Ch13", block: "M15-M19 Arthrosis", title: "Polyarthrosis", excludes: ["arthrosis with involvement of single joint or spine (M16-M19, M47.-)"], subcodes: [
+    { code: "M15.0", title: "Primary generalized (osteo)arthrosis" },
+    { code: "M15.1", title: "Heberden nodes (with arthropathy)" },
+    { code: "M15.2", title: "Bouchard nodes (with arthropathy)" },
+    { code: "M15.3", title: "Secondary multiple arthrosis (Post-traumatic polyarthrosis)" },
+    { code: "M15.4", title: "Erosive (osteo)arthrosis" },
+    { code: "M15.8", title: "Other polyarthrosis" },
+    { code: "M15.9", title: "Polyarthrosis, unspecified (Generalized osteoarthritis NOS)" }
+  ]},
+  { code: "M16", chapter: "Ch13", block: "M15-M19 Arthrosis", title: "Coxarthrosis [arthrosis of hip]", subcodes: [
+    { code: "M16.0", title: "Primary coxarthrosis, bilateral" },
+    { code: "M16.1", title: "Other primary coxarthrosis" },
+    { code: "M16.2", title: "Coxarthrosis resulting from dysplasia, bilateral" },
+    { code: "M16.3", title: "Other dysplastic coxarthrosis" },
+    { code: "M16.4", title: "Post-traumatic coxarthrosis, bilateral" },
+    { code: "M16.5", title: "Other post-traumatic coxarthrosis" },
+    { code: "M16.6", title: "Other secondary coxarthrosis, bilateral" },
+    { code: "M16.7", title: "Other secondary coxarthrosis" },
+    { code: "M16.9", title: "Coxarthrosis, unspecified" }
+  ]},
+  { code: "M17", chapter: "Ch13", block: "M15-M19 Arthrosis", title: "Gonarthrosis [arthrosis of knee]", subcodes: [
+    { code: "M17.0", title: "Primary gonarthrosis, bilateral" },
+    { code: "M17.1", title: "Other primary gonarthrosis" },
+    { code: "M17.2", title: "Post-traumatic gonarthrosis, bilateral" },
+    { code: "M17.3", title: "Other post-traumatic gonarthrosis" },
+    { code: "M17.4", title: "Other secondary gonarthrosis, bilateral" },
+    { code: "M17.5", title: "Other secondary gonarthrosis" },
+    { code: "M17.9", title: "Gonarthrosis, unspecified" }
+  ]},
+  { code: "M18", chapter: "Ch13", block: "M15-M19 Arthrosis", title: "Arthrosis of first carpometacarpal joint", subcodes: [
+    { code: "M18.0", title: "Primary arthrosis of first carpometacarpal joints, bilateral" },
+    { code: "M18.1", title: "Other primary arthrosis of first carpometacarpal joint" },
+    { code: "M18.2", title: "Post-traumatic arthrosis of first carpometacarpal joints, bilateral" },
+    { code: "M18.3", title: "Other post-traumatic arthrosis of first carpometacarpal joint" },
+    { code: "M18.4", title: "Other secondary arthrosis of first carpometacarpal joints, bilateral" },
+    { code: "M18.5", title: "Other secondary arthrosis of first carpometacarpal joint" },
+    { code: "M18.9", title: "Arthrosis of first carpometacarpal joint, unspecified" }
+  ]},
+  { code: "M19", chapter: "Ch13", block: "M15-M19 Arthrosis", title: "Other arthrosis", excludes: ["arthrosis of spine (M47.-); hallux rigidus (M20.2)"], subcodes: [
+    { code: "M19.0", title: "Primary arthrosis of other joints" },
+    { code: "M19.1", title: "Post-traumatic arthrosis of other joints" },
+    { code: "M19.2", title: "Other secondary arthrosis" },
+    { code: "M19.8", title: "Other specified arthrosis" },
+    { code: "M19.9", title: "Arthrosis, unspecified" }
+  ]},
+
+  { code: "M20", chapter: "Ch13", block: "M20-M25 Other joint disorders", title: "Acquired deformities of fingers and toes", excludes: ["congenital deformities and malformations of limbs (Q65-Q66, Q68-Q74)"], subcodes: [
+    { code: "M20.0", title: "Deformity of finger(s) (Boutonnière deformity; Swan-neck deformity)", excludes: ["clubfinger (R68.8)"] },
+    { code: "M20.1", title: "Hallux valgus (acquired) (Bunion)" },
+    { code: "M20.2", title: "Hallux rigidus" },
+    { code: "M20.3", title: "Other deformity of hallux (acquired)" },
+    { code: "M20.4", title: "Hammer toe(s) (acquired)" },
+    { code: "M20.5", title: "Other deformities of toe(s) (acquired)" },
+    { code: "M20.6", title: "Acquired deformity of toe(s), unspecified" }
+  ]},
+  { code: "M21", chapter: "Ch13", block: "M20-M25 Other joint disorders", title: "Other acquired deformities of limbs", excludes: ["acquired deformities of fingers and toes (M20.-); congenital limb deficiencies (Q71-Q73); congenital malformations and deformations of limbs (Q65-Q66, Q68-Q74); coxa plana (M91.0)"], subcodes: [
+    { code: "M21.0", title: "Valgus deformity, not elsewhere classified", excludes: ["talipes calcaneovalgus (Q66.4)"] },
+    { code: "M21.1", title: "Varus deformity, not elsewhere classified", excludes: ["tibia vara (M92.5)"] },
+    { code: "M21.2", title: "Flexion deformity" },
+    { code: "M21.3", title: "Dropped wrist or foot (acquired)" },
+    { code: "M21.4", title: "Flat foot [pes planus] (acquired)", excludes: ["congenital pes planus (Q66.5)"] },
+    { code: "M21.5", title: "Acquired clawhand, clubhand, clawfoot and clubfoot", excludes: ["clubfoot not specified as acquired (Q66.8)"] },
+    { code: "M21.6", title: "Other acquired deformities of ankle and foot", excludes: ["deformities of toe(s) (acquired) (M20.4-M20.6)"] },
+    { code: "M21.7", title: "Unequal limb length (acquired)" },
+    { code: "M21.8", title: "Other specified acquired deformities of limbs" },
+    { code: "M21.9", title: "Acquired deformity of limb, unspecified" }
+  ]},
+  { code: "M22", chapter: "Ch13", block: "M20-M25 Other joint disorders", title: "Disorders of patella", excludes: ["current dislocation of patella (S83.0)"], subcodes: [
+    { code: "M22.0", title: "Recurrent dislocation of patella" },
+    { code: "M22.1", title: "Recurrent subluxation of patella" },
+    { code: "M22.2", title: "Patellofemoral disorders" },
+    { code: "M22.3", title: "Other derangements of patella" },
+    { code: "M22.4", title: "Chondromalacia patellae" },
+    { code: "M22.8", title: "Other disorders of patella" },
+    { code: "M22.9", title: "Disorder of patella, unspecified" }
+  ]},
+  { code: "M23", chapter: "Ch13", block: "M20-M25 Other joint disorders", title: "Internal derangement of knee", excludes: ["current injury or dislocation of knee ligaments or menisci (S83.-); osteochondritis dissecans of knee (M93.2)"], subcodes: [
+    { code: "M23.0", title: "Cystic meniscus" },
+    { code: "M23.1", title: "Discoid meniscus (congenital)" },
+    { code: "M23.2", title: "Derangement of meniscus due to old tear or injury (Old bucket-handle tear)" },
+    { code: "M23.3", title: "Other meniscus derangements (Degenerative, detaching, retained meniscus)" },
+    { code: "M23.4", title: "Loose body in knee" },
+    { code: "M23.5", title: "Chronic instability of knee" },
+    { code: "M23.6", title: "Other spontaneous disruption of ligament(s) of knee" },
+    { code: "M23.8", title: "Other internal derangements of knee (Snapping knee)" },
+    { code: "M23.9", title: "Internal derangement of knee, unspecified" }
+  ]},
+  { code: "M24", chapter: "Ch13", block: "M20-M25 Other joint disorders", title: "Other specific joint derangements", excludes: ["current joint injury - see injury of joint by body region; internal derangement of knee (M23.-); snapping hip (R29.4); temporomandibular joint disorders (K07.6)"], subcodes: [
+    { code: "M24.0", title: "Loose body in joint" },
+    { code: "M24.1", title: "Other articular cartilage disorders", excludes: ["chondromalacia patellae (M22.4); metastatical calcification (E83.5); ochronosis (E70.2)"] },
+    { code: "M24.2", title: "Disorder of ligament (Instability secondary to old ligament injury; Laxity of ligament NOS)", excludes: ["familial ligamentous laxity (M35.7); knee (M23.5-M23.6)"] },
+    { code: "M24.3", title: "Pathological dislocation and subluxation of joint, not elsewhere classified", excludes: ["congenital dislocation or displacement of hip (Q65.0-Q65.6); current injury - see dislocation of joint by body region; recurrent dislocation or subluxation of: joint (M24.4), patella (M22.0-M22.1)"] },
+    { code: "M24.4", title: "Recurrent dislocation and subluxation of joint", excludes: ["recurrent patellar dislocation or subluxation (M22.0-M22.1)"] },
+    { code: "M24.5", title: "Contracture of joint" },
+    { code: "M24.6", title: "Ankylosis of joint" },
+    { code: "M24.7", title: "Protrusio acetabuli" },
+    { code: "M24.8", title: "Other specific joint derangements, not elsewhere classified (Irritable hip)" },
+    { code: "M24.9", title: "Joint derangement, unspecified" }
+  ]},
+  { code: "M25", chapter: "Ch13", block: "M20-M25 Other joint disorders", title: "Other joint disorders, not elsewhere classified", excludes: ["calcification of: bursa (M71.4), shoulder (M75.3), tendon (M65.2); current joint injury - see injury of joint by body region"], subcodes: [
+    { code: "M25.0", title: "Haemarthrosis", excludes: ["current injury - see injury of joint by body region"] },
+    { code: "M25.1", title: "Fistula of joint" },
+    { code: "M25.2", title: "Flail joint" },
+    { code: "M25.3", title: "Other instability of joint" },
+    { code: "M25.4", title: "Effusion of joint", excludes: ["hydrarthrosis (intermittent) (M12.4)"] },
+    { code: "M25.5", title: "Pain in joint" },
+    { code: "M25.6", title: "Stiffness of joint, not elsewhere classified" },
+    { code: "M25.7", title: "Osteophyte" },
+    { code: "M25.8", title: "Other specified joint disorders" },
+    { code: "M25.9", title: "Joint disorder, unspecified" }
+  ]},
+
+  { code: "M30", chapter: "Ch13", block: "M30-M36 Systemic connective tissue disorders", title: "Polyarteritis nodosa and related conditions", excludes: ["hypersensitivity angiitis (M31.0); Wegener granulomatosis (M31.3)"], subcodes: [
+    { code: "M30.0", title: "Polyarteritis nodosa" },
+    { code: "M30.1", title: "Polyarteritis with lung involvement [Churg-Strauss]" },
+    { code: "M30.2", title: "Juvenile polyarteritis" },
+    { code: "M30.3", title: "Mucocutaneous lymph node syndrome [Kawasaki]" },
+    { code: "M30.8", title: "Other conditions related to polyarteritis nodosa" }
+  ]},
+  { code: "M31", chapter: "Ch13", block: "M30-M36 Systemic connective tissue disorders", title: "Other necrotizing vasculopathies", excludes: ["leukocytoclastic vasculitis (M31.0); livedoid vasculitis (I73.8); Schönlein-Henoch purpura (D69.0); serum sickness (T80.6); urticarial vasculitis (L50.8)"], subcodes: [
+    { code: "M31.0", title: "Hypersensitivity angiitis (Goodpasture syndrome)" },
+    { code: "M31.1", title: "Thrombotic microangiopathy (Thrombotic thrombocytopenic purpura)" },
+    { code: "M31.2", title: "Lethal midline granuloma" },
+    { code: "M31.3", title: "Wegener granulomatosis (Necrotizing respiratory granulomatosis)" },
+    { code: "M31.4", title: "Aortic arch syndrome [Takayasu]" },
+    { code: "M31.5", title: "Giant cell arteritis with polymyalgia rheumatica" },
+    { code: "M31.6", title: "Other giant cell arteritis (Temporal arteritis)" },
+    { code: "M31.7", title: "Microscopic polyangiitis" },
+    { code: "M31.8", title: "Other specified necrotizing vasculopathies" },
+    { code: "M31.9", title: "Necrotizing vasculopathy, unspecified" }
+  ]},
+  { code: "M32", chapter: "Ch13", block: "M30-M36 Systemic connective tissue disorders", title: "Systemic lupus erythematosus", excludes: ["lupus erythematosus (discoid)(local) (L93.-)"], subcodes: [
+    { code: "M32.0", title: "Drug-induced systemic lupus erythematosus" },
+    { code: "M32.1*", title: "Systemic lupus erythematosus with organ or system involvement (Endocarditis in Libman-Sacks disease (I39.8*); Glomerular disease in SLE (N08.5*); Lung involvement in SLE (J99.1*); Pericarditis in SLE (I32.8*); Tubulo-interstitial nephropathy in SLE (N16.4*))" },
+    { code: "M32.8", title: "Other forms of systemic lupus erythematosus" },
+    { code: "M32.9", title: "Systemic lupus erythematosus, unspecified" }
+  ]},
+  { code: "M33", chapter: "Ch13", block: "M30-M36 Systemic connective tissue disorders", title: "Dermatopolymyositis", subcodes: [
+    { code: "M33.0", title: "Juvenile dermatomyositis" },
+    { code: "M33.1", title: "Other dermatomyositis" },
+    { code: "M33.2", title: "Polymyositis" },
+    { code: "M33.9", title: "Dermatopolymyositis, unspecified" }
+  ]},
+  { code: "M34", chapter: "Ch13", block: "M30-M36 Systemic connective tissue disorders", title: "Systemic sclerosis", excludes: ["scleroderma: localized (L94.0), neonatal (P83.8)"], subcodes: [
+    { code: "M34.0", title: "Progressive systemic sclerosis" },
+    { code: "M34.1", title: "CR(E)ST syndrome (Calcinosis, Raynaud phenomenon, oesophageal dysfunction, sclerodactyly, telangiectasia)" },
+    { code: "M34.2", title: "Systemic sclerosis induced by drug and chemical" },
+    { code: "M34.8", title: "Other forms of systemic sclerosis (Systemic sclerosis with: lung involvement (J99.1*), myopathy (G73.7*))" },
+    { code: "M34.9", title: "Systemic sclerosis, unspecified" }
+  ]},
+  { code: "M35", chapter: "Ch13", block: "M30-M36 Systemic connective tissue disorders", title: "Other systemic involvement of connective tissue", excludes: ["reactive arthropathies (M02.-); systemic lupus erythematosus (M32.-)"], subcodes: [
+    { code: "M35.0", title: "Sicca syndrome [Sjögren] (Keratoconjunctivitis sicca in Sjögren syndrome (H19.3*); Lung involvement in Sjögren syndrome (J99.1*); Myopathy in Sjögren syndrome (G73.7*); Tubulo-interstitial nephropathy in Sjögren syndrome (N16.4*))" },
+    { code: "M35.1", title: "Other overlap syndromes" },
+    { code: "M35.2", title: "Behçet disease" },
+    { code: "M35.3", title: "Polymyalgia rheumatica", excludes: ["with giant cell arteritis (M31.5)"] },
+    { code: "M35.4", title: "Diffuse (eosinophilic) fasciitis" },
+    { code: "M35.5", title: "Multifocal fibrosclerosis" },
+    { code: "M35.6", title: "Relapsing panniculitis [Weber-Christian]", excludes: ["lupus panniculitis (L93.2)"] },
+    { code: "M35.7", title: "Hypermobility syndrome (Familial ligamentous laxity)" },
+    { code: "M35.8", title: "Other specified systemic involvement of connective tissue" },
+    { code: "M35.9", title: "Systemic involvement of connective tissue, unspecified" }
+  ]},
+  { code: "M36*", chapter: "Ch13", block: "M30-M36 Systemic connective tissue disorders", title: "Systemic disorders of connective tissue in diseases classified elsewhere", subcodes: [
+    { code: "M36.0*", title: "Dermato(poly)myositis in neoplastic disease (C00-D48†)" },
+    { code: "M36.1*", title: "Arthropathy in neoplastic disease (C00-D48†)" },
+    { code: "M36.2*", title: "Haemophilic arthropathy (D66-D68†)" },
+    { code: "M36.3*", title: "Arthropathy in other blood diseases (D50-D76†)" },
+    { code: "M36.4*", title: "Arthropathy in hypersensitivity reactions classified elsewhere" },
+    { code: "M36.8*", title: "Systemic disorders of connective tissue in other diseases classified elsewhere (Systemic disorders of connective tissue in: ochronosis (E70.2†), hypogammaglobulinaemia (D80.-†))" }
+  ]},
+
+  { code: "M40", chapter: "Ch13", block: "M40-M43 Deforming dorsopathies", title: "Kyphosis and lordosis", excludes: ["kyphoscoliosis (M41.-)"], subcodes: [
+    { code: "M40.0", title: "Postural kyphosis" },
+    { code: "M40.1", title: "Other secondary kyphosis" },
+    { code: "M40.2", title: "Other and unspecified kyphosis" },
+    { code: "M40.3", title: "Other lordosis (Acquired lordosis)" },
+    { code: "M40.4", title: "Other and unspecified lordosis" },
+    { code: "M40.5", title: "Lordosis, unspecified" }
+  ]},
+  { code: "M41", chapter: "Ch13", block: "M40-M43 Deforming dorsopathies", title: "Scoliosis", excludes: ["congenital scoliosis (Q67.5), postural (Q76.3)"], subcodes: [
+    { code: "M41.0", title: "Infantile idiopathic scoliosis" },
+    { code: "M41.1", title: "Juvenile idiopathic scoliosis" },
+    { code: "M41.2", title: "Other idiopathic scoliosis" },
+    { code: "M41.3", title: "Thoracogenic scoliosis" },
+    { code: "M41.4", title: "Neuromuscular scoliosis" },
+    { code: "M41.5", title: "Other secondary scoliosis" },
+    { code: "M41.8", title: "Other forms of scoliosis" },
+    { code: "M41.9", title: "Scoliosis, unspecified" }
+  ]},
+  { code: "M42", chapter: "Ch13", block: "M40-M43 Deforming dorsopathies", title: "Spinal osteochondrosis", subcodes: [
+    { code: "M42.0", title: "Juvenile osteochondrosis of spine (Scheuermann disease)", excludes: ["kyphosis due to osteochondrosis (M40.0)"] },
+    { code: "M42.1", title: "Adult osteochondrosis of spine" },
+    { code: "M42.9", title: "Spinal osteochondrosis, unspecified" }
+  ]},
+  { code: "M43", chapter: "Ch13", block: "M40-M43 Deforming dorsopathies", title: "Other deforming dorsopathies", excludes: ["congenital spondylolisthesis and spondylolysis (Q76.2)"], subcodes: [
+    { code: "M43.0", title: "Spondylolysis" },
+    { code: "M43.1", title: "Spondylolisthesis" },
+    { code: "M43.2", title: "Other fusion of spine" },
+    { code: "M43.3", title: "Recurrent atlantoaxial subluxation with myelopathy" },
+    { code: "M43.4", title: "Other recurrent atlantoaxial subluxation" },
+    { code: "M43.5", title: "Other recurrent vertebral subluxation" },
+    { code: "M43.6", title: "Torticollis", excludes: ["congenital torticollis (Q68.0); current injury - see injury of spine by body region; psychogenic torticollis (F45.8); spasmodic torticollis (G24.3)" ] },
+    { code: "M43.8", title: "Other specified deforming dorsopathies" },
+    { code: "M43.9", title: "Deforming dorsopathy, unspecified (Curvature of spine NOS)" }
+  ]},
+
+  { code: "M45", chapter: "Ch13", block: "M45-M49 Spondylopathies", title: "Ankylosing spondylitis (Rheumatoid arthritis of spine)", excludes: ["Behçet disease (M35.2)"] },
+  { code: "M46", chapter: "Ch13", block: "M45-M49 Spondylopathies", title: "Other inflammatory spondylopathies", subcodes: [
+    { code: "M46.0", title: "Spinal enthesopathy" },
+    { code: "M46.1", title: "Sacroiliitis, not elsewhere classified" },
+    { code: "M46.2", title: "Osteomyelitis of vertebra" },
+    { code: "M46.3", title: "Infection of intervertebral disc (pyogenic)" },
+    { code: "M46.4", title: "Discitis, unspecified" },
+    { code: "M46.5", title: "Other infective spondylopathies" },
+    { code: "M46.8", title: "Other specified inflammatory spondylopathies" },
+    { code: "M46.9", title: "Inflammatory spondylopathy, unspecified" }
+  ]},
+  { code: "M47", chapter: "Ch13", block: "M45-M49 Spondylopathies", title: "Spondylosis", excludes: ["spondylolisthesis (M43.1); spondylolysis (M43.0)"], subcodes: [
+    { code: "M47.0*", title: "Anterior spinal and vertebral artery compression syndromes (G99.2*)" },
+    { code: "M47.1", title: "Other spondylosis with myelopathy" },
+    { code: "M47.2", title: "Other spondylosis with radiculopathy" },
+    { code: "M47.8", title: "Other spondylosis" },
+    { code: "M47.9", title: "Spondylosis, unspecified" }
+  ]},
+  { code: "M48", chapter: "Ch13", block: "M45-M49 Spondylopathies", title: "Other spondylopathies", subcodes: [
+    { code: "M48.0", title: "Spinal stenosis (Caudal spinal stenosis)" },
+    { code: "M48.1", title: "Ankylosing hyperostosis [Forestier]" },
+    { code: "M48.2", title: "Kissing spine" },
+    { code: "M48.3", title: "Traumatic spondylopathy" },
+    { code: "M48.4", title: "Fatigue fracture of vertebra (Stress fracture of vertebra)" },
+    { code: "M48.5", title: "Collapsed vertebra, not elsewhere classified (Collapsed vertebra NOS; Wedging of vertebra NOS)", excludes: ["current injury - see fracture of spine by body region; collapsed vertebra in osteoporosis (M80.-)"] },
+    { code: "M48.8", title: "Other specified spondylopathies (Ossification of posterior longitudinal ligament)" },
+    { code: "M48.9", title: "Spondylopathy, unspecified" }
+  ]},
+  { code: "M49*", chapter: "Ch13", block: "M45-M49 Spondylopathies", title: "Spondylopathies in diseases classified elsewhere", subcodes: [
+    { code: "M49.0*", title: "Tuberculosis of spine (A18.0†) (Pott curvature)" },
+    { code: "M49.1*", title: "Brucella spondylitis (A23.-†)" },
+    { code: "M49.2*", title: "Enterobacterial spondylitis (A01-A04†)" },
+    { code: "M49.3*", title: "Spondylopathy in other infectious and parasitic diseases classified elsewhere" },
+    { code: "M49.4*", title: "Neuropathic spondylopathy (Neuropathic spondylopathy in: diabetic neuropathy (E10-E14† with common fourth character .4), syringomyelia and syringobulbia (G95.0†), tabes dorsalis (A52.1†))" },
+    { code: "M49.5*", title: "Collapsed vertebra in diseases classified elsewhere (Collapsed vertebra in: neoplastic disease (C00-D48†), schistosomiasis (B65.-†))" },
+    { code: "M49.8*", title: "Spondylopathy in other diseases classified elsewhere" }
+  ]},
+
+  { code: "M50", chapter: "Ch13", block: "M50-M54 Other dorsopathies", title: "Cervical disc disorders", subcodes: [
+    { code: "M50.0*", title: "Cervical disc disorder with myelopathy (G99.2*)" },
+    { code: "M50.1", title: "Cervical disc disorder with radiculopathy" },
+    { code: "M50.2", title: "Other cervical disc displacement" },
+    { code: "M50.3", title: "Other cervical disc degeneration" },
+    { code: "M50.8", title: "Other cervical disc disorders" },
+    { code: "M50.9", title: "Cervical disc disorder, unspecified" }
+  ]},
+  { code: "M51", chapter: "Ch13", block: "M50-M54 Other dorsopathies", title: "Other intervertebral disc disorders", subcodes: [
+    { code: "M51.0*", title: "Lumbar and other intervertebral disc disorders with myelopathy (G99.2*)" },
+    { code: "M51.1", title: "Lumbar and other intervertebral disc disorders with radiculopathy (Sciatica due to intervertebral disc disorder)" },
+    { code: "M51.2", title: "Other specified intervertebral disc displacement (Lumbago due to displacement of intervertebral disc)" },
+    { code: "M51.3", title: "Other specified intervertebral disc degeneration" },
+    { code: "M51.4", title: "Schmorl nodes" },
+    { code: "M51.8", title: "Other specified intervertebral disc disorders" },
+    { code: "M51.9", title: "Intervertebral disc disorder, unspecified" }
+  ]},
+  { code: "M53", chapter: "Ch13", block: "M50-M54 Other dorsopathies", title: "Other dorsopathies, not elsewhere classified", excludes: ["intervertebral disc disorders (M50-M51); spondylolysis and spondylolisthesis (M43.0-M43.1)"], subcodes: [
+    { code: "M53.0", title: "Cervicocranial syndrome (Posterior cervical sympathetic syndrome)" },
+    { code: "M53.1", title: "Cervicobrachial syndrome" },
+    { code: "M53.2", title: "Spinal instabilities" },
+    { code: "M53.3", title: "Sacrococcygeal disorders, not elsewhere classified (Coccygodynia)" },
+    { code: "M53.8", title: "Other specified dorsopathies" },
+    { code: "M53.9", title: "Dorsopathy, unspecified" }
+  ]},
+  { code: "M54", chapter: "Ch13", block: "M50-M54 Other dorsopathies", title: "Dorsalgia", excludes: ["psychogenic dorsalgia (F45.4)"], subcodes: [
+    { code: "M54.0", title: "Panniculitis affecting regions of neck and back" },
+    { code: "M54.1", title: "Radiculopathy (Neuritis or radiculitis: brachial, lumbar, lumbosacral, thoracic NOS; Radiculitis NOS)", excludes: ["neuralgia and neuritis NOS (M79.2)"] },
+    { code: "M54.2", title: "Cervicalgia (Neck pain)" },
+    { code: "M54.3", title: "Sciatica", excludes: ["lesion of sciatic nerve (G57.0); sciatica due to intervertebral disc disorder (M51.1)"] },
+    { code: "M54.4", title: "Lumbago with sciatica", excludes: ["due to intervertebral disc displacement (M51.1)"] },
+    { code: "M54.5", title: "Low back pain (Loin pain; Lumbago NOS)", excludes: ["lumbago due to intervertebral disc displacement (M51.2)"] },
+    { code: "M54.6", title: "Pain in thoracic spine" },
+    { code: "M54.8", title: "Other dorsalgia" },
+    { code: "M54.9", title: "Dorsalgia, unspecified (Backache NOS)" }
+  ]},
+
+  { code: "M60", chapter: "Ch13", block: "M60-M63 Disorders of muscles", title: "Myositis", excludes: ["dermatopolymyositis (M33.-); inclusion body myositis (G72.4); myositis: ossificans (M61.0-M61.1), tropical (M60.1)"], subcodes: [
+    { code: "M60.0", title: "Infective myositis (Tropical pyomyositis)" },
+    { code: "M60.1", title: "Interstitial myositis" },
+    { code: "M60.2", title: "Foreign body granuloma of soft tissue, not elsewhere classified", excludes: ["foreign body granuloma of skin and subcutaneous tissue (L92.3)"] },
+    { code: "M60.8", title: "Other myositis" },
+    { code: "M60.9", title: "Myositis, unspecified" }
+  ]},
+  { code: "M61", chapter: "Ch13", block: "M60-M63 Disorders of muscles", title: "Calcification and ossification of muscle", subcodes: [
+    { code: "M61.0", title: "Myositis ossificans traumatica" },
+    { code: "M61.1", title: "Myositis ossificans progressiva (Fibrodysplasia ossificans progressiva)" },
+    { code: "M61.2", title: "Paralytic calcification and ossification of muscle" },
+    { code: "M61.3", title: "Calcification and ossification of muscle associated with burns" },
+    { code: "M61.4", title: "Other calcification of muscle" },
+    { code: "M61.5", title: "Other ossification of muscle" },
+    { code: "M61.9", title: "Calcification and ossification of muscle, unspecified" }
+  ]},
+  { code: "M62", chapter: "Ch13", block: "M60-M63 Disorders of muscles", title: "Other disorders of muscle", excludes: ["cramp and spasm (R25.2); myasthenia gravis (G70.0); myopathies (G71-G72); stiff-man syndrome (G25.8)"], subcodes: [
+    { code: "M62.0", title: "Diastasis of muscle" },
+    { code: "M62.1", title: "Other rupture of muscle (nontraumatic)", excludes: ["traumatic rupture of muscle - see injury of muscle by body region"] },
+    { code: "M62.2", title: "Ischaemic infarction of muscle (Compartment syndrome, nontraumatic)" },
+    { code: "M62.3", title: "Immobility syndrome (paraplegic)" },
+    { code: "M62.4", title: "Contracture of muscle (Contracture of tendon (sheath))" },
+    { code: "M62.5", title: "Muscle wasting and atrophy, not elsewhere classified (Disuse atrophy NOS)" },
+    { code: "M62.6", title: "Muscle strain" },
+    { code: "M62.8", title: "Other specified disorders of muscle (Muscle (sheath) hernia)" },
+    { code: "M62.9", title: "Disorder of muscle, unspecified" }
+  ]},
+  { code: "M63*", chapter: "Ch13", block: "M60-M63 Disorders of muscles", title: "Disorders of muscle in diseases classified elsewhere", subcodes: [
+    { code: "M63.0*", title: "Myositis in bacterial diseases classified elsewhere (Myositis in: leprosy (A30.-†), syphilis (A52.7†))" },
+    { code: "M63.1*", title: "Myositis in protozoal and parasitic diseases classified elsewhere (Myositis in: cysticercosis (B69.8†), schistosomiasis (B65.-†), toxoplasmosis (B58.8†), trichinellosis (B75†))" },
+    { code: "M63.2*", title: "Myositis in other infectious diseases classified elsewhere (Myositis in mycosis (B35-B49†))" },
+    { code: "M63.3*", title: "Myositis in sarcoidosis (D86.8†)" },
+    { code: "M63.8*", title: "Other disorders of muscle in diseases classified elsewhere" }
+  ]},
+
+  { code: "M65", chapter: "Ch13", block: "M65-M68 Disorders of synovium and tendon", title: "Synovitis and tenosynovitis", excludes: ["chronic crepitant synovitis of hand and wrist (M70.0); contracture of tendon (sheath) (M62.4); current injury - see injury of tendon by body region; villonodular synovitis (pigmented) (M12.2)"], subcodes: [
+    { code: "M65.0", title: "Abscess of tendon sheath" },
+    { code: "M65.1", title: "Other infective (teno)synovitis" },
+    { code: "M65.2", title: "Calcific tendinitis", excludes: ["of shoulder (M75.3); specified tendon (M65.8)"] },
+    { code: "M65.3", title: "Trigger finger (Nodular tendinous disease)" },
+    { code: "M65.4", title: "Radial styloid tenosynovitis [de Quervain]" },
+    { code: "M65.8", title: "Other synovitis and tenosynovitis" },
+    { code: "M65.9", title: "Synovitis and tenosynovitis, unspecified" }
+  ]},
+  { code: "M66", chapter: "Ch13", block: "M65-M68 Disorders of synovium and tendon", title: "Spontaneous rupture of synovium and tendon", excludes: ["where rupture occurs when tendon is stressed or injured - see injury of tendon by body region"], subcodes: [
+    { code: "M66.0", title: "Rupture of popliteal cyst" },
+    { code: "M66.1", title: "Rupture of synovium" },
+    { code: "M66.2", title: "Spontaneous rupture of extensor tendons" },
+    { code: "M66.3", title: "Spontaneous rupture of flexor tendons" },
+    { code: "M66.4", title: "Spontaneous rupture of other tendons" },
+    { code: "M66.5", title: "Spontaneous rupture of unspecified tendon" }
+  ]},
+  { code: "M67", chapter: "Ch13", block: "M65-M68 Disorders of synovium and tendon", title: "Other disorders of synovium and tendon", excludes: ["fibromatosis (palmar fascial) [Dupuytren] (M72.0); xanthomatosis localized to tendon (E78.2)"], subcodes: [
+    { code: "M67.0", title: "Short Achilles tendon (acquired)" },
+    { code: "M67.1", title: "Other contracture of tendon (sheath)" },
+    { code: "M67.2", title: "Synovial hypertrophy, not elsewhere classified", excludes: ["with villonodular synovitis (M12.2)"] },
+    { code: "M67.3", title: "Transient synovitis", excludes: ["of hip (M24.8)"] },
+    { code: "M67.4", title: "Ganglion" },
+    { code: "M67.8", title: "Other specified disorders of synovium and tendon" },
+    { code: "M67.9", title: "Disorder of synovium and tendon, unspecified" }
+  ]},
+  { code: "M68*", chapter: "Ch13", block: "M65-M68 Disorders of synovium and tendon", title: "Disorders of synovium and tendon in diseases classified elsewhere", subcodes: [
+    { code: "M68.0*", title: "Synovitis and tenosynovitis in bacterial diseases classified elsewhere (Synovitis and tenosynovitis in: gonorrhoea (A54.4†), syphilis (A52.7†), tuberculosis (A18.0†))" },
+    { code: "M68.8*", title: "Other disorders of synovium and tendon in diseases classified elsewhere" }
+  ]},
+
+  { code: "M70", chapter: "Ch13", block: "M70-M79 Other soft tissue disorders", title: "Soft tissue disorders related to use, overuse and pressure", excludes: ["bursitis of shoulder (M75.5); enthesopathies (M76-M77); pressure area (L89.-)"], subcodes: [
+    { code: "M70.0", title: "Chronic crepitant synovitis of hand and wrist" },
+    { code: "M70.1", title: "Bursitis of hand" },
+    { code: "M70.2", title: "Olecranon bursitis" },
+    { code: "M70.3", title: "Other bursitis of elbow" },
+    { code: "M70.4", title: "Prepatellar bursitis" },
+    { code: "M70.5", title: "Other bursitis of knee" },
+    { code: "M70.6", title: "Trochanteric bursitis (Gluteal tendinitis)" },
+    { code: "M70.7", title: "Other bursitis of hip" },
+    { code: "M70.8", title: "Other soft tissue disorders related to use, overuse and pressure" },
+    { code: "M70.9", title: "Unspecified soft tissue disorder related to use, overuse and pressure" }
+  ]},
+  { code: "M71", chapter: "Ch13", block: "M70-M79 Other soft tissue disorders", title: "Other bursopathies", excludes: ["bursitis related to use, overuse and pressure (M70.-); rheumatoid bursitis (M06.2)"], subcodes: [
+    { code: "M71.0", title: "Abscess of bursa" },
+    { code: "M71.1", title: "Other infective bursitis" },
+    { code: "M71.2", title: "Synovial cyst of popliteal space [Baker]", excludes: ["with rupture (M66.0)"] },
+    { code: "M71.3", title: "Other bursal cyst" },
+    { code: "M71.4", title: "Calcium deposit in bursa", excludes: ["of shoulder (M75.3)"] },
+    { code: "M71.5", title: "Other bursitis, not elsewhere classified", excludes: ["bursitis: NOS (M71.9), subacromial (M75.5), subcoracoid (M75.5), subdeltoid (M75.5), tibial collateral (M76.4)" ] },
+    { code: "M71.8", title: "Other specified bursopathies" },
+    { code: "M71.9", title: "Bursopathy, unspecified (Bursitis NOS)" }
+  ]},
+  { code: "M72", chapter: "Ch13", block: "M70-M79 Other soft tissue disorders", title: "Fibroblastic disorders", excludes: ["retroperitoneal fibromatosis (D48.4)"], subcodes: [
+    { code: "M72.0", title: "Palmar fascial fibromatosis [Dupuytren]" },
+    { code: "M72.1", title: "Knuckle pads" },
+    { code: "M72.2", title: "Plantar fascial fibromatosis (Plantar fasciitis)" },
+    { code: "M72.4", title: "Pseudosarcomatous fibromatosis" },
+    { code: "M72.6", title: "Necrotizing fasciitis" },
+    { code: "M72.8", title: "Other fibroblastic disorders (Abscess of fascia; Fasciitis NOS)" },
+    { code: "M72.9", title: "Fibroblastic disorder, unspecified (Fasciitis NOS; Fibromatosis NOS)" }
+  ]},
+  { code: "M73*", chapter: "Ch13", block: "M70-M79 Other soft tissue disorders", title: "Soft tissue disorders in diseases classified elsewhere", subcodes: [
+    { code: "M73.0*", title: "Gonococcal bursitis (A54.4†)" },
+    { code: "M73.1*", title: "Syphilitic bursitis (A52.7†)" },
+    { code: "M73.8*", title: "Other soft tissue disorders in diseases classified elsewhere" }
+  ]},
+  { code: "M75", chapter: "Ch13", block: "M70-M79 Other soft tissue disorders", title: "Shoulder lesions", excludes: ["hand-shoulder syndrome (M89.0)"], subcodes: [
+    { code: "M75.0", title: "Adhesive capsulitis of shoulder (Frozen shoulder; Periarthritis of shoulder)" },
+    { code: "M75.1", title: "Rotator cuff syndrome (Rotator cuff tear or rupture, not specified as traumatic; Supraspinatus syndrome)" },
+    { code: "M75.2", title: "Bicipital tendinitis" },
+    { code: "M75.3", title: "Calcific tendinitis of shoulder" },
+    { code: "M75.4", title: "Impingement syndrome of shoulder" },
+    { code: "M75.5", title: "Bursitis of shoulder" },
+    { code: "M75.8", title: "Other shoulder lesions" },
+    { code: "M75.9", title: "Shoulder lesion, unspecified" }
+  ]},
+  { code: "M76", chapter: "Ch13", block: "M70-M79 Other soft tissue disorders", title: "Enthesopathies of lower limb, excluding foot", excludes: ["bursitis related to use, overuse and pressure (M70.-)"], subcodes: [
+    { code: "M76.0", title: "Gluteal tendinitis" },
+    { code: "M76.1", title: "Psoas tendinitis" },
+    { code: "M76.2", title: "Iliac crest spur" },
+    { code: "M76.3", title: "Iliotibial band syndrome" },
+    { code: "M76.4", title: "Tibial collateral bursitis [Pellegrini-Stieda]" },
+    { code: "M76.5", title: "Patellar tendinitis" },
+    { code: "M76.6", title: "Achilles tendinitis (Achilles bursitis)" },
+    { code: "M76.7", title: "Peroneal tendinitis" },
+    { code: "M76.8", title: "Other enthesopathies of lower limb, excluding foot (Anterior tibial syndrome)" },
+    { code: "M76.9", title: "Enthesopathy of lower limb, unspecified" }
+  ]},
+  { code: "M77", chapter: "Ch13", block: "M70-M79 Other soft tissue disorders", title: "Other enthesopathies", excludes: ["bursitis related to use, overuse and pressure (M70.-); calcific tendinitis: NOS (M65.2), of shoulder (M75.3); spinal enthesopathy (M46.0)"], subcodes: [
+    { code: "M77.0", title: "Medial epicondylitis (Golfer's elbow)" },
+    { code: "M77.1", title: "Lateral epicondylitis (Tennis elbow)" },
+    { code: "M77.2", title: "Periarthritis of wrist" },
+    { code: "M77.3", title: "Calcaneal spur" },
+    { code: "M77.4", title: "Metatarsalgia" },
+    { code: "M77.5", title: "Other enthesopathy of foot" },
+    { code: "M77.8", title: "Other enthesopathies, not elsewhere classified" },
+    { code: "M77.9", title: "Enthesopathy, unspecified (Bone spur NOS; Capsulitis NOS; Periarthritis NOS; Tendinitis NOS)" }
+  ]},
+  { code: "M79", chapter: "Ch13", block: "M70-M79 Other soft tissue disorders", title: "Other soft tissue disorders, not elsewhere classified", excludes: ["psychogenic rheumatism (F45.4); soft tissue pain, psychogenic (F45.4)"], subcodes: [
+    { code: "M79.0", title: "Rheumatism, unspecified (Fibrositis)", excludes: ["polymyalgia rheumatica (M35.3)"] },
+    { code: "M79.1", title: "Myalgia", excludes: ["myositis (M60.-)"] },
+    { code: "M79.2", title: "Neuralgia and neuritis, unspecified", excludes: ["mononeuropathy (G56-G58); radiculitis NOS (M54.1); sciatica (M54.3-M54.4)" ] },
+    { code: "M79.3", title: "Panniculitis, unspecified", excludes: ["panniculitis: affecting regions of neck and back (M54.0), lupus (L93.2), relapsing [Weber-Christian] (M35.6)" ] },
+    { code: "M79.4", title: "Hypertrophy of (infrapatellar) fat pad" },
+    { code: "M79.5", title: "Residual foreign body in soft tissue", excludes: ["foreign body granuloma of skin and subcutaneous tissue (L92.3); residual foreign body in: bone (M87.8), soft tissue of other sites (see foreign body by site)" ] },
+    { code: "M79.6", title: "Pain in limb" },
+    { code: "M79.7", title: "Fibromyalgia (Fibromyositis; Myofibrositis)" },
+    { code: "M79.8", title: "Other specified soft tissue disorders" },
+    { code: "M79.9", title: "Soft tissue disorder, unspecified" }
+  ]},
+
+  { code: "M80", chapter: "Ch13", block: "M80-M85 Disorders of bone density and structure", title: "Osteoporosis with pathological fracture", excludes: ["collapsed vertebra NOS (M48.5); pathological fracture NOS (M84.4); wedge compression fracture NOS (M48.5)"], subcodes: [
+    { code: "M80.0", title: "Postmenopausal osteoporosis with pathological fracture" },
+    { code: "M80.1", title: "Postoophorectomy osteoporosis with pathological fracture" },
+    { code: "M80.2", title: "Osteoporosis of disuse with pathological fracture" },
+    { code: "M80.3", title: "Postsurgical malabsorption osteoporosis with pathological fracture" },
+    { code: "M80.4", title: "Drug-induced osteoporosis with pathological fracture" },
+    { code: "M80.5", title: "Idiopathic osteoporosis with pathological fracture" },
+    { code: "M80.8", title: "Other osteoporosis with pathological fracture" },
+    { code: "M80.9", title: "Unspecified osteoporosis with pathological fracture" }
+  ]},
+  { code: "M81", chapter: "Ch13", block: "M80-M85 Disorders of bone density and structure", title: "Osteoporosis without pathological fracture", excludes: ["with pathological fracture (M80.-)"], subcodes: [
+    { code: "M81.0", title: "Postmenopausal osteoporosis" },
+    { code: "M81.1", title: "Postoophorectomy osteoporosis" },
+    { code: "M81.2", title: "Osteoporosis of disuse" },
+    { code: "M81.3", title: "Postsurgical malabsorption osteoporosis" },
+    { code: "M81.4", title: "Drug-induced osteoporosis" },
+    { code: "M81.5", title: "Idiopathic osteoporosis" },
+    { code: "M81.6", title: "Localized osteoporosis [Lequesne]" },
+    { code: "M81.8", title: "Other osteoporosis (Senile osteoporosis)" },
+    { code: "M81.9", title: "Osteoporosis, unspecified" }
+  ]},
+  { code: "M82*", chapter: "Ch13", block: "M80-M85 Disorders of bone density and structure", title: "Osteoporosis in diseases classified elsewhere", subcodes: [
+    { code: "M82.0*", title: "Osteoporosis in multiple myelomatosis (C90.0†)" },
+    { code: "M82.1*", title: "Osteoporosis in endocrine disorders (E00-E34†)" },
+    { code: "M82.8*", title: "Osteoporosis in other diseases classified elsewhere" }
+  ]},
+  { code: "M83", chapter: "Ch13", block: "M80-M85 Disorders of bone density and structure", title: "Adult osteomalacia", excludes: ["coeliac rickets (K90.0); neonatal hypocalcaemia (P71.1); osteomalacia: infantile and juvenile (E55.0), vitamin-D-resistant (E83.3); rickets (E55.0); renal rickets (N25.0)"], subcodes: [
+    { code: "M83.0", title: "Puerperal osteomalacia" },
+    { code: "M83.1", title: "Senile osteomalacia" },
+    { code: "M83.2", title: "Adult osteomalacia due to malabsorption" },
+    { code: "M83.3", title: "Adult osteomalacia due to malnutrition" },
+    { code: "M83.4", title: "Aluminium bone disease" },
+    { code: "M83.5", title: "Other drug-induced osteomalacia in adults" },
+    { code: "M83.8", title: "Other adult osteomalacia" },
+    { code: "M83.9", title: "Adult osteomalacia, unspecified" }
+  ]},
+  { code: "M84", chapter: "Ch13", block: "M80-M85 Disorders of bone density and structure", title: "Disorders of continuity of bone", excludes: ["fatigue fracture of vertebra (M48.4); stress fracture of vertebra (M48.4)"], subcodes: [
+    { code: "M84.0", title: "Malunion of fracture" },
+    { code: "M84.1", title: "Nonunion of fracture [pseudoarthrosis]" },
+    { code: "M84.2", title: "Delayed union of fracture" },
+    { code: "M84.3", title: "Stress fracture, not elsewhere classified", excludes: ["stress fracture of vertebra (M48.4)"] },
+    { code: "M84.4", title: "Pathological fracture, not elsewhere classified", excludes: ["collapsed vertebra NOS (M48.5); osteoporosis with pathological fracture (M80.-)"] },
+    { code: "M84.8", title: "Other disorders of continuity of bone" },
+    { code: "M84.9", title: "Disorder of continuity of bone, unspecified" }
+  ]},
+  { code: "M85", chapter: "Ch13", block: "M80-M85 Disorders of bone density and structure", title: "Other disorders of bone density and structure", excludes: ["fibrous dysplasia of jaw (K10.8); osteogenesis imperfecta (Q78.0); osteopetrosis (Q78.2); polyostotic fibrous dysplasia (Q78.1)"], subcodes: [
+    { code: "M85.0", title: "Fibrous dysplasia (monostotic)" },
+    { code: "M85.1", title: "Skeletal fluorosis" },
+    { code: "M85.2", title: "Hyperostosis of skull" },
+    { code: "M85.3", title: "Osteitis condensans" },
+    { code: "M85.4", title: "Solitary bone cyst", excludes: ["of jaw (K09.2)"] },
+    { code: "M85.5", title: "Aneurysmal bone cyst", excludes: ["of jaw (K09.2)"] },
+    { code: "M85.6", title: "Other cyst of bone", excludes: ["of jaw (K09.2)"] },
+    { code: "M85.8", title: "Other specified disorders of bone density and structure (Hyperostosis of skeleton; Osteosclerosis, acquired)" },
+    { code: "M85.9", title: "Disorder of bone density and structure, unspecified" }
+  ]},
+
+  { code: "M86", chapter: "Ch13", block: "M86-M90 Other osteopathies", title: "Osteomyelitis", excludes: ["osteomyelitis of: jaw (K10.0), vertebra (M46.2); osteomyelitis (due to): Salmonella (A02.2†), tuberculosis (A18.0†)"], subcodes: [
+    { code: "M86.0", title: "Acute haematogenous osteomyelitis" },
+    { code: "M86.1", title: "Other acute osteomyelitis" },
+    { code: "M86.2", title: "Subacute osteomyelitis" },
+    { code: "M86.3", title: "Chronic multifocal osteomyelitis" },
+    { code: "M86.4", title: "Chronic osteomyelitis with draining sinus" },
+    { code: "M86.5", title: "Other chronic haematogenous osteomyelitis" },
+    { code: "M86.6", title: "Other chronic osteomyelitis" },
+    { code: "M86.8", title: "Other osteomyelitis (Brodie abscess)" },
+    { code: "M86.9", title: "Osteomyelitis, unspecified (Infection of bone NOS; Periostitis with osteomyelitis NOS)" }
+  ]},
+  { code: "M87", chapter: "Ch13", block: "M86-M90 Other osteopathies", title: "Osteonecrosis", excludes: ["osteochondropathies (M91-M93)"], subcodes: [
+    { code: "M87.0", title: "Idiopathic aseptic necrosis of bone" },
+    { code: "M87.1", title: "Osteonecrosis due to drugs" },
+    { code: "M87.2", title: "Osteonecrosis due to previous trauma" },
+    { code: "M87.3", title: "Other secondary osteonecrosis" },
+    { code: "M87.8", title: "Other osteonecrosis" },
+    { code: "M87.9", title: "Osteonecrosis, unspecified" }
+  ]},
+  { code: "M88", chapter: "Ch13", block: "M86-M90 Other osteopathies", title: "Paget disease of bone [osteitis deformans]", subcodes: [
+    { code: "M88.0", title: "Paget disease of skull" },
+    { code: "M88.8", title: "Paget disease of other bones" },
+    { code: "M88.9", title: "Paget disease of bone, unspecified" }
+  ]},
+  { code: "M89", chapter: "Ch13", block: "M86-M90 Other osteopathies", title: "Other disorders of bone", subcodes: [
+    { code: "M89.0", title: "Algoneurodystrophy (Shoulder-hand syndrome; Sudeck atrophy)" },
+    { code: "M89.1", title: "Epiphyseal arrest" },
+    { code: "M89.2", title: "Other disorders of bone development and growth" },
+    { code: "M89.3", title: "Hypertrophy of bone" },
+    { code: "M89.4", title: "Other hypertrophic osteoarthropathy (Marie-Bamberger disease; Pachydermoperiostosis)" },
+    { code: "M89.5", title: "Osteolysis" },
+    { code: "M89.6", title: "Osteopathy after poliomyelitis" },
+    { code: "M89.8", title: "Other specified disorders of bone (Callus of bone; Post-traumatic subperiosteal ossification)" },
+    { code: "M89.9", title: "Disorder of bone, unspecified" }
+  ]},
+  { code: "M90*", chapter: "Ch13", block: "M86-M90 Other osteopathies", title: "Bone disorders in diseases classified elsewhere", subcodes: [
+    { code: "M90.0*", title: "Tuberculosis of bone (A18.0†)", excludes: ["tuberculosis of spine (M49.0*)"] },
+    { code: "M90.1*", title: "Periostitis in other infectious diseases classified elsewhere (Periostitis in secondary syphilis (A51.4†))" },
+    { code: "M90.2*", title: "Osteopathy in other infectious diseases classified elsewhere (Osteomyelitis in: salmonellosis (A02.2†), typhoid fever (A01.0†); Syphilitic osteopathy (A52.7†))" },
+    { code: "M90.3*", title: "Osteonecrosis in caisson disease (T70.3†)" },
+    { code: "M90.4*", title: "Osteonecrosis due to haemoglobinopathy (D50-D64†)" },
+    { code: "M90.5*", title: "Osteonecrosis in other diseases classified elsewhere" },
+    { code: "M90.6*", title: "Osteitis deformans in neoplastic disease (C00-D48†)" },
+    { code: "M90.7*", title: "Fracture of bone in neoplastic disease (C00-D48†)" },
+    { code: "M90.8*", title: "Osteopathy in other diseases classified elsewhere" }
+  ]},
+
+  { code: "M91", chapter: "Ch13", block: "M91-M94 Chondropathies", title: "Juvenile osteochondrosis of hip and pelvis", excludes: ["slipped upper femoral epiphysis (non-traumatic) (M93.0)"], subcodes: [
+    { code: "M91.0", title: "Juvenile osteochondrosis of pelvis" },
+    { code: "M91.1", title: "Juvenile osteochondrosis of head of femur (Legg-Calvé-Perthes disease)" },
+    { code: "M91.2", title: "Coxa plana" },
+    { code: "M91.3", title: "Pseudocoxalgia" },
+    { code: "M91.8", title: "Other juvenile osteochondrosis of hip and pelvis" },
+    { code: "M91.9", title: "Juvenile osteochondrosis of hip and pelvis, unspecified" }
+  ]},
+  { code: "M92", chapter: "Ch13", block: "M91-M94 Chondropathies", title: "Other juvenile osteochondrosis", subcodes: [
+    { code: "M92.0", title: "Juvenile osteochondrosis of humerus" },
+    { code: "M92.1", title: "Juvenile osteochondrosis of radius and ulna" },
+    { code: "M92.2", title: "Juvenile osteochondrosis of hand" },
+    { code: "M92.3", title: "Other juvenile osteochondrosis of upper limb" },
+    { code: "M92.4", title: "Juvenile osteochondrosis of patella" },
+    { code: "M92.5", title: "Juvenile osteochondrosis of tibia and fibula (Osgood-Schlatter disease; Tibia vara)" },
+    { code: "M92.6", title: "Juvenile osteochondrosis of tarsus (Köhler disease; Sever disease)" },
+    { code: "M92.7", title: "Juvenile osteochondrosis of metatarsus (Freiberg disease)" },
+    { code: "M92.8", title: "Other specified juvenile osteochondrosis" },
+    { code: "M92.9", title: "Juvenile osteochondrosis, unspecified (Apophysitis or epiphysitis or osteochondritis or osteochondrosis: NOS, juvenile NOS)" }
+  ]},
+  { code: "M93", chapter: "Ch13", block: "M91-M94 Chondropathies", title: "Other osteochondropathies", excludes: ["osteochondrosis of spine (M42.-)"], subcodes: [
+    { code: "M93.0", title: "Slipped upper femoral epiphysis (nontraumatic)" },
+    { code: "M93.1", title: "Kienböck disease of adults (Osteochondrosis of adult lunate)" },
+    { code: "M93.2", title: "Osteochondritis dissecans" },
+    { code: "M93.8", title: "Other specified osteochondropathies" },
+    { code: "M93.9", title: "Osteochondropathy, unspecified" }
+  ]},
+  { code: "M94", chapter: "Ch13", block: "M91-M94 Chondropathies", title: "Other disorders of cartilage", subcodes: [
+    { code: "M94.0", title: "Chondrocostal junction syndrome [Tietze]" },
+    { code: "M94.1", title: "Relapsing polychondritis" },
+    { code: "M94.2", title: "Chondromalacia", excludes: ["chondromalacia patellae (M22.4)"] },
+    { code: "M94.3", title: "Chondrolysis" },
+    { code: "M94.8", title: "Other specified disorders of cartilage" },
+    { code: "M94.9", title: "Disorder of cartilage, unspecified" }
+  ]},
+
+  { code: "M95", chapter: "Ch13", block: "M95-M99 Other disorders of the musculoskeletal system and connective tissue", title: "Other acquired deformities of musculoskeletal system and connective tissue", excludes: ["acquired deformities of limbs (M20-M21); dentofacial anomalies (K07.-); deformity of spine (M40-M43); flat foot, acquired (M21.4)"], subcodes: [
+    { code: "M95.0", title: "Acquired deformity of nose (Saddle nose)" },
+    { code: "M95.1", title: "Cauliflower ear" },
+    { code: "M95.2", title: "Other acquired deformity of head" },
+    { code: "M95.3", title: "Acquired deformity of neck" },
+    { code: "M95.4", title: "Acquired deformity of chest and rib" },
+    { code: "M95.5", title: "Acquired deformity of pelvis" },
+    { code: "M95.8", title: "Other specified acquired deformities of musculoskeletal system" },
+    { code: "M95.9", title: "Acquired deformity of musculoskeletal system, unspecified" }
+  ]},
+  { code: "M96", chapter: "Ch13", block: "M95-M99 Other disorders of the musculoskeletal system and connective tissue", title: "Postprocedural musculoskeletal disorders, not elsewhere classified", excludes: ["osteoporosis: drug-induced (M81.4), postsurgical malabsorption (M81.3); pseudarthrosis after fusion or arthrodesis (M96.0)"], subcodes: [
+    { code: "M96.0", title: "Pseudarthrosis after fusion or arthrodesis" },
+    { code: "M96.1", title: "Postlaminectomy syndrome, not elsewhere classified" },
+    { code: "M96.2", title: "Postradiation kyphosis" },
+    { code: "M96.3", title: "Postlaminectomy kyphosis" },
+    { code: "M96.4", title: "Postsurgical lordosis" },
+    { code: "M96.5", title: "Postradiation scoliosis" },
+    { code: "M96.6", title: "Fracture of bone following insertion of orthopaedic implant, joint prosthesis, or bone plate", excludes: ["complication of internal orthopaedic devices, implants and grafts (T84.-)"] },
+    { code: "M96.8", title: "Other postprocedural musculoskeletal disorders" },
+    { code: "M96.9", title: "Postprocedural musculoskeletal disorder, unspecified" }
+  ]},
+  { code: "M99", chapter: "Ch13", block: "M95-M99 Other disorders of the musculoskeletal system and connective tissue", title: "Biomechanical lesions, not elsewhere classified", excludes: ["biomechanical lesions of: extremities (M20-M25), spine (M40-M54)"], subcodes: [
+    { code: "M99.0", title: "Segmental and somatic dysfunction" },
+    { code: "M99.1", title: "Subluxation complex (vertebral)" },
+    { code: "M99.2", title: "Subluxation stenosis of neural canal" },
+    { code: "M99.3", title: "Osseous stenosis of neural canal" },
+    { code: "M99.4", title: "Connective tissue stenosis of neural canal" },
+    { code: "M99.5", title: "Intervertebral disc stenosis of neural canal" },
+    { code: "M99.6", title: "Osseous and subluxation stenosis of intervertebral foramina" },
+    { code: "M99.7", title: "Connective tissue and disc stenosis of intervertebral foramina" },
+    { code: "M99.8", title: "Other biomechanical lesions" },
+    { code: "M99.9", title: "Biomechanical lesion, unspecified" }
+  ]},
+    { code: "N00", chapter: "Ch14", block: "N00-N08 Glomerular diseases", title: "Acute nephritic syndrome", excludes: ["nephritic syndrome NOS (N05.-)"], subcodes: [
+    { code: "N00.0", title: "Acute nephritic syndrome: Minor glomerular abnormality" },
+    { code: "N00.1", title: "Acute nephritic syndrome: Focal and segmental glomerular lesions" },
+    { code: "N00.2", title: "Acute nephritic syndrome: Diffuse membranous glomerulonephritis" },
+    { code: "N00.3", title: "Acute nephritic syndrome: Diffuse mesangial proliferative glomerulonephritis" },
+    { code: "N00.4", title: "Acute nephritic syndrome: Diffuse endocapillary proliferative glomerulonephritis" },
+    { code: "N00.5", title: "Acute nephritic syndrome: Diffuse mesangiocapillary glomerulonephritis" },
+    { code: "N00.6", title: "Acute nephritic syndrome: Dense deposit disease" },
+    { code: "N00.7", title: "Acute nephritic syndrome: Diffuse crescentic glomerulonephritis" },
+    { code: "N00.8", title: "Acute nephritic syndrome: Other" },
+    { code: "N00.9", title: "Acute nephritic syndrome: Unspecified" }
+  ]},
+  { code: "N01", chapter: "Ch14", block: "N00-N08 Glomerular diseases", title: "Rapidly progressive nephritic syndrome", excludes: ["nephritic syndrome NOS (N05.-)"], subcodes: [
+    { code: "N01.0", title: "Rapidly progressive nephritic syndrome: Minor glomerular abnormality" },
+    { code: "N01.1", title: "Rapidly progressive nephritic syndrome: Focal and segmental glomerular lesions" },
+    { code: "N01.2", title: "Rapidly progressive nephritic syndrome: Diffuse membranous glomerulonephritis" },
+    { code: "N01.3", title: "Rapidly progressive nephritic syndrome: Diffuse mesangial proliferative glomerulonephritis" },
+    { code: "N01.4", title: "Rapidly progressive nephritic syndrome: Diffuse endocapillary proliferative glomerulonephritis" },
+    { code: "N01.5", title: "Rapidly progressive nephritic syndrome: Diffuse mesangiocapillary glomerulonephritis" },
+    { code: "N01.6", title: "Rapidly progressive nephritic syndrome: Dense deposit disease" },
+    { code: "N01.7", title: "Rapidly progressive nephritic syndrome: Diffuse crescentic glomerulonephritis" },
+    { code: "N01.8", title: "Rapidly progressive nephritic syndrome: Other" },
+    { code: "N01.9", title: "Rapidly progressive nephritic syndrome: Unspecified" }
+  ]},
+  { code: "N02", chapter: "Ch14", block: "N00-N08 Glomerular diseases", title: "Recurrent and persistent haematuria", excludes: ["haematuria NOS (R31)"], subcodes: [
+    { code: "N02.0", title: "Recurrent and persistent haematuria: Minor glomerular abnormality" },
+    { code: "N02.1", title: "Recurrent and persistent haematuria: Focal and segmental glomerular lesions" },
+    { code: "N02.2", title: "Recurrent and persistent haematuria: Diffuse membranous glomerulonephritis" },
+    { code: "N02.3", title: "Recurrent and persistent haematuria: Diffuse mesangial proliferative glomerulonephritis" },
+    { code: "N02.4", title: "Recurrent and persistent haematuria: Diffuse endocapillary proliferative glomerulonephritis" },
+    { code: "N02.5", title: "Recurrent and persistent haematuria: Diffuse mesangiocapillary glomerulonephritis" },
+    { code: "N02.6", title: "Recurrent and persistent haematuria: Dense deposit disease" },
+    { code: "N02.7", title: "Recurrent and persistent haematuria: Diffuse crescentic glomerulonephritis" },
+    { code: "N02.8", title: "Recurrent and persistent haematuria: Other" },
+    { code: "N02.9", title: "Recurrent and persistent haematuria: Unspecified" }
+  ]},
+  { code: "N03", chapter: "Ch14", block: "N00-N08 Glomerular diseases", title: "Chronic nephritic syndrome", excludes: ["nephritic syndrome NOS (N05.-)"], subcodes: [
+    { code: "N03.0", title: "Chronic nephritic syndrome: Minor glomerular abnormality" },
+    { code: "N03.1", title: "Chronic nephritic syndrome: Focal and segmental glomerular lesions" },
+    { code: "N03.2", title: "Chronic nephritic syndrome: Diffuse membranous glomerulonephritis" },
+    { code: "N03.3", title: "Chronic nephritic syndrome: Diffuse mesangial proliferative glomerulonephritis" },
+    { code: "N03.4", title: "Chronic nephritic syndrome: Diffuse endocapillary proliferative glomerulonephritis" },
+    { code: "N03.5", title: "Chronic nephritic syndrome: Diffuse mesangiocapillary glomerulonephritis" },
+    { code: "N03.6", title: "Chronic nephritic syndrome: Dense deposit disease" },
+    { code: "N03.7", title: "Chronic nephritic syndrome: Diffuse crescentic glomerulonephritis" },
+    { code: "N03.8", title: "Chronic nephritic syndrome: Other" },
+    { code: "N03.9", title: "Chronic nephritic syndrome: Unspecified" }
+  ]},
+  { code: "N04", chapter: "Ch14", block: "N00-N08 Glomerular diseases", title: "Nephrotic syndrome", excludes: ["congenital nephrotic syndrome (P04.2); diabetic nephropathy (E10-E14† with common fourth character .2); nephrotic syndrome NOS (N05.-)"], subcodes: [
+    { code: "N04.0", title: "Nephrotic syndrome: Minor glomerular abnormality" },
+    { code: "N04.1", title: "Nephrotic syndrome: Focal and segmental glomerular lesions" },
+    { code: "N04.2", title: "Nephrotic syndrome: Diffuse membranous glomerulonephritis" },
+    { code: "N04.3", title: "Nephrotic syndrome: Diffuse mesangial proliferative glomerulonephritis" },
+    { code: "N04.4", title: "Nephrotic syndrome: Diffuse endocapillary proliferative glomerulonephritis" },
+    { code: "N04.5", title: "Nephrotic syndrome: Diffuse mesangiocapillary glomerulonephritis" },
+    { code: "N04.6", title: "Nephrotic syndrome: Dense deposit disease" },
+    { code: "N04.7", title: "Nephrotic syndrome: Diffuse crescentic glomerulonephritis" },
+    { code: "N04.8", title: "Nephrotic syndrome: Other" },
+    { code: "N04.9", title: "Nephrotic syndrome: Unspecified" }
+  ]},
+  { code: "N05", chapter: "Ch14", block: "N00-N08 Glomerular diseases", title: "Unspecified nephritic syndrome", subcodes: [
+    { code: "N05.0", title: "Unspecified nephritic syndrome: Minor glomerular abnormality" },
+    { code: "N05.1", title: "Unspecified nephritic syndrome: Focal and segmental glomerular lesions" },
+    { code: "N05.2", title: "Unspecified nephritic syndrome: Diffuse membranous glomerulonephritis" },
+    { code: "N05.3", title: "Unspecified nephritic syndrome: Diffuse mesangial proliferative glomerulonephritis" },
+    { code: "N05.4", title: "Unspecified nephritic syndrome: Diffuse endocapillary proliferative glomerulonephritis" },
+    { code: "N05.5", title: "Unspecified nephritic syndrome: Diffuse mesangiocapillary glomerulonephritis" },
+    { code: "N05.6", title: "Unspecified nephritic syndrome: Dense deposit disease" },
+    { code: "N05.7", title: "Unspecified nephritic syndrome: Diffuse crescentic glomerulonephritis" },
+    { code: "N05.8", title: "Unspecified nephritic syndrome: Other" },
+    { code: "N05.9", title: "Unspecified nephritic syndrome: Unspecified" }
+  ]},
+  { code: "N06", chapter: "Ch14", block: "N00-N08 Glomerular diseases", title: "Isolated proteinuria with specified morphological lesion", excludes: ["proteinuria NOS (R80)"], subcodes: [
+    { code: "N06.0", title: "Isolated proteinuria: Minor glomerular abnormality" },
+    { code: "N06.1", title: "Isolated proteinuria: Focal and segmental glomerular lesions" },
+    { code: "N06.2", title: "Isolated proteinuria: Diffuse membranous glomerulonephritis" },
+    { code: "N06.3", title: "Isolated proteinuria: Diffuse mesangial proliferative glomerulonephritis" },
+    { code: "N06.4", title: "Isolated proteinuria: Diffuse endocapillary proliferative glomerulonephritis" },
+    { code: "N06.5", title: "Isolated proteinuria: Diffuse mesangiocapillary glomerulonephritis" },
+    { code: "N06.6", title: "Isolated proteinuria: Dense deposit disease" },
+    { code: "N06.7", title: "Isolated proteinuria: Diffuse crescentic glomerulonephritis" },
+    { code: "N06.8", title: "Isolated proteinuria: Other" },
+    { code: "N06.9", title: "Isolated proteinuria: Unspecified" }
+  ]},
+  { code: "N07", chapter: "Ch14", block: "N00-N08 Glomerular diseases", title: "Hereditary nephropathy, not elsewhere classified", excludes: ["Alport syndrome (Q87.8)"], subcodes: [
+    { code: "N07.0", title: "Hereditary nephropathy NEC: Minor glomerular abnormality" },
+    { code: "N07.1", title: "Hereditary nephropathy NEC: Focal and segmental glomerular lesions" },
+    { code: "N07.2", title: "Hereditary nephropathy NEC: Diffuse membranous glomerulonephritis" },
+    { code: "N07.3", title: "Hereditary nephropathy NEC: Diffuse mesangial proliferative glomerulonephritis" },
+    { code: "N07.4", title: "Hereditary nephropathy NEC: Diffuse endocapillary proliferative glomerulonephritis" },
+    { code: "N07.5", title: "Hereditary nephropathy NEC: Diffuse mesangiocapillary glomerulonephritis" },
+    { code: "N07.6", title: "Hereditary nephropathy NEC: Dense deposit disease" },
+    { code: "N07.7", title: "Hereditary nephropathy NEC: Diffuse crescentic glomerulonephritis" },
+    { code: "N07.8", title: "Hereditary nephropathy NEC: Other" },
+    { code: "N07.9", title: "Hereditary nephropathy NEC: Unspecified" }
+  ]},
+  { code: "N08*", chapter: "Ch14", block: "N00-N08 Glomerular diseases", title: "Glomerular disorders in diseases classified elsewhere", subcodes: [
+    { code: "N08.0*", title: "Glomerular disorders in infectious and parasitic diseases classified elsewhere (Glomerular disorders in: malaria (B50-B54†), schistosomiasis (B65.-†), syphilis (A52.7†))" },
+    { code: "N08.1*", title: "Glomerular disorders in neoplastic diseases (C00-D48†)" },
+    { code: "N08.2*", title: "Glomerular disorders in blood diseases and disorders involving the immune mechanism (Glomerular disorders in: cryoglobulinaemia (D89.1†), haemolytic-uraemic syndrome (D59.3†), Schönlein-Henoch purpura (D69.0†), sickle-cell disorders (D57.-†))" },
+    { code: "N08.3*", title: "Glomerular disorders in diabetes mellitus (E10-E14† with common fourth character .2)" },
+    { code: "N08.4*", title: "Glomerular disorders in other endocrine, nutritional and metabolic diseases (Glomerular disorders in: amyloidosis (E85.-†), Fabry (-Anderson) disease (E75.2†))" },
+    { code: "N08.5*", title: "Glomerular disorders in systemic connective tissue disorders (Glomerular disorders in: systemic lupus erythematosus (M32.1†), Wegener granulomatosis (M31.3†))" },
+    { code: "N08.8*", title: "Glomerular disorders in other diseases classified elsewhere" }
+  ]},
+
+  { code: "N10", chapter: "Ch14", block: "N10-N16 Renal tubulo-interstitial diseases", title: "Acute tubulo-interstitial nephritis (Acute: infection of kidney, pyelonephritis, pyelonephritis with medullary necrosis)", subcodes: [
+    { code: "N11", title: "Chronic tubulo-interstitial nephritis (Chronic: infection of kidney, pyelonephritis, pyelonephritis with medullary necrosis)" }
+  ]},
+  { code: "N11", chapter: "Ch14", block: "N10-N16 Renal tubulo-interstitial diseases", title: "Chronic tubulo-interstitial nephritis (Chronic: infection of kidney, pyelonephritis, pyelonephritis with medullary necrosis)", subcodes: [
+    { code: "N11.0", title: "Non-obstructive reflux-associated chronic pyelonephritis" },
+    { code: "N11.1", title: "Chronic obstructive pyelonephritis" },
+    { code: "N11.8", title: "Other chronic tubulo-interstitial nephritis" },
+    { code: "N11.9", title: "Chronic tubulo-interstitial nephritis, unspecified" }
+  ]},
+  { code: "N12", chapter: "Ch14", block: "N10-N16 Renal tubulo-interstitial diseases", title: "Tubulo-interstitial nephritis, not specified as acute or chronic (Interstitial nephritis NOS; Pyelonephritis NOS)" },
+  { code: "N13", chapter: "Ch14", block: "N10-N16 Renal tubulo-interstitial diseases", title: "Obstructive and reflux uropathy", excludes: ["calculus of kidney and ureter without hydronephrosis (N20.-); congenital obstructive defects of renal pelvis and ureter (Q62.0-Q62.3); non-obstructive reflux-associated chronic pyelonephritis (N11.0)"], subcodes: [
+    { code: "N13.0", title: "Hydronephrosis with ureteropelvic junction obstruction" },
+    { code: "N13.1", title: "Hydronephrosis with ureteral stricture, not elsewhere classified" },
+    { code: "N13.2", title: "Hydronephrosis with renal and ureteral calculous obstruction" },
+    { code: "N13.3", title: "Other and unspecified hydronephrosis" },
+    { code: "N13.4", title: "Hydroureter" },
+    { code: "N13.5", title: "Kinking and stricture of ureter without hydronephrosis" },
+    { code: "N13.6", title: "Pyonephrosis (Abscess of kidney; Pyelonephritis with abscess)" },
+    { code: "N13.7", title: "Vesicoureteric-reflux-associated uropathy" },
+    { code: "N13.8", title: "Other obstructive and reflux uropathy" },
+    { code: "N13.9", title: "Obstructive and reflux uropathy, unspecified" }
+  ]},
+  { code: "N14", chapter: "Ch14", block: "N10-N16 Renal tubulo-interstitial diseases", title: "Drug- and heavy-metal-induced tubulo-interstitial and tubular conditions", subcodes: [
+    { code: "N14.0", title: "Analgesic nephropathy" },
+    { code: "N14.1", title: "Nephropathy induced by other drugs, medicaments and biological substances" },
+    { code: "N14.2", title: "Nephropathy induced by unspecified drug, medicament or biological substance" },
+    { code: "N14.3", title: "Nephropathy induced by heavy metals" },
+    { code: "N14.4", title: "Toxic nephropathy, not elsewhere classified" }
+  ]},
+  { code: "N15", chapter: "Ch14", block: "N10-N16 Renal tubulo-interstitial diseases", title: "Other renal tubulo-interstitial diseases", subcodes: [
+    { code: "N15.0", title: "Balkan nephropathy" },
+    { code: "N15.1", title: "Renal and perinephric abscess" },
+    { code: "N15.8", title: "Other specified renal tubulo-interstitial diseases" },
+    { code: "N15.9", title: "Renal tubulo-interstitial disease, unspecified (Infection of kidney NOS)" }
+  ]},
+  { code: "N16*", chapter: "Ch14", block: "N10-N16 Renal tubulo-interstitial diseases", title: "Renal tubulo-interstitial disorders in diseases classified elsewhere", subcodes: [
+    { code: "N16.0*", title: "Renal tubulo-interstitial disorders in infectious and parasitic diseases classified elsewhere (Renal tubulo-interstitial disorders in: brucellosis (A23.-†), diphtheria (A36.8†), salmonellosis (A02.2†), septicaemia (A40-A41†), toxoplasmosis (B58.8†))" },
+    { code: "N16.1*", title: "Renal tubulo-interstitial disorders in neoplastic diseases (C00-D48†)" },
+    { code: "N16.2*", title: "Renal tubulo-interstitial disorders in blood diseases and disorders involving the immune mechanism (Renal tubulo-interstitial disorders in: leukaemia (C91-C95†), lymphoma (C81-C85†, C96.-†), multiple myelomatosis (C90.0†), sarcoidosis (D86.8†))" },
+    { code: "N16.3*", title: "Renal tubulo-interstitial disorders in metabolic diseases (Renal tubulo-interstitial disorders in: cystinosis (E72.0†), glycogen storage disease (E74.0†), Wilson disease (E83.0†))" },
+    { code: "N16.4*", title: "Renal tubulo-interstitial disorders in systemic connective tissue disorders (Renal tubulo-interstitial disorders in: sicca syndrome [Sjögren] (M35.0†), systemic lupus erythematosus (M32.1†))" },
+    { code: "N16.5*", title: "Renal tubulo-interstitial disorders in transplant rejection (T86.-†)" },
+    { code: "N16.8*", title: "Renal tubulo-interstitial disorders in other diseases classified elsewhere" }
+  ]},
+
+  { code: "N17", chapter: "Ch14", block: "N17-N19 Renal failure", title: "Acute renal failure", excludes: ["with abortion or ectopic or molar pregnancy (O00-O07, O08.4); following labour and delivery (O90.4)"], subcodes: [
+    { code: "N17.0", title: "Acute renal failure with tubular necrosis" },
+    { code: "N17.1", title: "Acute renal failure with acute cortical necrosis" },
+    { code: "N17.2", title: "Acute renal failure with medullary necrosis" },
+    { code: "N17.8", title: "Other acute renal failure" },
+    { code: "N17.9", title: "Acute renal failure, unspecified" }
+  ]},
+  { code: "N18", chapter: "Ch14", block: "N17-N19 Renal failure", title: "Chronic kidney disease", excludes: ["chronic renal failure with hypertension (I12.0, I13.-)"], subcodes: [
+    { code: "N18.1", title: "Chronic kidney disease, stage 1" },
+    { code: "N18.2", title: "Chronic kidney disease, stage 2" },
+    { code: "N18.3", title: "Chronic kidney disease, stage 3" },
+    { code: "N18.4", title: "Chronic kidney disease, stage 4" },
+    { code: "N18.5", title: "Chronic kidney disease, stage 5" },
+    { code: "N18.9", title: "Chronic kidney disease, unspecified" }
+  ]},
+  { code: "N19", chapter: "Ch14", block: "N17-N19 Renal failure", title: "Unspecified renal failure (Uraemia NOS)", excludes: ["uraemia due to extrusion of urine (R39.2); with hypertension (I12.0, I13.-)" ] },
+
+  { code: "N20", chapter: "Ch14", block: "N20-N23 Urolithiasis", title: "Calculus of kidney and ureter", excludes: ["with hydronephrosis (N13.2)"], subcodes: [
+    { code: "N20.0", title: "Calculus of kidney (Nephrolithiasis; Renal calculus or stone; Stone in kidney)" },
+    { code: "N20.1", title: "Calculus of ureter (Ureteric stone)" },
+    { code: "N20.2", title: "Calculus of kidney with calculus of ureter" },
+    { code: "N20.9", title: "Urinary calculus, unspecified" }
+  ]},
+  { code: "N21", chapter: "Ch14", block: "N20-N23 Urolithiasis", title: "Calculus of lower urinary tract", excludes: ["calculus of bladder without lower urinary tract symptoms (R39.8)"], subcodes: [
+    { code: "N21.0", title: "Calculus in bladder (Calculus in diverticulum of bladder; Vesical calculus or stone)" },
+    { code: "N21.1", title: "Calculus in urethra" },
+    { code: "N21.8", title: "Other lower urinary tract calculus" },
+    { code: "N21.9", title: "Calculus of lower urinary tract, unspecified" }
+  ]},
+  { code: "N22*", chapter: "Ch14", block: "N20-N23 Urolithiasis", title: "Calculus of urinary tract in diseases classified elsewhere", subcodes: [
+    { code: "N22.0*", title: "Urinary calculus in schistosomiasis [bilharziasis] (B65.-†)" },
+    { code: "N22.8*", title: "Calculus of urinary tract in other diseases classified elsewhere" }
+  ]},
+  { code: "N23", chapter: "Ch14", block: "N20-N23 Urolithiasis", title: "Unspecified renal colic" },
+
+  { code: "N25", chapter: "Ch14", block: "N25-N29 Other disorders of kidney and ureter", title: "Disorders resulting from impaired renal tubular function", excludes: ["hypertrophic osteoarthropathy (M89.4)"], subcodes: [
+    { code: "N25.0", title: "Renal osteodystrophy (Azotaemic osteodystrophy; Phosphate-losing tubular disorders; Renal rickets)" },
+    { code: "N25.1", title: "Nephrogenic diabetes insipidus" },
+    { code: "N25.8", title: "Other disorders resulting from impaired renal tubular function (Fanconi(-de Toni-Debré) syndrome; Lightwood-Albright syndrome; Milk-alkali syndrome; Renal tubular acidosis NOS)" },
+    { code: "N25.9", title: "Disorder resulting from impaired renal tubular function, unspecified" }
+  ]},
+  { code: "N26", chapter: "Ch14", block: "N25-N29 Other disorders of kidney and ureter", title: "Contracted kidney, unspecified (Atrophy of kidney; Renal sclerosis NOS)", excludes: ["renovascular hypertension (I15.0)" ] },
+  { code: "N27", chapter: "Ch14", block: "N25-N29 Other disorders of kidney and ureter", title: "Small kidney of unknown cause", subcodes: [
+    { code: "N27.0", title: "Small kidney, unilateral" },
+    { code: "N27.1", title: "Small kidney, bilateral" },
+    { code: "N27.9", title: "Small kidney, unspecified" }
+  ]},
+  { code: "N28", chapter: "Ch14", block: "N25-N29 Other disorders of kidney and ureter", title: "Other disorders of kidney and ureter, not elsewhere classified", excludes: ["hydroureter (N13.4); kinking and stricture of ureter without hydronephrosis (N13.5); nephroptosis (N28.8); ureteric calculus (N20.1)"], subcodes: [
+    { code: "N28.0", title: "Ischaemia and infarction of kidney (Embolism of renal artery; Renal artery occlusion; Renal infarct; Thrombosis of renal artery)" },
+    { code: "N28.1", title: "Cyst of kidney, acquired (Cyst (multiple)(single) of kidney, not congenital)", excludes: ["cystic kidney disease, congenital (Q61.-)"] },
+    { code: "N28.8", title: "Other specified disorders of kidney and ureter (Hypertrophy of kidney; Megaloureter; Nephroptosis; Pyelitis cystica; Ureteritis cystica; Ureterocele)" },
+    { code: "N28.9", title: "Disorder of kidney and ureter, unspecified (Nephropathy NOS; Renal disease NOS)" }
+  ]},
+  { code: "N29*", chapter: "Ch14", block: "N25-N29 Other disorders of kidney and ureter", title: "Other disorders of kidney and ureter in diseases classified elsewhere", subcodes: [
+    { code: "N29.0*", title: "Late syphilis of kidney (A52.7†)" },
+    { code: "N29.1*", title: "Other disorders of kidney and ureter in infectious and parasitic diseases classified elsewhere (Disorders of kidney and ureter in: schistosomiasis (B65.-†), tuberculosis (A18.1†))" },
+    { code: "N29.8*", title: "Other disorders of kidney and ureter in other diseases classified elsewhere" }
+  ]},
+
+  { code: "N30", chapter: "Ch14", block: "N30-N39 Other diseases of urinary system", title: "Cystitis", excludes: ["prostatocystitis (N41.3)"], subcodes: [
+    { code: "N30.0", title: "Acute cystitis", excludes: ["irradiation cystitis (N30.4); trigonitis (N30.3)"] },
+    { code: "N30.1", title: "Interstitial cystitis (chronic)" },
+    { code: "N30.2", title: "Other chronic cystitis" },
+    { code: "N30.3", title: "Trigonitis (Urethrotrigonitis)" },
+    { code: "N30.4", title: "Irradiation cystitis" },
+    { code: "N30.8", title: "Other cystitis (Abscess of bladder)" },
+    { code: "N30.9", title: "Cystitis, unspecified" }
+  ]},
+  { code: "N31", chapter: "Ch14", block: "N30-N39 Other diseases of urinary system", title: "Neuromuscular dysfunction of bladder, not elsewhere classified", excludes: ["cord bladder NOS (G95.8); neuromuscular dysfunction of bladder due to spinal cord lesion (G95.8); urinary incontinence NOS (R32); urinary retention NOS (R33)"], subcodes: [
+    { code: "N31.0", title: "Uninhibited neuropathic bladder, not elsewhere classified" },
+    { code: "N31.1", title: "Reflex neuropathic bladder, not elsewhere classified" },
+    { code: "N31.2", title: "Flaccid neuropathic bladder, not elsewhere classified (Atonic, autonomous, nonreflex, sensory neuropathic bladder)" },
+    { code: "N31.8", title: "Other neuromuscular dysfunction of bladder" },
+    { code: "N31.9", title: "Neuromuscular dysfunction of bladder, unspecified (Neurogenic bladder dysfunction NOS)" }
+  ]},
+  { code: "N32", chapter: "Ch14", block: "N30-N39 Other diseases of urinary system", title: "Other disorders of bladder", excludes: ["calculus in bladder (N21.0); cystocele (N81.1); herniation of bladder: female (N81.1), male (K40.-); urinary tract fistula (N82.0-N82.1, N36.0)"], subcodes: [
+    { code: "N32.0", title: "Bladder-neck obstruction" },
+    { code: "N32.1", title: "Vesicointestinal fistula (Vesicorectal fistula)" },
+    { code: "N32.2", title: "Vesical fistula, not elsewhere classified" },
+    { code: "N32.3", title: "Diverticulum of bladder", excludes: ["calculus in diverticulum of bladder (N21.0)"] },
+    { code: "N32.4", title: "Rupture of bladder, nontraumatic" },
+    { code: "N32.8", title: "Other specified disorders of bladder (Bladder: calcified, contracted, fibrosis, haemorrhage, hypertonicity)" },
+    { code: "N32.9", title: "Bladder disorder, unspecified" }
+  ]},
+  { code: "N33*", chapter: "Ch14", block: "N30-N39 Other diseases of urinary system", title: "Bladder disorders in diseases classified elsewhere", subcodes: [
+    { code: "N33.0*", title: "Tuberculous cystitis (A18.1†)" },
+    { code: "N33.8*", title: "Bladder disorders in other diseases classified elsewhere (Bladder disorders in schistosomiasis (B65.-†))" }
+  ]},
+  { code: "N34", chapter: "Ch14", block: "N30-N39 Other diseases of urinary system", title: "Urethritis and urethral syndrome", excludes: ["Reiter disease (M02.3)"] },
+  { code: "N35", chapter: "Ch14", block: "N30-N39 Other diseases of urinary system", title: "Urethral stricture", excludes: ["postprocedural urethral stricture (N99.1)"], subcodes: [
+    { code: "N35.0", title: "Post-traumatic urethral stricture" },
+    { code: "N35.1", title: "Postinfective urethral stricture, not elsewhere classified" },
+    { code: "N35.8", title: "Other urethral stricture" },
+    { code: "N35.9", title: "Urethral stricture, unspecified (Spasmodic stricture of urethra)" }
+  ]},
+  { code: "N36", chapter: "Ch14", block: "N30-N39 Other diseases of urinary system", title: "Other disorders of urethra", subcodes: [
+    { code: "N36.0", title: "Urethral fistula (Urethrorectal fistula; Urinovaginal fistula)" },
+    { code: "N36.1", title: "Urethral diverticulum" },
+    { code: "N36.2", title: "Urethral caruncle" },
+    { code: "N36.3", title: "Prolapsed urethral mucosa" },
+    { code: "N36.8", title: "Other specified disorders of urethra" },
+    { code: "N36.9", title: "Urethral disorder, unspecified" }
+  ]},
+  { code: "N37*", chapter: "Ch14", block: "N30-N39 Other diseases of urinary system", title: "Urethral disorders in diseases classified elsewhere", subcodes: [
+    { code: "N37.0*", title: "Urethritis in diseases classified elsewhere (Candidal urethritis (B37.4†))" },
+    { code: "N37.8*", title: "Other urethral disorders in diseases classified elsewhere" }
+  ]},
+  { code: "N39", chapter: "Ch14", block: "N30-N39 Other diseases of urinary system", title: "Other disorders of urinary system", excludes: ["haematuria: NOS (R31), recurrent and persistent (N02.-); proteinuria NOS (R80); urinary incontinence: NOS (R32), specified (N39.3-N39.4)"], subcodes: [
+    { code: "N39.0", title: "Urinary tract infection, site not specified" },
+    { code: "N39.1", title: "Persistent proteinuria, unspecified", excludes: ["with specified morphological lesion (N06.-)"] },
+    { code: "N39.2", title: "Orthostatic proteinuria, unspecified" },
+    { code: "N39.3", title: "Stress incontinence" },
+    { code: "N39.4", title: "Other specified urinary incontinence (Overflow, reflex, urge incontinence)" },
+    { code: "N39.8", title: "Other specified disorders of urinary system" },
+    { code: "N39.9", title: "Disorder of urinary system, unspecified" }
+  ]},
+
+  { code: "N40", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Hyperplasia of prostate (Adenofibromatous hypertrophy, enlargement, fibroma, myoma, adenoma of prostate; Median bar (prostate); Prostatic obstruction NOS)" },
+  { code: "N41", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Inflammatory diseases of prostate", subcodes: [
+    { code: "N41.0", title: "Acute prostatitis" },
+    { code: "N41.1", title: "Chronic prostatitis" },
+    { code: "N41.2", title: "Abscess of prostate" },
+    { code: "N41.3", title: "Prostatocystitis" },
+    { code: "N41.8", title: "Other inflammatory diseases of prostate" },
+    { code: "N41.9", title: "Inflammatory disease of prostate, unspecified (Prostatitis NOS)" }
+  ]},
+  { code: "N42", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Other disorders of prostate", subcodes: [
+    { code: "N42.0", title: "Calculus of prostate (Prostatic stone)" },
+    { code: "N42.1", title: "Congestion and haemorrhage of prostate" },
+    { code: "N42.2", title: "Atrophy of prostate" },
+    { code: "N42.8", title: "Other specified disorders of prostate" },
+    { code: "N42.9", title: "Disorder of prostate, unspecified" }
+  ]},
+  { code: "N43", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Hydrocele and spermatocele", excludes: ["congenital hydrocele (P83.5)"], subcodes: [
+    { code: "N43.0", title: "Encysted hydrocele" },
+    { code: "N43.1", title: "Infected hydrocele" },
+    { code: "N43.2", title: "Other hydrocele" },
+    { code: "N43.3", title: "Hydrocele, unspecified" },
+    { code: "N43.4", title: "Spermatocele" }
+  ]},
+  { code: "N44", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Torsion of testis (Torsion of: epididymis, spermatic cord, testis)" },
+  { code: "N45", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Orchitis and epididymitis", subcodes: [
+    { code: "N45.0", title: "Orchitis, epididymitis and epididymo-orchitis with abscess" },
+    { code: "N45.9", title: "Orchitis, epididymitis and epididymo-orchitis without abscess (Epididymitis NOS; Orchitis NOS)" }
+  ]},
+  { code: "N46", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Male infertility (Azoospermia; Oligospermia)" },
+  { code: "N47", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Redundant prepuce, phimosis and paraphimosis" },
+  { code: "N48", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Other disorders of penis", subcodes: [
+    { code: "N48.0", title: "Leukoplakia of penis", excludes: ["erythroplasia of Queyrat [carcinoma in situ] (D07.4)"] },
+    { code: "N48.1", title: "Balanoposthitis (Balanitis)" },
+    { code: "N48.2", title: "Other inflammatory disorders of penis (Abscess, cellulitis, cavernositis, ulceration (chronic) of penis)" },
+    { code: "N48.3", title: "Priapism (Painful erection)" },
+    { code: "N48.4", title: "Impotence of organic origin", excludes: ["nonorganic impotence (F52.2)"] },
+    { code: "N48.5", title: "Ulcer of penis" },
+    { code: "N48.6", title: "Balanitis xerotica obliterans (Induratio penis plastica; Peyronie disease)" },
+    { code: "N48.8", title: "Other specified disorders of penis (Atrophy, fibrosis, hypertrophy, thrombosis of corpus cavernosum or penis)" },
+    { code: "N48.9", title: "Disorder of penis, unspecified" }
+  ]},
+  { code: "N49", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Inflammatory disorders of male genital organs, not elsewhere classified", excludes: ["orchitis and epididymitis (N45.-)"], subcodes: [
+    { code: "N49.0", title: "Inflammatory disorders of seminal vesicle (Seminal vesiculitis)" },
+    { code: "N49.1", title: "Inflammatory disorders of spermatic cord, tunica vaginalis and vas deferens (Funiculitis; Vasitis)" },
+    { code: "N49.2", title: "Inflammatory disorders of scrotum" },
+    { code: "N49.8", title: "Inflammatory disorders of other specified male genital organs" },
+    { code: "N49.9", title: "Inflammatory disorder of unspecified male genital organ" }
+  ]},
+  { code: "N50", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Other disorders of male genital organs", excludes: ["azoospermia and oligospermia (N46); torsion of testis (N44)"], subcodes: [
+    { code: "N50.0", title: "Atrophy of testis" },
+    { code: "N50.1", title: "Vascular disorders of male genital organs (Haematocele, haemorrhage, thrombosis of testis)" },
+    { code: "N50.8", title: "Other specified disorders of male genital organs (Chylocele of tunica vaginalis; Cyst of: epididymis, morgagni, tunica vaginalis; Hypertrophy of testis; Scrotal pain)" },
+    { code: "N50.9", title: "Disorder of male genital organs, unspecified" }
+  ]},
+  { code: "N51*", chapter: "Ch14", block: "N40-N51 Diseases of male genital organs", title: "Disorders of male genital organs in diseases classified elsewhere", subcodes: [
+    { code: "N51.0*", title: "Disorders of prostate in diseases classified elsewhere (Prostatitis in: gonorrhoea (A54.2†), trichomoniasis (A59.0†), tuberculosis (A18.1†))" },
+    { code: "N51.1*", title: "Disorders of testis and epididymis in diseases classified elsewhere (Chlamydial orchitis and epididymitis (A56.1†); Gonococcal orchitis and epididymitis (A54.2†); Syphilitic orchitis (A52.7†); Tuberculous epididymitis (A18.1†))" },
+    { code: "N51.2*", title: "Balanitis in diseases classified elsewhere (Amoebic balanitis (A06.8†); Candidal balanitis (B37.4†))" },
+    { code: "N51.8*", title: "Other disorders of male genital organs in diseases classified elsewhere (Disorders of male genital organs in: filariasis (B74.-†), herpesviral [herpes simplex] infection (B00.8†), schistosomiasis (B65.-†))" }
+  ]},
+
+  { code: "N60", chapter: "Ch14", block: "N60-N64 Disorders of breast", title: "Benign mammary dysplasia", excludes: ["diffuse cystic mastopathy (N60.1)"], subcodes: [
+    { code: "N60.0", title: "Solitary cyst of breast" },
+    { code: "N60.1", title: "Diffuse cystic mastopathy (Cystic breast)" },
+    { code: "N60.2", title: "Fibroadenosis of breast" },
+    { code: "N60.3", title: "Fibrosclerosis of breast" },
+    { code: "N60.4", title: "Mammary duct ectasia" },
+    { code: "N60.8", title: "Other benign mammary dysplasias" },
+    { code: "N60.9", title: "Benign mammary dysplasia, unspecified" }
+  ]},
+  { code: "N61", chapter: "Ch14", block: "N60-N64 Disorders of breast", title: "Inflammatory disorders of breast (Abscess of: areola, breast; Carbuncle of breast; Mastitis: NOS, acute, chronic, nonpuerperal)", excludes: ["neonatal infective mastitis (P39.0); puerperal mastitis (O91.2)" ] },
+  { code: "N62", chapter: "Ch14", block: "N60-N64 Disorders of breast", title: "Hypertrophy of breast (Gynaecomastia (NOS)(pubertal); Hypertrophy of breast: NOS, massive puberty)" },
+  { code: "N63", chapter: "Ch14", block: "N60-N64 Disorders of breast", title: "Unspecified lump in breast" },
+  { code: "N64", chapter: "Ch14", block: "N60-N64 Disorders of breast", title: "Other disorders of breast", subcodes: [
+    { code: "N64.0", title: "Fissure and fistula of nipple" },
+    { code: "N64.1", title: "Fat necrosis of breast" },
+    { code: "N64.2", title: "Atrophy of breast" },
+    { code: "N64.3", title: "Galactorrhoea not associated with childbirth" },
+    { code: "N64.4", title: "Mastodynia (Mastalgia)" },
+    { code: "N64.5", title: "Other signs and symptoms in breast (Discharge from nipple; Induration of breast; Retraction of nipple)" },
+    { code: "N64.8", title: "Other specified disorders of breast (Galactocele; Subinvolution of breast (post-lactational))" },
+    { code: "N64.9", title: "Disorder of breast, unspecified" }
+  ]},
+
+  { code: "N70", chapter: "Ch14", block: "N70-N77 Inflammatory diseases of female pelvic organs", title: "Salpingitis and oophoritis", excludes: ["gonococcal (A54.2); postabortive or ectopic pregnancy (O00-O07, O08.0); puerperal (O85); tuberculous (A18.1)"], subcodes: [
+    { code: "N70.0", title: "Acute salpingitis and oophoritis (Abscess: fallopian tube, ovary; Pyosalpinx; Salpingo-oophoritis, acute; Tubo-ovarian abscess, acute)" },
+    { code: "N70.1", title: "Chronic salpingitis and oophoritis (Hydrosalpinx; Salpingo-oophoritis, chronic; Tubo-ovarian abscess, chronic)" },
+    { code: "N70.9", title: "Salpingitis and oophoritis, unspecified (Oophoritis NOS; Salpingitis NOS)" }
+  ]},
+  { code: "N71", chapter: "Ch14", block: "N70-N77 Inflammatory diseases of female pelvic organs", title: "Inflammatory disease of uterus, except cervix (Endometritis; Metritis; Myometritis; Perimetritis; Pyometra; Uterine abscess)", excludes: ["complicating: abortion or ectopic or molar pregnancy (O00-O07, O08.0), pregnancy or puerperium (O85)"], subcodes: [
+    { code: "N71.0", title: "Acute inflammatory disease of uterus" },
+    { code: "N71.1", title: "Chronic inflammatory disease of uterus" },
+    { code: "N71.9", title: "Inflammatory disease of uterus, unspecified" }
+  ]},
+  { code: "N72", chapter: "Ch14", block: "N70-N77 Inflammatory diseases of female pelvic organs", title: "Inflammatory disease of cervix uteri (Cervicitis; Endocervicitis; Exocervicitis with or without erosion or ectropion)", excludes: ["chlamydial (A56.0); gonococcal (A54.0); trichomonal (A59.0)"] },
+  { code: "N73", chapter: "Ch14", block: "N70-N77 Inflammatory diseases of female pelvic organs", title: "Other female pelvic inflammatory diseases", excludes: ["complicating: abortion or ectopic or molar pregnancy (O00-O07, O08.0), pregnancy or puerperium (O85)"], subcodes: [
+    { code: "N73.0", title: "Acute parametritis and pelvic cellulitis (Abscess of broad ligament, acute; Pelvic abscess, female, acute)" },
+    { code: "N73.1", title: "Chronic parametritis and pelvic cellulitis" },
+    { code: "N73.2", title: "Unspecified parametritis and pelvic cellulitis" },
+    { code: "N73.3", title: "Acute pelvic peritonitis, female" },
+    { code: "N73.4", title: "Chronic pelvic peritonitis, female" },
+    { code: "N73.5", title: "Pelvic peritonitis, female, unspecified" },
+    { code: "N73.6", title: "Female pelvic peritoneal adhesions" },
+    { code: "N73.8", title: "Other specified female pelvic inflammatory diseases" },
+    { code: "N73.9", title: "Female pelvic inflammatory disease, unspecified" }
+  ]},
+  { code: "N74*", chapter: "Ch14", block: "N70-N77 Inflammatory diseases of female pelvic organs", title: "Female pelvic inflammatory disorders in diseases classified elsewhere", subcodes: [
+    { code: "N74.0*", title: "Tuberculous infection of cervix uteri (A18.1†)" },
+    { code: "N74.1*", title: "Female tuberculous pelvic inflammatory disease (A18.1†)" },
+    { code: "N74.2*", title: "Female syphilitic pelvic inflammatory disease (A52.7†)" },
+    { code: "N74.3*", title: "Female gonococcal pelvic inflammatory disease (A54.2†)" },
+    { code: "N74.4*", title: "Female chlamydial pelvic inflammatory disease (A56.1†)" },
+    { code: "N74.8*", title: "Female pelvic inflammatory disorders in other diseases classified elsewhere" }
+  ]},
+  { code: "N75", chapter: "Ch14", block: "N70-N77 Inflammatory diseases of female pelvic organs", title: "Diseases of Bartholin gland", subcodes: [
+    { code: "N75.0", title: "Cyst of Bartholin gland" },
+    { code: "N75.1", title: "Abscess of Bartholin gland" },
+    { code: "N75.8", title: "Other diseases of Bartholin gland" },
+    { code: "N75.9", title: "Disease of Bartholin gland, unspecified" }
+  ]},
+  { code: "N76", chapter: "Ch14", block: "N70-N77 Inflammatory diseases of female pelvic organs", title: "Other inflammation of vagina and vulva", excludes: ["senile (atrophic) vaginitis (N95.2)"], subcodes: [
+    { code: "N76.0", title: "Acute vaginitis" },
+    { code: "N76.1", title: "Subacute and chronic vaginitis" },
+    { code: "N76.2", title: "Acute vulvitis" },
+    { code: "N76.3", title: "Subacute and chronic vulvitis" },
+    { code: "N76.4", title: "Abscess of vulva" },
+    { code: "N76.5", title: "Ulceration of vagina" },
+    { code: "N76.6", title: "Ulceration of vulva" },
+    { code: "N76.8", title: "Other specified inflammation of vagina and vulva" }
+  ]},
+  { code: "N77*", chapter: "Ch14", block: "N70-N77 Inflammatory diseases of female pelvic organs", title: "Vulvovaginal ulceration and inflammation in diseases classified elsewhere", subcodes: [
+    { code: "N77.0*", title: "Ulceration of vulva in infectious and parasitic diseases classified elsewhere (Ulceration of vulva in: herpesviral [herpes simplex] infection (B00.8†), syphilis (A51.0†), tuberculosis (A18.1†))" },
+    { code: "N77.1*", title: "Vaginitis, vulvitis and vulvovaginitis in infectious and parasitic diseases classified elsewhere (Vaginitis, vulvitis and vulvovaginitis in: candidiasis (B37.3†), pinworm infection (B80†), trichomoniasis (A59.0†))" },
+    { code: "N77.8*", title: "Vulvovaginal ulceration and inflammation in other diseases classified elsewhere (Ulceration of vulva in Behçet disease (M35.2†))" }
+  ]},
+
+  { code: "N80", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Endometriosis", subcodes: [
+    { code: "N80.0", title: "Endometriosis of uterus (Adenomyosis)" },
+    { code: "N80.1", title: "Endometriosis of ovary" },
+    { code: "N80.2", title: "Endometriosis of fallopian tube" },
+    { code: "N80.3", title: "Endometriosis of pelvic peritoneum" },
+    { code: "N80.4", title: "Endometriosis of rectovaginal septum and vagina" },
+    { code: "N80.5", title: "Endometriosis of intestine" },
+    { code: "N80.6", title: "Endometriosis in cutaneous scar" },
+    { code: "N80.8", title: "Other endometriosis" },
+    { code: "N80.9", title: "Endometriosis, unspecified" }
+  ]},
+  { code: "N81", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Female genital prolapse", excludes: ["genital prolapse complicating pregnancy, labour or delivery (O34.5, O65.5); prolapse of vaginal vault after hysterectomy (N99.3)"], subcodes: [
+    { code: "N81.0", title: "Female urethrocele" },
+    { code: "N81.1", title: "Cystocele" },
+    { code: "N81.2", title: "Incomplete uterovaginal prolapse (First degree, second degree uterovaginal prolapse)" },
+    { code: "N81.3", title: "Complete uterovaginal prolapse (Third degree, procidentia NOS)" },
+    { code: "N81.4", title: "Uterovaginal prolapse, unspecified" },
+    { code: "N81.5", title: "Vaginal enterocele" },
+    { code: "N81.6", title: "Rectocele" },
+    { code: "N81.8", title: "Other female genital prolapse (Pelvic floor relaxation; Old laceration of muscles of pelvic floor)" },
+    { code: "N81.9", title: "Female genital prolapse, unspecified" }
+  ]},
+  { code: "N82", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Fistulae involving female genital tract", excludes: ["vesicovaginal fistula (N36.0)"], subcodes: [
+    { code: "N82.0", title: "Vesicovaginal fistula" },
+    { code: "N82.1", title: "Other female urinary-genital tract fistulae (Cervicovesical, ureterovaginal, urethrovaginal, uterovesical fistula)" },
+    { code: "N82.2", title: "Fistula of vagina to small intestine" },
+    { code: "N82.3", title: "Fistula of vagina to large intestine (Rectovaginal fistula)" },
+    { code: "N82.4", title: "Other female intestinal-genital tract fistulae (Uterointestinal fistula)" },
+    { code: "N82.5", title: "Female genital tract-skin fistula (Uterocutaneous, vaginocutaneous fistula)" },
+    { code: "N82.8", title: "Other female genital tract fistulae" },
+    { code: "N82.9", title: "Female genital tract fistula, unspecified" }
+  ]},
+  { code: "N83", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Noninflammatory disorders of ovary, fallopian tube and broad ligament", excludes: ["hydrosalpinx (N70.1)"], subcodes: [
+    { code: "N83.0", title: "Follicular cyst of ovary (Cyst of Graafian follicle)" },
+    { code: "N83.1", title: "Corpus luteum cyst" },
+    { code: "N83.2", title: "Other and unspecified ovarian cysts (Haemorrhagic ovarian cyst; Retention cyst of ovary)", excludes: ["dermoid cyst (D27); polycystic ovarian syndrome (E28.2)" ] },
+    { code: "N83.3", title: "Acquired atrophy of ovary and fallopian tube" },
+    { code: "N83.4", title: "Prolapse and hernia of ovary and fallopian tube" },
+    { code: "N83.5", title: "Torsion of ovary, ovarian pedicle and fallopian tube" },
+    { code: "N83.6", title: "Haematosalpinx" },
+    { code: "N83.7", title: "Haematoma of broad ligament" },
+    { code: "N83.8", title: "Other noninflammatory disorders of ovary, fallopian tube and broad ligament (Broad ligament cyst; Paraovarian cyst)" },
+    { code: "N83.9", title: "Noninflammatory disorder of ovary, fallopian tube and broad ligament, unspecified" }
+  ]},
+  { code: "N84", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Polyp of female genital tract", excludes: ["adenomatous polyp (D26.-, D28.-); placental polyp (O90.8)"], subcodes: [
+    { code: "N84.0", title: "Polyp of corpus uteri (Endometrial polyp)" },
+    { code: "N84.1", title: "Polyp of cervix uteri (Mucous polyp of cervix)" },
+    { code: "N84.2", title: "Polyp of vagina" },
+    { code: "N84.3", title: "Polyp of vulva" },
+    { code: "N84.8", title: "Polyp of other parts of female genital tract" },
+    { code: "N84.9", title: "Polyp of female genital tract, unspecified" }
+  ]},
+  { code: "N85", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Other noninflammatory disorders of uterus, except cervix", excludes: ["endometriosis (N80.-); inflammatory disease of uterus (N71.-); prolapse of uterus (N81.-)"], subcodes: [
+    { code: "N85.0", title: "Endometrial glandular hyperplasia (Endometrial hyperplasia: NOS, atypical, cystic, polypoid)" },
+    { code: "N85.1", title: "Endometrial adenomatous hyperplasia" },
+    { code: "N85.2", title: "Hypertrophy of uterus" },
+    { code: "N85.3", title: "Subinvolution of uterus" },
+    { code: "N85.4", title: "Malposition of uterus (Anteversion, retroflexion, retroversion of uterus)" },
+    { code: "N85.5", title: "Inversion of uterus", excludes: ["current obstetric trauma (O71.2); postpartal (O71.2)" ] },
+    { code: "N85.6", title: "Intrauterine synechiae" },
+    { code: "N85.7", title: "Haematometra" },
+    { code: "N85.8", title: "Other specified noninflammatory disorders of uterus (Atrophy of uterus; Fibrosis of uterus NOS)" },
+    { code: "N85.9", title: "Noninflammatory disorder of uterus, unspecified" }
+  ]},
+  { code: "N86", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Erosion and ectropion of cervix uteri", excludes: ["with cervicitis (N72)" ] },
+  { code: "N87", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Dysplasia of cervix uteri", excludes: ["carcinoma in situ of cervix uteri (D06.-)"], subcodes: [
+    { code: "N87.0", title: "Mild cervical dysplasia (CIN I)" },
+    { code: "N87.1", title: "Moderate cervical dysplasia (CIN II)" },
+    { code: "N87.2", title: "Severe cervical dysplasia, not elsewhere classified (CIN III)", excludes: ["carcinoma in situ of cervix (D06.-)" ] },
+    { code: "N87.9", title: "Dysplasia of cervix uteri, unspecified" }
+  ]},
+  { code: "N88", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Other noninflammatory disorders of cervix uteri", excludes: ["inflammatory disease of cervix uteri (N72); polyp of cervix uteri (N84.1)"], subcodes: [
+    { code: "N88.0", title: "Leukoplakia of cervix uteri" },
+    { code: "N88.1", title: "Old laceration of cervix uteri" },
+    { code: "N88.2", title: "Stricture and stenosis of cervix uteri" },
+    { code: "N88.3", title: "Incompetence of cervix uteri", excludes: ["affecting fetus or newborn (P01.0); with miscarriage or obstetric care (O34.3)" ] },
+    { code: "N88.4", title: "Hypertrophic elongation of cervix uteri" },
+    { code: "N88.8", title: "Other specified noninflammatory disorders of cervix uteri" },
+    { code: "N88.9", title: "Noninflammatory disorder of cervix uteri, unspecified" }
+  ]},
+  { code: "N89", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Other noninflammatory disorders of vagina", excludes: ["inflammation of vagina (N76.0-N76.1); senile (atrophic) vaginitis (N95.2); vaginismus (F52.5)"], subcodes: [
+    { code: "N89.0", title: "Mild vaginal dysplasia (VAIN I)" },
+    { code: "N89.1", title: "Moderate vaginal dysplasia (VAIN II)" },
+    { code: "N89.2", title: "Severe vaginal dysplasia, not elsewhere classified (VAIN III)", excludes: ["carcinoma in situ of vagina (D07.2)" ] },
+    { code: "N89.3", title: "Dysplasia of vagina, unspecified" },
+    { code: "N89.4", title: "Leukoplakia of vagina" },
+    { code: "N89.5", title: "Stricture and atresia of vagina" },
+    { code: "N89.6", title: "Tight hymenal ring" },
+    { code: "N89.7", title: "Haematocolpos" },
+    { code: "N89.8", title: "Other specified noninflammatory disorders of vagina (Leukorrhoea NOS; Old vaginal laceration)" },
+    { code: "N89.9", title: "Noninflammatory disorder of vagina, unspecified" }
+  ]},
+  { code: "N90", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Other noninflammatory disorders of vulva and perineum", excludes: ["inflammation of vulva (N76.2-N76.4); vulvodynia (R10.2)"], subcodes: [
+    { code: "N90.0", title: "Mild vulvar dysplasia (VIN I)" },
+    { code: "N90.1", title: "Moderate vulvar dysplasia (VIN II)" },
+    { code: "N90.2", title: "Severe vulvar dysplasia, not elsewhere classified (VIN III)", excludes: ["carcinoma in situ of vulva (D07.1)" ] },
+    { code: "N90.3", title: "Dysplasia of vulva, unspecified" },
+    { code: "N90.4", title: "Leukoplakia of vulva (Kraurosis of vulva)" },
+    { code: "N90.5", title: "Atrophy of vulva" },
+    { code: "N90.6", title: "Hypertrophy of vulva" },
+    { code: "N90.7", title: "Cyst of vulva" },
+    { code: "N90.8", title: "Other specified noninflammatory disorders of vulva and perineum (Haematoma of vulva; Hypertrophy of clitoris)" },
+    { code: "N90.9", title: "Noninflammatory disorder of vulva and perineum, unspecified" }
+  ]},
+  { code: "N91", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Absent, scanty and rare menstruation", subcodes: [
+    { code: "N91.0", title: "Primary amenorrhoea" },
+    { code: "N91.1", title: "Secondary amenorrhoea" },
+    { code: "N91.2", title: "Amenorrhoea, unspecified" },
+    { code: "N91.3", title: "Primary oligomenorrhoea" },
+    { code: "N91.4", title: "Secondary oligomenorrhoea" },
+    { code: "N91.5", title: "Oligomenorrhoea, unspecified" }
+  ]},
+  { code: "N92", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Excessive, frequent and irregular menstruation", excludes: ["postmenopausal bleeding (N95.0)"], subcodes: [
+    { code: "N92.0", title: "Excessive and frequent menstruation with regular cycle (Heavy periods NOS; Menorrhagia NOS; Polymenorrhoea)" },
+    { code: "N92.1", title: "Excessive and frequent menstruation with irregular cycle (Irregular intermenstrual bleeding; Menometrorrhagia; Metrorrhagia)" },
+    { code: "N92.2", title: "Excessive menstruation at puberty (Puberty bleeding; Puberty menorrhagia)" },
+    { code: "N92.3", title: "Ovulation bleeding (Regular intermenstrual bleeding)" },
+    { code: "N92.4", title: "Excessive bleeding in the premenopausal period (Menopausal: menorrhagia, metrorrhagia)" },
+    { code: "N92.5", title: "Other specified irregular menstruation" },
+    { code: "N92.6", title: "Irregular menstruation, unspecified (Bleeding: irregular NOS, menstrual NOS)" }
+  ]},
+  { code: "N93", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Other abnormal uterine and vaginal bleeding", excludes: ["neonatal vaginal haemorrhage (P54.6); postmenopausal bleeding (N95.0)"], subcodes: [
+    { code: "N93.0", title: "Postcoital and contact bleeding" },
+    { code: "N93.8", title: "Other specified abnormal uterine and vaginal bleeding (Dysfunctional or functional uterine bleeding NOS)" },
+    { code: "N93.9", title: "Abnormal uterine and vaginal bleeding, unspecified" }
+  ]},
+  { code: "N94", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Pain and other conditions associated with female genital organs and menstrual cycle", excludes: ["dyspareunia (N94.1, F52.6); vulvodynia (R10.2)"], subcodes: [
+    { code: "N94.0", title: "Mittelschmerz" },
+    { code: "N94.1", title: "Dyspareunia" },
+    { code: "N94.2", title: "Vaginismus", excludes: ["nonorganic vaginismus (F52.5)" ] },
+    { code: "N94.3", title: "Premenstrual tension syndrome" },
+    { code: "N94.4", title: "Primary dysmenorrhoea" },
+    { code: "N94.5", title: "Secondary dysmenorrhoea" },
+    { code: "N94.6", title: "Dysmenorrhoea, unspecified" },
+    { code: "N94.8", title: "Other specified conditions associated with female genital organs and menstrual cycle" },
+    { code: "N94.9", title: "Unspecified condition associated with female genital organs and menstrual cycle" }
+  ]},
+  { code: "N95", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Menopausal and other perimenopausal disorders", excludes: ["excessive bleeding in the premenopausal period (N92.4); postmenopausal osteoporosis (M81.0, M80.0)"], subcodes: [
+    { code: "N95.0", title: "Postmenopausal bleeding" },
+    { code: "N95.1", title: "Menopausal and female climacteric states (Symptoms such as: flushing, hot flushes, insomnia, lack of concentration, nervousness)" },
+    { code: "N95.2", title: "Postmenopausal atrophic vaginitis (Senile (atrophic) vaginitis)" },
+    { code: "N95.3", title: "States associated with artificial menopause" },
+    { code: "N95.8", title: "Other specified menopausal and perimenopausal disorders" },
+    { code: "N95.9", title: "Menopausal and perimenopausal disorder, unspecified" }
+  ]},
+  { code: "N96", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Habitual aborter", excludes: ["currently pregnant (O26.2); with current miscarriage (O03-O06)" ] },
+  { code: "N97", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Female infertility", excludes: ["male infertility (N46)"], subcodes: [
+    { code: "N97.0", title: "Female infertility associated with anovulation" },
+    { code: "N97.1", title: "Female infertility of tubal origin" },
+    { code: "N97.2", title: "Female infertility of uterine origin" },
+    { code: "N97.3", title: "Female infertility of cervical origin" },
+    { code: "N97.4", title: "Female infertility associated with male factors" },
+    { code: "N97.8", title: "Female infertility of other origin" },
+    { code: "N97.9", title: "Female infertility, unspecified" }
+  ]},
+  { code: "N98", chapter: "Ch14", block: "N80-N98 Noninflammatory disorders of female genital tract", title: "Complications associated with artificial fertilization", subcodes: [
+    { code: "N98.0", title: "Infection associated with artificial insemination" },
+    { code: "N98.1", title: "Hyperstimulation of ovary" },
+    { code: "N98.2", title: "Complications of attempted introduction of fertilized ovum in in vitro fertilization" },
+    { code: "N98.3", title: "Complications of attempted introduction of embryo in embryo transfer" },
+    { code: "N98.8", title: "Other complications associated with artificial fertilization" },
+    { code: "N98.9", title: "Complication associated with artificial fertilization, unspecified" }
+  ]},
+
+  { code: "N99", chapter: "Ch14", block: "N99 Postprocedural disorders of genitourinary system, not elsewhere classified", title: "Postprocedural disorders of genitourinary system, not elsewhere classified", excludes: ["irradiation cystitis (N30.4); postmenopausal osteoporosis (M81.1, M80.1); postprocedural renal failure (N99.0)"], subcodes: [
+    { code: "N99.0", title: "Postprocedural renal failure" },
+    { code: "N99.1", title: "Postprocedural urethral stricture" },
+    { code: "N99.2", title: "Postoperative adhesions of vagina" },
+    { code: "N99.3", title: "Prolapse of vaginal vault after hysterectomy" },
+    { code: "N99.4", title: "Postprocedural pelvic peritoneal adhesions" },
+    { code: "N99.5", title: "Malfunction of external stoma of urinary tract" },
+    { code: "N99.8", title: "Other postprocedural disorders of genitourinary system" },
+    { code: "N99.9", title: "Postprocedural disorder of genitourinary system, unspecified" }
+  ]},
       { code: "O80", chapter: "Ch15", block: "O80–O84 Delivery", title: "Single spontaneous delivery", subcodes: [{ code: "O80.9", title: "Single spontaneous delivery, unspecified" }] },
       { code: "O82", chapter: "Ch15", block: "O80–O84 Delivery", title: "Single delivery by caesarean section", subcodes: [{ code: "O82.9", title: "Delivery by caesarean section, unspecified" }] },
 
