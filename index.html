@@ -8030,10 +8030,470 @@
     { code: "K93.1*", title: "Megacolon in Chagas disease (B57.3†)" },
     { code: "K93.8*", title: "Disorders of other specified digestive organs in diseases classified elsewhere" }
   ]},
-      { code: "L03", chapter: "Ch12", block: "L00–L08 Infections of the skin and subcutaneous tissue", title: "Cellulitis", subcodes: [{ code: "L03.9", title: "Cellulitis, unspecified" }] },
-      { code: "L20", chapter: "Ch12", block: "L20–L30 Dermatitis and eczema", title: "Atopic dermatitis", subcodes: [{ code: "L20.9", title: "Atopic dermatitis, unspecified" }] },
-      { code: "L40", chapter: "Ch12", block: "L40–L45 Papulosquamous disorders", title: "Psoriasis", subcodes: [{ code: "L40.9", title: "Psoriasis, unspecified" }] },
+      { code: "L00", chapter: "Ch12", block: "L00-L08 Infections of the skin and subcutaneous tissue", title: "Staphylococcal scalded skin syndrome (Pemphigus neonatorum; Ritter disease)" },
+  { code: "L01", chapter: "Ch12", block: "L00-L08 Infections of the skin and subcutaneous tissue", title: "Impetigo", excludes: ["pemphigus neonatorum (L00)"], subcodes: [
+    { code: "L01.0", title: "Impetigo [any organism] [any site] (Bockhart impetigo)" },
+    { code: "L01.1", title: "Impetiginization of other dermatoses" }
+  ]},
+  { code: "L02", chapter: "Ch12", block: "L00-L08 Infections of the skin and subcutaneous tissue", title: "Cutaneous abscess, furuncle and carbuncle", excludes: ["anogenital (N76.4, N75.1, K61.-); of external ear (H60.0); of eyelid (H00.0); of hand (L03.0); of head [any part, except face] (L02.8); of nose (J34.0); of orbit (H05.0); of pinna (H60.0); of salivary gland (K11.3)"], subcodes: [
+    { code: "L02.0", title: "Cutaneous abscess, furuncle and carbuncle of face", excludes: ["of eyelid (H00.0); of nose (J34.0); of orbit (H05.0)"] },
+    { code: "L02.1", title: "Cutaneous abscess, furuncle and carbuncle of neck" },
+    { code: "L02.2", title: "Cutaneous abscess, furuncle and carbuncle of trunk (Abdominal wall abscess; Back; Chest wall; Groin; Perineum; Umbilicus)", excludes: ["omphalitis of newborn (P38)"] },
+    { code: "L02.3", title: "Cutaneous abscess, furuncle and carbuncle of buttock (Gluteal region)", excludes: ["pilonidal cyst with abscess (L05.0)"] },
+    { code: "L02.4", title: "Cutaneous abscess, furuncle and carbuncle of limb (Axilla; Hip; Shoulder)", excludes: ["of hand (L03.0)"] },
+    { code: "L02.8", title: "Cutaneous abscess, furuncle and carbuncle of other sites (Head [any part, except face]; Scalp)" },
+    { code: "L02.9", title: "Cutaneous abscess, furuncle and carbuncle, unspecified (Boil NOS; Carbuncle NOS; Furunculosis NOS)" }
+  ]},
+  { code: "L03", chapter: "Ch12", block: "L00-L08 Infections of the skin and subcutaneous tissue", title: "Cellulitis (Acute lymphangitis)", excludes: ["cellulitis of: anal and rectal regions (K61.-), external ear (H60.1), eyelid (H00.0), lip (K13.0), mouth (K12.2), nose (J34.0), orbit (H05.0), vulva (N76.4); eosinophilic cellulitis [Wells] (L98.3); febrile neutrophilic dermatosis [Sweet] (L98.2); lymphangitis (chronic)(subacute) (I89.1)"], subcodes: [
+    { code: "L03.0", title: "Cellulitis of finger and toe (Infection of nail; Onychia; Paronychia; Perionychia)" },
+    { code: "L03.1", title: "Cellulitis of other parts of limb (Axilla; Hip; Shoulder)" },
+    { code: "L03.2", title: "Cellulitis of face" },
+    { code: "L03.3", title: "Cellulitis of trunk (Abdominal wall; Back; Chest wall; Groin; Perineum; Umbilicus)", excludes: ["omphalitis of newborn (P38)"] },
+    { code: "L03.8", title: "Cellulitis of other sites (Head [any part, except face]; Scalp)" },
+    { code: "L03.9", title: "Cellulitis, unspecified (Acute lymphangitis NOS)" }
+  ]},
+  { code: "L04", chapter: "Ch12", block: "L00-L08 Infections of the skin and subcutaneous tissue", title: "Acute lymphadenitis", excludes: ["enlarged lymph nodes NOS (R59.-); lymphadenitis: chronic or subacute mesenteric (I88.0), NOS (I88.9)", "human immunodeficiency virus [HIV] disease resulting in generalized lymphadenopathy (B23.1)"], subcodes: [
+    { code: "L04.0", title: "Acute lymphadenitis of face, head and neck" },
+    { code: "L04.1", title: "Acute lymphadenitis of trunk" },
+    { code: "L04.2", title: "Acute lymphadenitis of upper limb (Axilla; Shoulder)" },
+    { code: "L04.3", title: "Acute lymphadenitis of lower limb (Hip)" },
+    { code: "L04.8", title: "Acute lymphadenitis of other sites" },
+    { code: "L04.9", title: "Acute lymphadenitis, unspecified" }
+  ]},
+  { code: "L05", chapter: "Ch12", block: "L00-L08 Infections of the skin and subcutaneous tissue", title: "Pilonidal cyst (Pilonidal fistula; Pilonidal sinus)", subcodes: [
+    { code: "L05.0", title: "Pilonidal cyst with abscess" },
+    { code: "L05.9", title: "Pilonidal cyst without abscess" }
+  ]},
+  { code: "L08", chapter: "Ch12", block: "L00-L08 Infections of the skin and subcutaneous tissue", title: "Other local infections of skin and subcutaneous tissue", subcodes: [
+    { code: "L08.0", title: "Pyoderma (Dermatitis: infectious, purulent, septic, suppurative)" },
+    { code: "L08.1", title: "Erythrasma" },
+    { code: "L08.8", title: "Other specified local infections of skin and subcutaneous tissue" },
+    { code: "L08.9", title: "Local infection of skin and subcutaneous tissue, unspecified" }
+  ]},
 
+  { code: "L10", chapter: "Ch12", block: "L10-L14 Bullous disorders", title: "Pemphigus", excludes: ["pemphigus neonatorum (L00)"], subcodes: [
+    { code: "L10.0", title: "Pemphigus vulgaris" },
+    { code: "L10.1", title: "Pemphigus vegetans" },
+    { code: "L10.2", title: "Pemphigus foliaceus" },
+    { code: "L10.3", title: "Brazilian pemphigus [fogo selvagem]" },
+    { code: "L10.4", title: "Pemphigus erythematosus (Senear-Usher syndrome)" },
+    { code: "L10.5", title: "Drug-induced pemphigus" },
+    { code: "L10.8", title: "Other pemphigus" },
+    { code: "L10.9", title: "Pemphigus, unspecified" }
+  ]},
+  { code: "L11", chapter: "Ch12", block: "L10-L14 Bullous disorders", title: "Other acantholytic disorders", subcodes: [
+    { code: "L11.0", title: "Keratosis follicularis (Darier disease)", excludes: ["keratosis follicularis et parafollicularis in cutem penetrans [Kyrle] (L87.0)"] },
+    { code: "L11.1", title: "Transient acantholytic dermatosis [Grover]" },
+    { code: "L11.8", title: "Other specified acantholytic disorders" },
+    { code: "L11.9", title: "Acantholytic disorder, unspecified" }
+  ]},
+  { code: "L12", chapter: "Ch12", block: "L10-L14 Bullous disorders", title: "Pemphigoid", excludes: ["pemphigus gestationis (O26.4)"], subcodes: [
+    { code: "L12.0", title: "Bullous pemphigoid" },
+    { code: "L12.1", title: "Cicatricial pemphigoid (Benign mucous membrane pemphigoid)" },
+    { code: "L12.2", title: "Chronic bullous disease of childhood (Juvenile dermatitis herpetiformis)" },
+    { code: "L12.3", title: "Acquired epidermolysis bullosa", excludes: ["epidermolysis bullosa (congenital) (Q81.-)"] },
+    { code: "L12.8", title: "Other pemphigoid" },
+    { code: "L12.9", title: "Pemphigoid, unspecified" }
+  ]},
+  { code: "L13", chapter: "Ch12", block: "L10-L14 Bullous disorders", title: "Other bullous disorders", subcodes: [
+    { code: "L13.0", title: "Dermatitis herpetiformis (Duhring disease)" },
+    { code: "L13.1", title: "Subcorneal pustular dermatosis (Sneddon-Wilkinson disease)" },
+    { code: "L13.8", title: "Other specified bullous disorders" },
+    { code: "L13.9", title: "Bullous disorder, unspecified" }
+  ]},
+  { code: "L14*", chapter: "Ch12", block: "L10-L14 Bullous disorders", title: "Bullous disorders in diseases classified elsewhere" },
+
+  { code: "L20", chapter: "Ch12", block: "L20-L30 Dermatitis and eczema", title: "Atopic dermatitis", excludes: ["neurodermatitis (circumscribed) (L28.0)"], subcodes: [
+    { code: "L20.0", title: "Bresnier prurigo" },
+    { code: "L20.8", title: "Other atopic dermatitis (Eczema: flexural, infantile, intrinsic; Neurodermatitis: atopic, diffuse)" },
+    { code: "L20.9", title: "Atopic dermatitis, unspecified" }
+  ]},
+  { code: "L21", chapter: "Ch12", block: "L20-L30 Dermatitis and eczema", title: "Seborrhoeic dermatitis", subcodes: [
+    { code: "L21.0", title: "Seborrhoea capitis (Cradle cap)" },
+    { code: "L21.1", title: "Seborrhoeic infantile dermatitis" },
+    { code: "L21.8", title: "Other seborrhoeic dermatitis" },
+    { code: "L21.9", title: "Seborrhoeic dermatitis, unspecified" }
+  ]},
+  { code: "L22", chapter: "Ch12", block: "L20-L30 Dermatitis and eczema", title: "Diaper [napkin] dermatitis (Psoriasiform napkin eruption)" },
+  { code: "L23", chapter: "Ch12", block: "L20-L30 Dermatitis and eczema", title: "Allergic contact dermatitis", excludes: ["allergy NOS (T78.4); contact dermatitis due to food in contact with skin (L25.4); dermatitis due to substances taken internally (L27.-); eyelid dermatitis (H01.1)"], subcodes: [
+    { code: "L23.0", title: "Allergic contact dermatitis due to metals (Chromium; Nickel)" },
+    { code: "L23.1", title: "Allergic contact dermatitis due to adhesives" },
+    { code: "L23.2", title: "Allergic contact dermatitis due to cosmetics" },
+    { code: "L23.3", title: "Allergic contact dermatitis due to drugs in contact with skin", excludes: ["allergic contact dermatitis of eyelid due to drugs (H01.1); dermatitis due to drugs taken internally (L27.0-L27.1)"] },
+    { code: "L23.4", title: "Allergic contact dermatitis due to dyes" },
+    { code: "L23.5", title: "Allergic contact dermatitis due to other chemical products (Cement; Insecticide; Plastic; Rubber)" },
+    { code: "L23.6", title: "Allergic contact dermatitis due to food in contact with skin", excludes: ["dermatitis due to food taken internally (L27.2)"] },
+    { code: "L23.7", title: "Allergic contact dermatitis due to plants, except food" },
+    { code: "L23.8", title: "Allergic contact dermatitis due to other agents" },
+    { code: "L23.9", title: "Allergic contact dermatitis, unspecified cause" }
+  ]},
+  { code: "L24", chapter: "Ch12", block: "L20-L30 Dermatitis and eczema", title: "Irritant contact dermatitis", excludes: ["allergy NOS (T78.4); dermatitis due to substances taken internally (L27.-); eyelid dermatitis (H01.1)"], subcodes: [
+    { code: "L24.0", title: "Irritant contact dermatitis due to detergents" },
+    { code: "L24.1", title: "Irritant contact dermatitis due to oils and greases" },
+    { code: "L24.2", title: "Irritant contact dermatitis due to solvents (Chlorinated solvent; Organic solvent)" },
+    { code: "L24.3", title: "Irritant contact dermatitis due to cosmetics" },
+    { code: "L24.4", title: "Irritant contact dermatitis due to drugs in contact with skin", excludes: ["irritant contact dermatitis of eyelid due to drugs (H01.1); dermatitis due to drugs taken internally (L27.0-L27.1)"] },
+    { code: "L24.5", title: "Irritant contact dermatitis due to other chemical products (Cement; Insecticide)" },
+    { code: "L24.6", title: "Irritant contact dermatitis due to food in contact with skin", excludes: ["dermatitis due to food taken internally (L27.2)"] },
+    { code: "L24.7", title: "Irritant contact dermatitis due to plants, except food" },
+    { code: "L24.8", title: "Irritant contact dermatitis due to other agents" },
+    { code: "L24.9", title: "Irritant contact dermatitis, unspecified cause" }
+  ]},
+  { code: "L25", chapter: "Ch12", block: "L20-L30 Dermatitis and eczema", title: "Unspecified contact dermatitis", excludes: ["allergy NOS (T78.4); dermatitis due to substances taken internally (L27.-); eyelid dermatitis (H01.1)"], subcodes: [
+    { code: "L25.0", title: "Unspecified contact dermatitis due to cosmetics" },
+    { code: "L25.1", title: "Unspecified contact dermatitis due to drugs in contact with skin", excludes: ["contact dermatitis of eyelid due to drugs (H01.1); dermatitis due to drugs taken internally (L27.0-L27.1)"] },
+    { code: "L25.2", title: "Unspecified contact dermatitis due to dyes" },
+    { code: "L25.3", title: "Unspecified contact dermatitis due to other chemical products" },
+    { code: "L25.4", title: "Unspecified contact dermatitis due to food in contact with skin", excludes: ["dermatitis due to food taken internally (L27.2)"] },
+    { code: "L25.5", title: "Unspecified contact dermatitis due to plants, except food" },
+    { code: "L25.8", title: "Unspecified contact dermatitis due to other agents" },
+    { code: "L25.9", title: "Unspecified contact dermatitis, unspecified cause (Contact dermatitis (occupational) NOS; Dermatitis: contact NOS, venenata NOS)" }
+  ]},
+  { code: "L26", chapter: "Ch12", block: "L20-L30 Dermatitis and eczema", title: "Exfoliative dermatitis (Pityriasis rubra)", excludes: ["Ritter disease (L00)"] },
+  { code: "L27", chapter: "Ch12", block: "L20-L30 Dermatitis and eczema", title: "Dermatitis due to substances taken internally", excludes: ["adverse effect of drugs NOS (T88.7); food allergy NOS (T78.1); urticaria (L50.-)"], subcodes: [
+    { code: "L27.0", title: "Generalized skin eruption due to drugs and medicaments" },
+    { code: "L27.1", title: "Localized skin eruption due to drugs and medicaments" },
+    { code: "L27.2", title: "Dermatitis due to ingested food" },
+    { code: "L27.8", title: "Dermatitis due to other substances taken internally" },
+    { code: "L27.9", title: "Dermatitis due to unspecified substance taken internally" }
+  ]},
+  { code: "L28", chapter: "Ch12", block: "L20-L30 Dermatitis and eczema", title: "Lichen simplex chronicus and prurigo", subcodes: [
+    { code: "L28.0", title: "Lichen simplex chronicus (Circumscribed neurodermatitis; Lichen Vidal)" },
+    { code: "L28.1", title: "Prurigo nodularis" },
+    { code: "L28.2", title: "Other prurigo (Hebra prurigo; Prurigo: NOS, mitis)" }
+  ]},
+  { code: "L29", chapter: "Ch12", block: "L20-L30 Dermatitis and eczema", title: "Pruritus", excludes: ["psychogenic pruritus (F45.8)"], subcodes: [
+    { code: "L29.0", title: "Pruritus ani" },
+    { code: "L29.1", title: "Pruritus scroti" },
+    { code: "L29.2", title: "Pruritus vulvae" },
+    { code: "L29.3", title: "Anogenital pruritus, unspecified" },
+    { code: "L29.8", title: "Other pruritus" },
+    { code: "L29.9", title: "Pruritus, unspecified (Itch NOS; Pruritus NOS)" }
+  ]},
+  { code: "L30", chapter: "Ch12", block: "L20-L30 Dermatitis and eczema", title: "Other dermatitis", excludes: ["stasis dermatitis (I83.1)"], subcodes: [
+    { code: "L30.0", title: "Nummular dermatitis (Discoid eczema)" },
+    { code: "L30.1", title: "Dyshidrosis [pompholyx]" },
+    { code: "L30.2", title: "Cutaneous autosensitization (Autosensitization dermatitis; Id reaction)" },
+    { code: "L30.3", title: "Infective dermatitis" },
+    { code: "L30.4", title: "Erythema intertrigo (Chafing)" },
+    { code: "L30.5", title: "Pityriasis alba" },
+    { code: "L30.8", title: "Other specified dermatitis" },
+    { code: "L30.9", title: "Dermatitis, unspecified (Eczema NOS)" }
+  ]},
+
+  { code: "L40", chapter: "Ch12", block: "L40-L45 Papulosquamous disorders", title: "Psoriasis", subcodes: [
+    { code: "L40.0", title: "Psoriasis vulgaris (Nummular psoriasis; Plaque psoriasis)" },
+    { code: "L40.1", title: "Generalized pustular psoriasis (Impetigo herpetiformis; Pustular psoriasis NOS)" },
+    { code: "L40.2", title: "Acrodermatitis continua" },
+    { code: "L40.3", title: "Pustulosis palmaris et plantaris" },
+    { code: "L40.4", title: "Guttate psoriasis" },
+    { code: "L40.5", title: "Arthropathic psoriasis (M07.0-M07.3†, M09.0†)" },
+    { code: "L40.8", title: "Other psoriasis (Flexural psoriasis)" },
+    { code: "L40.9", title: "Psoriasis, unspecified" }
+  ]},
+  { code: "L41", chapter: "Ch12", block: "L40-L45 Papulosquamous disorders", title: "Parapsoriasis", subcodes: [
+    { code: "L41.0", title: "Pityriasis lichenoides et varioliformis acuta (Mucha-Habermann disease)" },
+    { code: "L41.1", title: "Pityriasis lichenoides chronica" },
+    { code: "L41.2", title: "Lymphomatoid papulosis" },
+    { code: "L41.3", title: "Small plaque parapsoriasis" },
+    { code: "L41.4", title: "Large plaque parapsoriasis" },
+    { code: "L41.5", title: "Retiform parapsoriasis" },
+    { code: "L41.8", title: "Other parapsoriasis" },
+    { code: "L41.9", title: "Parapsoriasis, unspecified" }
+  ]},
+  { code: "L42", chapter: "Ch12", block: "L40-L45 Papulosquamous disorders", title: "Pityriasis rosea" },
+  { code: "L43", chapter: "Ch12", block: "L40-L45 Papulosquamous disorders", title: "Lichen planus", excludes: ["lichen nitidus (L44.1); lichen planus sclerosus et atrophicus (L90.0); lichen striatus (L44.2)"], subcodes: [
+    { code: "L43.0", title: "Hypertrophic lichen planus" },
+    { code: "L43.1", title: "Bullous lichen planus" },
+    { code: "L43.2", title: "Lichenoid drug reaction" },
+    { code: "L43.3", title: "Subacute lichen planus (active) (Lichen planus tropicus)" },
+    { code: "L43.8", title: "Other lichen planus" },
+    { code: "L43.9", title: "Lichen planus, unspecified" }
+  ]},
+  { code: "L44", chapter: "Ch12", block: "L40-L45 Papulosquamous disorders", title: "Other papulosquamous disorders", subcodes: [
+    { code: "L44.0", title: "Pityriasis rubra pilaris" },
+    { code: "L44.1", title: "Lichen nitidus" },
+    { code: "L44.2", title: "Lichen striatus" },
+    { code: "L44.3", title: "Lichen ruber moniliformis" },
+    { code: "L44.4", title: "Infantile papular acrodermatitis [Giannotti-Crosti]" },
+    { code: "L44.8", title: "Other specified papulosquamous disorders" },
+    { code: "L44.9", title: "Papulosquamous disorder, unspecified" }
+  ]},
+  { code: "L45*", chapter: "Ch12", block: "L40-L45 Papulosquamous disorders", title: "Papulosquamous disorders in diseases classified elsewhere" },
+
+  { code: "L50", chapter: "Ch12", block: "L50-L54 Urticaria and erythema", title: "Urticaria", excludes: ["allergic urticaria (T78.4); angioneurotic oedema (T78.3); giant urticaria (T78.3); Quincke oedema (T78.3); serum urticaria (T80.6); solar urticaria (L56.3); urticaria: medicamentosa (L27.0-L27.1), neonatorum (P83.8)"], subcodes: [
+    { code: "L50.0", title: "Allergic urticaria" },
+    { code: "L50.1", title: "Idiopathic urticaria" },
+    { code: "L50.2", title: "Urticaria due to cold and heat" },
+    { code: "L50.3", title: "Dermatographic urticaria" },
+    { code: "L50.4", title: "Vibratory urticaria" },
+    { code: "L50.5", title: "Cholinergic urticaria" },
+    { code: "L50.6", title: "Contact urticaria" },
+    { code: "L50.8", title: "Other urticaria (Urticaria: chronic, recurrent periodic)" },
+    { code: "L50.9", title: "Urticaria, unspecified (Hives NOS)" }
+  ]},
+  { code: "L51", chapter: "Ch12", block: "L50-L54 Urticaria and erythema", title: "Erythema multiforme", excludes: ["Lyell syndrome (L51.2); Reiter disease (M02.3)"], subcodes: [
+    { code: "L51.0", title: "Nonbullous erythema multiforme" },
+    { code: "L51.1", title: "Bullous erythema multiforme (Stevens-Johnson syndrome)" },
+    { code: "L51.2", title: "Toxic epidermal necrolysis [Lyell]" },
+    { code: "L51.8", title: "Other erythema multiforme" },
+    { code: "L51.9", title: "Erythema multiforme, unspecified" }
+  ]},
+  { code: "L52", chapter: "Ch12", block: "L50-L54 Urticaria and erythema", title: "Erythema nodosum" },
+  { code: "L53", chapter: "Ch12", block: "L50-L54 Urticaria and erythema", title: "Other erythematous conditions", excludes: ["erythema ab igne (L59.0)"], subcodes: [
+    { code: "L53.0", title: "Toxic erythema", excludes: ["due to drugs (L27.0-L27.1)"] },
+    { code: "L53.1", title: "Erythema annulare centrifugum" },
+    { code: "L53.2", title: "Erythema marginatum" },
+    { code: "L53.3", title: "Other chronic figurate erythema" },
+    { code: "L53.8", title: "Other specified erythematous conditions" },
+    { code: "L53.9", title: "Erythematous condition, unspecified (Erythema NOS)" }
+  ]},
+  { code: "L54*", chapter: "Ch12", block: "L50-L54 Urticaria and erythema", title: "Erythema in diseases classified elsewhere", subcodes: [
+    { code: "L54.0*", title: "Erythema marginatum in acute rheumatic fever (I00†)" },
+    { code: "L54.8*", title: "Erythema in other diseases classified elsewhere" }
+  ]},
+
+  { code: "L55", chapter: "Ch12", block: "L55-L59 Radiation-related disorders of the skin and subcutaneous tissue", title: "Sunburn", subcodes: [
+    { code: "L55.0", title: "Sunburn of first degree" },
+    { code: "L55.1", title: "Sunburn of second degree" },
+    { code: "L55.2", title: "Sunburn of third degree" },
+    { code: "L55.8", title: "Other sunburn" },
+    { code: "L55.9", title: "Sunburn, unspecified" }
+  ]},
+  { code: "L56", chapter: "Ch12", block: "L55-L59 Radiation-related disorders of the skin and subcutaneous tissue", title: "Other acute skin changes due to ultraviolet radiation", subcodes: [
+    { code: "L56.0", title: "Drug phototoxic response" },
+    { code: "L56.1", title: "Drug photoallergic response" },
+    { code: "L56.2", title: "Photocontact dermatitis [berloque dermatitis]" },
+    { code: "L56.3", title: "Solar urticaria" },
+    { code: "L56.4", title: "Polymorphic light eruption" },
+    { code: "L56.8", title: "Other specified acute skin changes due to ultraviolet radiation" },
+    { code: "L56.9", title: "Acute skin change due to ultraviolet radiation, unspecified" }
+  ]},
+  { code: "L57", chapter: "Ch12", block: "L55-L59 Radiation-related disorders of the skin and subcutaneous tissue", title: "Skin changes due to chronic exposure to nonionizing radiation", subcodes: [
+    { code: "L57.0", title: "Actinic keratosis (Keratosis: senile, solar)" },
+    { code: "L57.1", title: "Actinic reticuloid" },
+    { code: "L57.2", title: "Cutis rhomboidalis nuchae" },
+    { code: "L57.3", title: "Poikiloderma of Civatte" },
+    { code: "L57.4", title: "Cutis laxa senilis (Elastosis senilis)" },
+    { code: "L57.5", title: "Actinic granuloma" },
+    { code: "L57.8", title: "Other skin changes due to chronic exposure to nonionizing radiation (Farmer's skin; Sailor's skin)" },
+    { code: "L57.9", title: "Skin changes due to chronic exposure to nonionizing radiation, unspecified" }
+  ]},
+  { code: "L58", chapter: "Ch12", block: "L55-L59 Radiation-related disorders of the skin and subcutaneous tissue", title: "Radiodermatitis", subcodes: [
+    { code: "L58.0", title: "Acute radiodermatitis" },
+    { code: "L58.1", title: "Chronic radiodermatitis" },
+    { code: "L58.9", title: "Radiodermatitis, unspecified" }
+  ]},
+  { code: "L59", chapter: "Ch12", block: "L55-L59 Radiation-related disorders of the skin and subcutaneous tissue", title: "Other disorders of skin and subcutaneous tissue related to radiation", subcodes: [
+    { code: "L59.0", title: "Erythema ab igne" },
+    { code: "L59.8", title: "Other specified disorders of skin and subcutaneous tissue related to radiation" },
+    { code: "L59.9", title: "Disorder of skin and subcutaneous tissue related to radiation, unspecified" }
+  ]},
+
+  { code: "L60", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Nail disorders", excludes: ["congenital nail abnormalities (Q84.6); onychia and paronychia (L03.0)"], subcodes: [
+    { code: "L60.0", title: "Ingrowing nail" },
+    { code: "L60.1", title: "Onycholysis" },
+    { code: "L60.2", title: "Onychogryphosis" },
+    { code: "L60.3", title: "Nail dystrophy" },
+    { code: "L60.4", title: "Beau lines" },
+    { code: "L60.5", title: "Yellow nail syndrome" },
+    { code: "L60.8", title: "Other nail disorders" },
+    { code: "L60.9", title: "Nail disorder, unspecified" }
+  ]},
+  { code: "L62*", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Nail disorders in diseases classified elsewhere", subcodes: [
+    { code: "L62.0*", title: "Clubbed nails in pachydermoperiostosis (M89.4†)" },
+    { code: "L62.8*", title: "Nail disorders in other diseases classified elsewhere" }
+  ]},
+  { code: "L63", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Alopecia areata", subcodes: [
+    { code: "L63.0", title: "Alopecia (capitis) totalis" },
+    { code: "L63.1", title: "Alopecia universalis" },
+    { code: "L63.2", title: "Ophiasis" },
+    { code: "L63.8", title: "Other alopecia areata" },
+    { code: "L63.9", title: "Alopecia areata, unspecified" }
+  ]},
+  { code: "L64", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Androgenic alopecia", subcodes: [
+    { code: "L64.0", title: "Drug-induced androgenic alopecia" },
+    { code: "L64.8", title: "Other androgenic alopecia" },
+    { code: "L64.9", title: "Androgenic alopecia, unspecified (Male-pattern baldness NOS)" }
+  ]},
+  { code: "L65", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Other nonscarring hair loss", subcodes: [
+    { code: "L65.0", title: "Telogen effluvium" },
+    { code: "L65.1", title: "Anagen effluvium" },
+    { code: "L65.2", title: "Alopecia mucinosa [Pinkus]" },
+    { code: "L65.8", title: "Other specified nonscarring hair loss" },
+    { code: "L65.9", title: "Nonscarring hair loss, unspecified (Alopecia NOS)" }
+  ]},
+  { code: "L66", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Cicatricial alopecia [scarring hair loss]", subcodes: [
+    { code: "L66.0", title: "Pseudopelade" },
+    { code: "L66.1", title: "Lichen planopilaris" },
+    { code: "L66.2", title: "Folliculitis decalvans" },
+    { code: "L66.3", title: "Perifolliculitis capitis abscedens" },
+    { code: "L66.4", title: "Folliculitis ulerythematosa reticulata" },
+    { code: "L66.8", title: "Other cicatricial alopecia" },
+    { code: "L66.9", title: "Cicatricial alopecia, unspecified" }
+  ]},
+  { code: "L67", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Hair colour and hair shaft abnormalities", subcodes: [
+    { code: "L67.0", title: "Trichorrhexis nodosa" },
+    { code: "L67.1", title: "Variations in hair colour (Canities (premature); Graying of hair (premature); Heterochromia of hair; Poliosis (circumscribed)(acquired))" },
+    { code: "L67.8", title: "Other hair colour and hair shaft abnormalities" },
+    { code: "L67.9", title: "Hair colour and hair shaft abnormality, unspecified" }
+  ]},
+  { code: "L68", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Hypertrichosis", excludes: ["congenital hypertrichosis (Q84.2); hypertrichosis lanuginosa acquisita (L68.1); persistent lanugo (Q84.2)"], subcodes: [
+    { code: "L68.0", title: "Hirsutism" },
+    { code: "L68.1", title: "Hypertrichosis lanuginosa acquisita" },
+    { code: "L68.2", title: "Localized hypertrichosis" },
+    { code: "L68.3", title: "Polytrichia" },
+    { code: "L68.8", title: "Other hypertrichosis" },
+    { code: "L68.9", title: "Hypertrichosis, unspecified" }
+  ]},
+  { code: "L70", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Acne", subcodes: [
+    { code: "L70.0", title: "Acne vulgaris" },
+    { code: "L70.1", title: "Acne conglobata" },
+    { code: "L70.2", title: "Acne varioliformis (Acne necrotica)" },
+    { code: "L70.3", title: "Acne tropica" },
+    { code: "L70.4", title: "Infantile acne" },
+    { code: "L70.5", title: "Acne excoriée des jeunes filles" },
+    { code: "L70.8", title: "Other acne" },
+    { code: "L70.9", title: "Acne, unspecified" }
+  ]},
+  { code: "L71", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Rosacea", subcodes: [
+    { code: "L71.0", title: "Perioral dermatitis" },
+    { code: "L71.1", title: "Rhinophyma" },
+    { code: "L71.8", title: "Other rosacea" },
+    { code: "L71.9", title: "Rosacea, unspecified" }
+  ]},
+  { code: "L72", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Follicular cysts of skin and subcutaneous tissue", subcodes: [
+    { code: "L72.0", title: "Epidermal cyst" },
+    { code: "L72.1", title: "Trichilemmal cyst (Cyst: pilar, sebaceous)" },
+    { code: "L72.2", title: "Steatocystoma multiplex" },
+    { code: "L72.8", title: "Other follicular cysts of skin and subcutaneous tissue" },
+    { code: "L72.9", title: "Follicular cyst of skin and subcutaneous tissue, unspecified" }
+  ]},
+  { code: "L73", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Other follicular disorders", subcodes: [
+    { code: "L73.0", title: "Acne keloidalis (Folliculitis keloidalis)" },
+    { code: "L73.1", title: "Pseudofolliculitis barbae" },
+    { code: "L73.2", title: "Hidradenitis suppurativa" },
+    { code: "L73.8", title: "Other specified follicular disorders (Sycosis barbae)" },
+    { code: "L73.9", title: "Follicular disorder, unspecified" }
+  ]},
+  { code: "L74", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Eccrine sweat disorders", excludes: ["hyperhidrosis (R61.-)"], subcodes: [
+    { code: "L74.0", title: "Miliaria rubra (Prickly heat)" },
+    { code: "L74.1", title: "Miliaria crystallina" },
+    { code: "L74.2", title: "Miliaria profunda" },
+    { code: "L74.3", title: "Miliaria, unspecified" },
+    { code: "L74.4", title: "Anhidrosis (Hypohidrosis)" },
+    { code: "L74.8", title: "Other eccrine sweat disorders" },
+    { code: "L74.9", title: "Eccrine sweat disorder, unspecified (Disorder of sweat glands NOS)" }
+  ]},
+  { code: "L75", chapter: "Ch12", block: "L60-L75 Disorders of skin appendages", title: "Apocrine sweat disorders", subcodes: [
+    { code: "L75.0", title: "Bromhidrosis" },
+    { code: "L75.1", title: "Chromhidrosis" },
+    { code: "L75.2", title: "Apocrine miliaria (Fox-Fordyce disease)" },
+    { code: "L75.8", title: "Other apocrine sweat disorders" },
+    { code: "L75.9", title: "Apocrine sweat disorder, unspecified" }
+  ]},
+
+  { code: "L80", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Vitiligo" },
+  { code: "L81", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Other disorders of pigmentation", excludes: ["naevus, non-neoplastic (I78.1)"], subcodes: [
+    { code: "L81.0", title: "Postinflammatory hyperpigmentation" },
+    { code: "L81.1", title: "Chloasma (Melasma)" },
+    { code: "L81.2", title: "Freckles (Ephelides)" },
+    { code: "L81.3", title: "Café-au-lait spots" },
+    { code: "L81.4", title: "Other melanin hyperpigmentation (Lentigo)" },
+    { code: "L81.5", title: "Leukoderma, not elsewhere classified" },
+    { code: "L81.6", title: "Other disorders of diminished melanin formation" },
+    { code: "L81.7", title: "Pigmented purpuric dermatosis (Schamberg disease)" },
+    { code: "L81.8", title: "Other specified disorders of pigmentation (Iron pigmentation; Tattoo pigmentation)" },
+    { code: "L81.9", title: "Disorder of pigmentation, unspecified" }
+  ]},
+  { code: "L82", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Seborrhoeic keratosis (Basal cell papilloma; Seborrhoeic wart)" },
+  { code: "L83", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Acanthosis nigricans" },
+  { code: "L84", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Corns and callosities (Callus; Clavus)" },
+  { code: "L85", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Other epidermal thickening", excludes: ["hypertrophic lichen planus (L43.0)"], subcodes: [
+    { code: "L85.0", title: "Acquired ichthyosis", excludes: ["congenital ichthyosis (Q80.-)"] },
+    { code: "L85.1", title: "Acquired keratosis [keratoderma] palmaris et plantaris" },
+    { code: "L85.2", title: "Keratosis punctata (palmaris et plantaris)" },
+    { code: "L85.3", title: "Xerosis cutis (Dry skin)", excludes: ["xerosis due to vitamin A deficiency (E50.-)"] },
+    { code: "L85.8", title: "Other specified epidermal thickening (Cutaneous horn)" },
+    { code: "L85.9", title: "Epidermal thickening, unspecified" }
+  ]},
+  { code: "L86*", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Keratoderma in diseases classified elsewhere (Keratoderma climactericum (M95.8†); Keratoderma in: gonorrhoea (A54.8†), syphilis (A52.7†))" },
+  { code: "L87", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Transepidermal elimination disorders", subcodes: [
+    { code: "L87.0", title: "Keratosis follicularis et parafollicularis in cutem penetrans [Kyrle]" },
+    { code: "L87.1", title: "Reactive perforating collagenosis" },
+    { code: "L87.2", title: "Elastosis perforans serpiginosa" },
+    { code: "L87.8", title: "Other transepidermal elimination disorders" },
+    { code: "L87.9", title: "Transepidermal elimination disorder, unspecified" }
+  ]},
+  { code: "L88", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Pyoderma gangrenosum (Dermatitis gangrenosa)" },
+  { code: "L89", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Decubitus ulcer and pressure area (Bed sore; Plaster ulcer; Pressure ulcer)", subcodes: [
+    { code: "L89.0", title: "Stage I decubitus ulcer and pressure area (Nonblanchable erythema)" },
+    { code: "L89.1", title: "Stage II decubitus ulcer and pressure area (Partial thickness skin loss)" },
+    { code: "L89.2", title: "Stage III decubitus ulcer and pressure area (Full thickness skin loss)" },
+    { code: "L89.3", title: "Stage IV decubitus ulcer and pressure area (Full thickness tissue loss)" },
+    { code: "L89.9", title: "Decubitus ulcer and pressure area, unspecified" }
+  ]},
+  { code: "L90", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Atrophic disorders of skin", subcodes: [
+    { code: "L90.0", title: "Lichen sclerosus et atrophicus (Balanitis xerotica obliterans)" },
+    { code: "L90.1", title: "Anetoderma of Schweninger-Buzzi" },
+    { code: "L90.2", title: "Anetoderma of Jadassohn-Pellizzari" },
+    { code: "L90.3", title: "Atrophoderma of Pasini and Pierini" },
+    { code: "L90.4", title: "Acrodermatitis chronica atrophicans" },
+    { code: "L90.5", title: "Scar conditions and fibrosis of skin (Adherent scar (skin); Cicatrix; Disfiguring scar; Scar NOS)", excludes: ["hypertrophic scar (L91.0); keloid scar (L91.0)"] },
+    { code: "L90.6", title: "Striae atrophicae" },
+    { code: "L90.8", title: "Other atrophic disorders of skin" },
+    { code: "L90.9", title: "Atrophic disorder of skin, unspecified" }
+  ]},
+  { code: "L91", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Hypertrophic disorders of skin", subcodes: [
+    { code: "L91.0", title: "Keloid scar (Hypertrophic scar; Keloid)" },
+    { code: "L91.8", title: "Other hypertrophic disorders of skin" },
+    { code: "L91.9", title: "Hypertrophic disorder of skin, unspecified" }
+  ]},
+  { code: "L92", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Granulomatous disorders of skin and subcutaneous tissue", subcodes: [
+    { code: "L92.0", title: "Granuloma annulare" },
+    { code: "L92.1", title: "Necrobiosis lipoidica, not elsewhere classified", excludes: ["in diabetes (E10-E14† with common fourth character .6)"] },
+    { code: "L92.2", title: "Granuloma faciale [eosinophilic granuloma of skin]" },
+    { code: "L92.3", title: "Foreign body granuloma of skin and subcutaneous tissue" },
+    { code: "L92.8", title: "Other granulomatous disorders of skin and subcutaneous tissue" },
+    { code: "L92.9", title: "Granulomatous disorder of skin and subcutaneous tissue, unspecified" }
+  ]},
+  { code: "L93", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Lupus erythematosus", excludes: ["systemic lupus erythematosus (M32.-)"], subcodes: [
+    { code: "L93.0", title: "Discoid lupus erythematosus (Lupus erythematosus NOS)" },
+    { code: "L93.1", title: "Subacute cutaneous lupus erythematosus" },
+    { code: "L93.2", title: "Other local lupus erythematosus (Lupus erythematosus profundus; Lupus panniculitis)" }
+  ]},
+  { code: "L94", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Other localized connective tissue disorders", subcodes: [
+    { code: "L94.0", title: "Localized scleroderma [morphea]" },
+    { code: "L94.1", title: "Linear scleroderma (En coup de sabre lesion)" },
+    { code: "L94.2", title: "Calcinosis cutis" },
+    { code: "L94.3", title: "Sclerodactyly" },
+    { code: "L94.4", title: "Gottron papules" },
+    { code: "L94.5", title: "Poikiloderma vasculare atrophicans" },
+    { code: "L94.6", title: "Ainhum" },
+    { code: "L94.8", title: "Other specified localized connective tissue disorders" },
+    { code: "L94.9", title: "Localized connective tissue disorder, unspecified" }
+  ]},
+  { code: "L95", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Vasculitis limited to skin, not elsewhere classified", excludes: ["leukocytoclastic vasculitis (M31.0); livedoid vasculitis (I73.8); Schönlein-Henoch purpura (D69.0); serum sickness (T80.6); urticarial vasculitis (L50.8)"], subcodes: [
+    { code: "L95.0", title: "Livedoid vasculopathy" },
+    { code: "L95.1", title: "Erythema elevatum et diutinum" },
+    { code: "L95.8", title: "Other vasculitis limited to skin" },
+    { code: "L95.9", title: "Vasculitis limited to skin, unspecified" }
+  ]},
+  { code: "L97", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Ulcer of lower limb, not elsewhere classified", excludes: ["decubitus ulcer (L89.-); gangrene (R02); skin infections (L00-L08); specific infections - see alphabetical index; varicose ulcer (I83.0, I83.2)" ] },
+  { code: "L98", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Other disorders of skin and subcutaneous tissue, not elsewhere classified", subcodes: [
+    { code: "L98.0", title: "Pyogenic granuloma" },
+    { code: "L98.2", title: "Febrile neutrophilic dermatosis [Sweet]" },
+    { code: "L98.3", title: "Eosinophilic cellulitis [Wells]" },
+    { code: "L98.4", title: "Chronic ulcer of skin, not elsewhere classified (Chronic ulcer of skin NOS; Tropical ulcer NOS; Ulcer of skin NOS)" },
+    { code: "L98.5", title: "Mucinosis of skin (Focal mucinosis; Lichen myxoedematosus)" },
+    { code: "L98.6", title: "Other infiltrative disorders of skin and subcutaneous tissue" },
+    { code: "L98.8", title: "Other specified disorders of skin and subcutaneous tissue" },
+    { code: "L98.9", title: "Disorder of skin and subcutaneous tissue, unspecified" }
+  ]},
+  { code: "L99*", chapter: "Ch12", block: "L80-L99 Other disorders of the skin and subcutaneous tissue", title: "Other disorders of skin and subcutaneous tissue in diseases classified elsewhere", subcodes: [
+    { code: "L99.0*", title: "Amyloidosis of skin (E85.-†) (Lichen amyloidosus; Macular amyloidosis)" },
+    { code: "L99.8*", title: "Other specified disorders of skin and subcutaneous tissue in diseases classified elsewhere (Syphilitic alopecia (A51.3†); Syphilitic leukoderma (A51.3†))" }
+  ]},
       { code: "M06", chapter: "Ch13", block: "M05–M14 Inflammatory polyarthropathies", title: "Other rheumatoid arthritis", subcodes: [{ code: "M06.9", title: "Rheumatoid arthritis, unspecified" }] },
       { code: "M17", chapter: "Ch13", block: "M15–M19 Arthrosis", title: "Gonarthrosis [arthrosis of knee]", subcodes: [{ code: "M17.9", title: "Gonarthrosis, unspecified" }] },
       { code: "M54", chapter: "Ch13", block: "M50–M54 Other dorsopathies", title: "Dorsalgia", subcodes: [{ code: "M54.5", title: "Low back pain" }] },
