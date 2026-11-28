@@ -12064,11 +12064,1654 @@
   { code: "R98", chapter: "Ch18", block: "R95-R99 Ill-defined and unknown causes of mortality", title: "Unattended death (Found dead; Death in circumstances where body was found and no cause could be discovered)" },
   { code: "R99", chapter: "Ch18", block: "R95-R99 Ill-defined and unknown causes of mortality", title: "Other ill-defined and unspecified causes of mortality (Cause of death unknown NOS; Died without sign of disease NOS; Found dead NOS)" },
      
-      { code: "S06", chapter: "Ch19", block: "S00–S09 Injuries to the head", title: "Intracranial injury", subcodes: [{ code: "S06.9", title: "Intracranial injury, unspecified" }] },
-      { code: "S72", chapter: "Ch19", block: "S70–S79 Injuries to the hip and thigh", title: "Fracture of femur", subcodes: [{ code: "S72.9", title: "Fracture of femur, part unspecified" }] },
-      { code: "T14", chapter: "Ch19", block: "T08–T14 Injuries to unspecified body region", title: "Injury of unspecified body region", subcodes: [{ code: "T14.9", title: "Injury, unspecified" }] },
-      { code: "T78", chapter: "Ch19", block: "T66–T78 Other and unspecified effects of external causes", title: "Adverse effects, not elsewhere classified", subcodes: [{ code: "T78.4", title: "Allergy, unspecified" }] },
+      { code: "S00", chapter: "Ch19", block: "S00-S09 Injuries to the head", title: "Superficial injury of head", excludes: ["injury of eye and orbit (S05.-)"], subcodes: [
+    { code: "S00.0", title: "Superficial injury of scalp" },
+    { code: "S00.1", title: "Contusion of eyelid and periocular area (Black eye)" },
+    { code: "S00.2", title: "Other superficial injuries of eyelid and periocular area" },
+    { code: "S00.3", title: "Superficial injury of nose" },
+    { code: "S00.4", title: "Superficial injury of ear" },
+    { code: "S00.5", title: "Superficial injury of lip and oral cavity" },
+    { code: "S00.7", title: "Multiple superficial injuries of head" },
+    { code: "S00.8", title: "Superficial injury of other parts of head" },
+    { code: "S00.9", title: "Superficial injury of head, unspecified" }
+  ]},
+  { code: "S01", chapter: "Ch19", block: "S00-S09 Injuries to the head", title: "Open wound of head", excludes: ["injury of eye and orbit (S05.-)"], subcodes: [
+    { code: "S01.0", title: "Open wound of scalp" },
+    { code: "S01.1", title: "Open wound of eyelid and periocular area" },
+    { code: "S01.2", title: "Open wound of nose" },
+    { code: "S01.3", title: "Open wound of ear" },
+    { code: "S01.4", title: "Open wound of lip and oral cavity" },
+    { code: "S01.7", title: "Multiple open wounds of head" },
+    { code: "S01.8", title: "Open wound of other parts of head" },
+    { code: "S01.9", title: "Open wound of head, unspecified" }
+  ]},
+  { code: "S02", chapter: "Ch19", block: "S00-S09 Injuries to the head", title: "Fracture of skull and facial bones", subcodes: [
+    { code: "S02.0", title: "Fracture of vault of skull (Frontal bone; Parietal bone)" },
+    { code: "S02.1", title: "Fracture of base of skull (Anterior, middle or posterior fossa; Ethmoid; Occipital; Orbital roof; Sphenoid; Temporal bone)" },
+    { code: "S02.2", title: "Fracture of nasal bones" },
+    { code: "S02.3", title: "Fracture of orbital floor" },
+    { code: "S02.4", title: "Fracture of malar and maxillary bones (Upper jaw; Zygoma)" },
+    { code: "S02.5", title: "Fracture of tooth" },
+    { code: "S02.6", title: "Fracture of mandible (Lower jaw)" },
+    { code: "S02.7", title: "Multiple fractures involving skull and facial bones" },
+    { code: "S02.8", title: "Fractures of other skull and facial bones" },
+    { code: "S02.9", title: "Fracture of skull and facial bones, part unspecified" }
+  ]},
+  { code: "S03", chapter: "Ch19", block: "S00-S09 Injuries to the head", title: "Dislocation, sprain and strain of joints and ligaments of head", subcodes: [
+    { code: "S03.0", title: "Dislocation of jaw" },
+    { code: "S03.1", title: "Dislocation of septal cartilage of nose" },
+    { code: "S03.2", title: "Dislocation of tooth" },
+    { code: "S03.3", title: "Dislocation of other and unspecified parts of head" },
+    { code: "S03.4", title: "Sprain and strain of jaw" },
+    { code: "S03.5", title: "Sprain and strain of joints and ligaments of other and unspecified parts of head" }
+  ]},
+  { code: "S04", chapter: "Ch19", block: "S00-S09 Injuries to the head", title: "Injury of cranial nerves", subcodes: [
+    { code: "S04.0", title: "Injury of optic nerve [2nd nerve] and pathways" },
+    { code: "S04.1", title: "Injury of oculomotor nerve [3rd nerve]" },
+    { code: "S04.2", title: "Injury of trochlear nerve [4th nerve]" },
+    { code: "S04.3", title: "Injury of trigeminal nerve [5th nerve]" },
+    { code: "S04.4", title: "Injury of abducent nerve [6th nerve]" },
+    { code: "S04.5", title: "Injury of facial nerve [7th nerve]" },
+    { code: "S04.6", title: "Injury of acoustic nerve [8th nerve]" },
+    { code: "S04.7", title: "Injury of accessory nerve [11th nerve]" },
+    { code: "S04.8", title: "Injury of other cranial nerves" },
+    { code: "S04.9", title: "Injury of unspecified cranial nerve" }
+  ]},
+  { code: "S05", chapter: "Ch19", block: "S00-S09 Injuries to the head", title: "Injury of eye and orbit", excludes: ["injury of optic nerve [2nd nerve] (S04.0)"], subcodes: [
+    { code: "S05.0", title: "Conjunctival abrasion and corneal abrasion without mention of foreign body" },
+    { code: "S05.1", title: "Contusion of eyeball and orbital tissues" },
+    { code: "S05.2", title: "Ocular laceration and rupture with prolapse or loss of intraocular tissue" },
+    { code: "S05.3", title: "Ocular laceration without prolapse or loss of intraocular tissue" },
+    { code: "S05.4", title: "Penetrating wound of orbit with or without foreign body" },
+    { code: "S05.5", title: "Penetrating wound of eyeball with foreign body" },
+    { code: "S05.6", title: "Penetrating wound of eyeball without foreign body" },
+    { code: "S05.7", title: "Avulsion of eye" },
+    { code: "S05.8", title: "Other injuries of eye and orbit" },
+    { code: "S05.9", title: "Injury of eye and orbit, part unspecified" }
+  ]},
+  { code: "S06", chapter: "Ch19", block: "S00-S09 Injuries to the head", title: "Intracranial injury", excludes: ["fracture of skull and facial bones (S02.-)"], subcodes: [
+    { code: "S06.0", title: "Concussion" },
+    { code: "S06.1", title: "Traumatic cerebral oedema" },
+    { code: "S06.2", title: "Diffuse brain injury" },
+    { code: "S06.3", title: "Focal brain injury" },
+    { code: "S06.4", title: "Epidural haemorrhage" },
+    { code: "S06.5", title: "Traumatic subdural haemorrhage" },
+    { code: "S06.6", title: "Traumatic subarachnoid haemorrhage" },
+    { code: "S06.7", title: "Intracranial injury with prolonged coma" },
+    { code: "S06.8", title: "Other intracranial injuries" },
+    { code: "S06.9", title: "Intracranial injury, unspecified" }
+  ]},
+  { code: "S07", chapter: "Ch19", block: "S00-S09 Injuries to the head", title: "Crushing injury of head", subcodes: [
+    { code: "S07.0", title: "Crushing injury of face" },
+    { code: "S07.1", title: "Crushing injury of skull" },
+    { code: "S07.8", title: "Crushing injury of other parts of head" },
+    { code: "S07.9", title: "Crushing injury of head, part unspecified" }
+  ]},
+  { code: "S08", chapter: "Ch19", block: "S00-S09 Injuries to the head", title: "Traumatic amputation of part of head", subcodes: [
+    { code: "S08.0", title: "Avulsion of scalp" },
+    { code: "S08.1", title: "Traumatic amputation of ear" },
+    { code: "S08.8", title: "Traumatic amputation of other parts of head" },
+    { code: "S08.9", title: "Traumatic amputation of unspecified part of head" }
+  ]},
+  { code: "S09", chapter: "Ch19", block: "S00-S09 Injuries to the head", title: "Other and unspecified injuries of head", subcodes: [
+    { code: "S09.7", title: "Multiple injuries of head" },
+    { code: "S09.8", title: "Other specified injuries of head" },
+    { code: "S09.9", title: "Unspecified injury of head" }
+  ]},
 
+  { code: "S10", chapter: "Ch19", block: "S10-S19 Injuries to the neck", title: "Superficial injury of neck", subcodes: [
+    { code: "S10.0", title: "Contusion of throat" },
+    { code: "S10.1", title: "Other and unspecified superficial injury of throat" },
+    { code: "S10.7", title: "Multiple superficial injuries of neck" },
+    { code: "S10.8", title: "Superficial injury of other parts of neck" },
+    { code: "S10.9", title: "Superficial injury of neck, unspecified" }
+  ]},
+  { code: "S11", chapter: "Ch19", block: "S10-S19 Injuries to the neck", title: "Open wound of neck", excludes: ["decapitation (S18)"], subcodes: [
+    { code: "S11.0", title: "Open wound involving larynx and trachea" },
+    { code: "S11.1", title: "Open wound involving thyroid gland" },
+    { code: "S11.2", title: "Open wound involving pharynx and cervical oesophagus" },
+    { code: "S11.7", title: "Multiple open wounds of neck" },
+    { code: "S11.8", title: "Open wound of other parts of neck" },
+    { code: "S11.9", title: "Open wound of neck, unspecified" }
+  ]},
+  { code: "S12", chapter: "Ch19", block: "S10-S19 Injuries to the neck", title: "Fracture of neck", subcodes: [
+    { code: "S12.0", title: "Fracture of first cervical vertebra" },
+    { code: "S12.1", title: "Fracture of second cervical vertebra" },
+    { code: "S12.2", title: "Fracture of other specified cervical vertebra" },
+    { code: "S12.7", title: "Multiple fractures of cervical spine" },
+    { code: "S12.8", title: "Fracture of other parts of neck" },
+    { code: "S12.9", title: "Fracture of neck, unspecified" }
+  ]},
+  { code: "S13", chapter: "Ch19", block: "S10-S19 Injuries to the neck", title: "Dislocation, sprain and strain of joints and ligaments at neck level", subcodes: [
+    { code: "S13.0", title: "Rupture of cervical intervertebral disc" },
+    { code: "S13.1", title: "Dislocation of cervical vertebra" },
+    { code: "S13.2", title: "Dislocation of other and unspecified parts of neck" },
+    { code: "S13.3", title: "Dislocation of unspecified parts of neck" },
+    { code: "S13.4", title: "Sprain and strain of cervical spine (Whiplash injury)" },
+    { code: "S13.5", title: "Sprain and strain of thyroid region" },
+    { code: "S13.6", title: "Sprain and strain of joints and ligaments of other and unspecified parts of neck" }
+  ]},
+  { code: "S14", chapter: "Ch19", block: "S10-S19 Injuries to the neck", title: "Injury of nerves and spinal cord at neck level", subcodes: [
+    { code: "S14.0", title: "Concussion and oedema of cervical spinal cord" },
+    { code: "S14.1", title: "Other and unspecified injuries of cervical spinal cord" },
+    { code: "S14.2", title: "Injury of nerve root of cervical spine" },
+    { code: "S14.3", title: "Injury of brachial plexus" },
+    { code: "S14.4", title: "Injury of peripheral nerves of neck" },
+    { code: "S14.5", title: "Injury of cervical sympathetic nerves" },
+    { code: "S14.6", title: "Injury of other and unspecified nerves of neck" }
+  ]},
+  { code: "S15", chapter: "Ch19", block: "S10-S19 Injuries to the neck", title: "Injury of blood vessels at neck level", subcodes: [
+    { code: "S15.0", title: "Injury of carotid artery" },
+    { code: "S15.1", title: "Injury of vertebral artery" },
+    { code: "S15.2", title: "Injury of external jugular vein" },
+    { code: "S15.3", title: "Injury of internal jugular vein" },
+    { code: "S15.7", title: "Injury of multiple blood vessels at neck level" },
+    { code: "S15.8", title: "Injury of other blood vessels at neck level" },
+    { code: "S15.9", title: "Injury of unspecified blood vessel at neck level" }
+  ]},
+  { code: "S16", chapter: "Ch19", block: "S10-S19 Injuries to the neck", title: "Injury of muscle and tendon at neck level" },
+  { code: "S17", chapter: "Ch19", block: "S10-S19 Injuries to the neck", title: "Crushing injury of neck", subcodes: [
+    { code: "S17.0", title: "Crushing injury of larynx and trachea" },
+    { code: "S17.8", title: "Crushing injury of other parts of neck" },
+    { code: "S17.9", title: "Crushing injury of neck, part unspecified" }
+  ]},
+  { code: "S18", chapter: "Ch19", block: "S10-S19 Injuries to the neck", title: "Traumatic amputation at neck level" },
+  { code: "S19", chapter: "Ch19", block: "S10-S19 Injuries to the neck", title: "Other and unspecified injuries of neck", subcodes: [
+    { code: "S19.7", title: "Multiple injuries of neck" },
+    { code: "S19.8", title: "Other specified injuries of neck" },
+    { code: "S19.9", title: "Unspecified injury of neck" }
+  ]},
+
+  { code: "S20", chapter: "Ch19", block: "S20-S29 Injuries to the thorax", title: "Superficial injury of thorax", subcodes: [
+    { code: "S20.0", title: "Contusion of breast" },
+    { code: "S20.1", title: "Other and unspecified superficial injuries of breast" },
+    { code: "S20.2", title: "Contusion of thorax" },
+    { code: "S20.3", title: "Other superficial injuries of front wall of thorax" },
+    { code: "S20.4", title: "Other superficial injuries of back wall of thorax" },
+    { code: "S20.7", title: "Multiple superficial injuries of thorax" },
+    { code: "S20.8", title: "Superficial injury of other and unspecified parts of thorax" }
+  ]},
+  { code: "S21", chapter: "Ch19", block: "S20-S29 Injuries to the thorax", title: "Open wound of thorax", subcodes: [
+    { code: "S21.0", title: "Open wound of breast" },
+    { code: "S21.1", title: "Open wound of front wall of thorax" },
+    { code: "S21.2", title: "Open wound of back wall of thorax" },
+    { code: "S21.7", title: "Multiple open wounds of thoracic wall" },
+    { code: "S21.8", title: "Open wound of other parts of thorax" },
+    { code: "S21.9", title: "Open wound of thorax, part unspecified" }
+  ]},
+  { code: "S22", chapter: "Ch19", block: "S20-S29 Injuries to the thorax", title: "Fracture of rib(s), sternum and thoracic spine", subcodes: [
+    { code: "S22.0", title: "Fracture of thoracic vertebra" },
+    { code: "S22.1", title: "Multiple fractures of thoracic spine" },
+    { code: "S22.2", title: "Fracture of sternum" },
+    { code: "S22.3", title: "Fracture of rib" },
+    { code: "S22.4", title: "Multiple fractures of ribs" },
+    { code: "S22.5", title: "Flail chest" },
+    { code: "S22.8", title: "Fracture of other parts of bony thorax" },
+    { code: "S22.9", title: "Fracture of bony thorax, part unspecified" }
+  ]},
+  { code: "S23", chapter: "Ch19", block: "S20-S29 Injuries to the thorax", title: "Dislocation, sprain and strain of joints and ligaments of thorax", subcodes: [
+    { code: "S23.0", title: "Rupture of thoracic intervertebral disc" },
+    { code: "S23.1", title: "Dislocation of thoracic vertebra" },
+    { code: "S23.2", title: "Dislocation of other and unspecified parts of thorax" },
+    { code: "S23.3", title: "Sprain and strain of thoracic spine" },
+    { code: "S23.4", title: "Sprain and strain of rib and sternum" },
+    { code: "S23.5", title: "Sprain and strain of other and unspecified parts of thorax" }
+  ]},
+  { code: "S24", chapter: "Ch19", block: "S20-S29 Injuries to the thorax", title: "Injury of nerves and spinal cord at thorax level", subcodes: [
+    { code: "S24.0", title: "Concussion and oedema of thoracic spinal cord" },
+    { code: "S24.1", title: "Other and unspecified injuries of thoracic spinal cord" },
+    { code: "S24.2", title: "Injury of nerve root of thoracic spine" },
+    { code: "S24.3", title: "Injury of peripheral nerves of thorax" },
+    { code: "S24.4", title: "Injury of thoracic sympathetic nerves" },
+    { code: "S24.5", title: "Injury of other nerves of thorax" },
+    { code: "S24.6", title: "Injury of unspecified nerve of thorax" }
+  ]},
+  { code: "S25", chapter: "Ch19", block: "S20-S29 Injuries to the thorax", title: "Injury of blood vessels of thorax", subcodes: [
+    { code: "S25.0", title: "Injury of thoracic aorta" },
+    { code: "S25.1", title: "Injury of innominate or subclavian artery" },
+    { code: "S25.2", title: "Injury of superior vena cava" },
+    { code: "S25.3", title: "Injury of innominate or subclavian vein" },
+    { code: "S25.4", title: "Injury of pulmonary blood vessels" },
+    { code: "S25.5", title: "Injury of intercostal blood vessels" },
+    { code: "S25.7", title: "Injury of multiple blood vessels of thorax" },
+    { code: "S25.8", title: "Injury of other blood vessels of thorax" },
+    { code: "S25.9", title: "Injury of unspecified blood vessel of thorax" }
+  ]},
+  { code: "S26", chapter: "Ch19", block: "S20-S29 Injuries to the thorax", title: "Injury of heart", subcodes: [
+    { code: "S26.0", title: "Injury of heart with haemopericardium" },
+    { code: "S26.8", title: "Other injuries of heart" },
+    { code: "S26.9", title: "Injury of heart, unspecified" }
+  ]},
+  { code: "S27", chapter: "Ch19", block: "S20-S29 Injuries to the thorax", title: "Injury of other and unspecified intrathoracic organs", subcodes: [
+    { code: "S27.0", title: "Traumatic pneumothorax" },
+    { code: "S27.1", title: "Traumatic haemothorax" },
+    { code: "S27.2", title: "Traumatic haemopneumothorax" },
+    { code: "S27.3", title: "Other injuries of lung" },
+    { code: "S27.4", title: "Injury of bronchus" },
+    { code: "S27.5", title: "Injury of thoracic trachea" },
+    { code: "S27.6", title: "Injury of pleura" },
+    { code: "S27.7", title: "Multiple injuries of intrathoracic organs" },
+    { code: "S27.8", title: "Injury of other specified intrathoracic organs (Diaphragm; Lymphatic thoracic duct; Oesophagus (thoracic part); Thymus gland)" },
+    { code: "S27.9", title: "Injury of unspecified intrathoracic organ" }
+  ]},
+  { code: "S28", chapter: "Ch19", block: "S20-S29 Injuries to the thorax", title: "Crushing injury of thorax and traumatic amputation of part of thorax", subcodes: [
+    { code: "S28.0", title: "Crushed chest" },
+    { code: "S28.1", title: "Traumatic amputation of part of thorax" }
+  ]},
+  { code: "S29", chapter: "Ch19", block: "S20-S29 Injuries to the thorax", title: "Other and unspecified injuries of thorax", subcodes: [
+    { code: "S29.0", title: "Injury of muscle and tendon at thorax level" },
+    { code: "S29.7", title: "Multiple injuries of thorax" },
+    { code: "S29.8", title: "Other specified injuries of thorax" },
+    { code: "S29.9", title: "Unspecified injury of thorax" }
+  ]},
+
+  { code: "S30", chapter: "Ch19", block: "S30-S39 Injuries to the abdomen, lower back, lumbar spine and pelvis", title: "Superficial injury of abdomen, lower back and pelvis", subcodes: [
+    { code: "S30.0", title: "Contusion of lower back and pelvis" },
+    { code: "S30.1", title: "Contusion of abdominal wall" },
+    { code: "S30.2", title: "Contusion of external genital organs" },
+    { code: "S30.7", title: "Multiple superficial injuries of abdomen, lower back and pelvis" },
+    { code: "S30.8", title: "Other superficial injuries of abdomen, lower back and pelvis" },
+    { code: "S30.9", title: "Superficial injury of abdomen, lower back and pelvis, unspecified" }
+  ]},
+  { code: "S31", chapter: "Ch19", block: "S30-S39 Injuries to the abdomen, lower back, lumbar spine and pelvis", title: "Open wound of abdomen, lower back and pelvis", subcodes: [
+    { code: "S31.0", title: "Open wound of lower back and pelvis" },
+    { code: "S31.1", title: "Open wound of abdominal wall" },
+    { code: "S31.2", title: "Open wound of penis" },
+    { code: "S31.3", title: "Open wound of scrotum and testes" },
+    { code: "S31.4", title: "Open wound of vagina and vulva" },
+    { code: "S31.5", title: "Open wound of other and unspecified external genital organs" },
+    { code: "S31.7", title: "Multiple open wounds of abdomen, lower back and pelvis" },
+    { code: "S31.8", title: "Open wound of other and unspecified parts of abdomen" }
+  ]},
+  { code: "S32", chapter: "Ch19", block: "S30-S39 Injuries to the abdomen, lower back, lumbar spine and pelvis", title: "Fracture of lumbar spine and pelvis", subcodes: [
+    { code: "S32.0", title: "Fracture of lumbar vertebra" },
+    { code: "S32.1", title: "Fracture of sacrum" },
+    { code: "S32.2", title: "Fracture of coccyx" },
+    { code: "S32.3", title: "Fracture of ilium" },
+    { code: "S32.4", title: "Fracture of acetabulum" },
+    { code: "S32.5", title: "Fracture of pubis" },
+    { code: "S32.7", title: "Multiple fractures of lumbar spine and pelvis" },
+    { code: "S32.8", title: "Fracture of other and unspecified parts of lumbar spine and pelvis" }
+  ]},
+  { code: "S33", chapter: "Ch19", block: "S30-S39 Injuries to the abdomen, lower back, lumbar spine and pelvis", title: "Dislocation, sprain and strain of joints and ligaments of lumbar spine and pelvis", subcodes: [
+    { code: "S33.0", title: "Rupture of lumbar intervertebral disc" },
+    { code: "S33.1", title: "Dislocation of lumbar vertebra" },
+    { code: "S33.2", title: "Dislocation of sacroiliac and sacrococcygeal joint" },
+    { code: "S33.3", title: "Dislocation of other and unspecified parts of lumbar spine and pelvis" },
+    { code: "S33.4", title: "Rupture of symphysis pubis" },
+    { code: "S33.5", title: "Sprain and strain of lumbar spine" },
+    { code: "S33.6", title: "Sprain and strain of sacroiliac joint" },
+    { code: "S33.7", title: "Sprain and strain of other and unspecified parts of lumbar spine and pelvis" }
+  ]},
+  { code: "S34", chapter: "Ch19", block: "S30-S39 Injuries to the abdomen, lower back, lumbar spine and pelvis", title: "Injury of nerves and lumbar spinal cord at abdomen, lower back and pelvis level", subcodes: [
+    { code: "S34.0", title: "Concussion and oedema of lumbar spinal cord" },
+    { code: "S34.1", title: "Other injury of lumbar spinal cord" },
+    { code: "S34.2", title: "Injury of nerve root of lumbar and sacral spine" },
+    { code: "S34.3", title: "Injury of cauda equina" },
+    { code: "S34.4", title: "Injury of lumbosacral plexus" },
+    { code: "S34.5", title: "Injury of lumbar, sacral and pelvic sympathetic nerves" },
+    { code: "S34.6", title: "Injury of peripheral nerve(s) of abdomen, lower back and pelvis" },
+    { code: "S34.8", title: "Injury of other and unspecified nerves at abdomen, lower back and pelvis level" }
+  ]},
+  { code: "S35", chapter: "Ch19", block: "S30-S39 Injuries to the abdomen, lower back, lumbar spine and pelvis", title: "Injury of blood vessels at abdomen, lower back and pelvis level", subcodes: [
+    { code: "S35.0", title: "Injury of abdominal aorta" },
+    { code: "S35.1", title: "Injury of inferior vena cava" },
+    { code: "S35.2", title: "Injury of coeliac or mesenteric artery" },
+    { code: "S35.3", title: "Injury of portal or splenic vein" },
+    { code: "S35.4", title: "Injury of renal blood vessels" },
+    { code: "S35.5", title: "Injury of iliac blood vessels" },
+    { code: "S35.7", title: "Injury of multiple blood vessels at abdomen, lower back and pelvis level" },
+    { code: "S35.8", title: "Injury of other blood vessels at abdomen, lower back and pelvis level" },
+    { code: "S35.9", title: "Injury of unspecified blood vessel at abdomen, lower back and pelvis level" }
+  ]},
+  { code: "S36", chapter: "Ch19", block: "S30-S39 Injuries to the abdomen, lower back, lumbar spine and pelvis", title: "Injury of intra-abdominal organs", subcodes: [
+    { code: "S36.0", title: "Injury of spleen" },
+    { code: "S36.1", title: "Injury of liver or gallbladder" },
+    { code: "S36.2", title: "Injury of pancreas" },
+    { code: "S36.3", title: "Injury of stomach" },
+    { code: "S36.4", title: "Injury of small intestine" },
+    { code: "S36.5", title: "Injury of colon" },
+    { code: "S36.6", title: "Injury of rectum" },
+    { code: "S36.7", title: "Injury of multiple intra-abdominal organs" },
+    { code: "S36.8", title: "Injury of other intra-abdominal organs (Peritoneum; Retroperitoneum)" },
+    { code: "S36.9", title: "Injury of unspecified intra-abdominal organ" }
+  ]},
+  { code: "S37", chapter: "Ch19", block: "S30-S39 Injuries to the abdomen, lower back, lumbar spine and pelvis", title: "Injury of urinary and pelvic organs", subcodes: [
+    { code: "S37.0", title: "Injury of kidney" },
+    { code: "S37.1", title: "Injury of ureter" },
+    { code: "S37.2", title: "Injury of bladder" },
+    { code: "S37.3", title: "Injury of urethra" },
+    { code: "S37.4", title: "Injury of ovary" },
+    { code: "S37.5", title: "Injury of fallopian tube" },
+    { code: "S37.6", title: "Injury of uterus" },
+    { code: "S37.7", title: "Injury of multiple pelvic organs" },
+    { code: "S37.8", title: "Injury of other pelvic organs (Adrenal gland; Prostate; Seminal vesicle; Vas deferens)" },
+    { code: "S37.9", title: "Injury of unspecified pelvic organ" }
+  ]},
+  { code: "S38", chapter: "Ch19", block: "S30-S39 Injuries to the abdomen, lower back, lumbar spine and pelvis", title: "Crushing injury and traumatic amputation of part of abdomen, lower back and pelvis", subcodes: [
+    { code: "S38.0", title: "Crushing injury of external genital organs" },
+    { code: "S38.1", title: "Crushing injury of other and unspecified parts of abdomen, lower back and pelvis" },
+    { code: "S38.2", title: "Traumatic amputation of external genital organs" },
+    { code: "S38.3", title: "Traumatic amputation of other and unspecified parts of abdomen, lower back and pelvis" }
+  ]},
+  { code: "S39", chapter: "Ch19", block: "S30-S39 Injuries to the abdomen, lower back, lumbar spine and pelvis", title: "Other and unspecified injuries of abdomen, lower back and pelvis", subcodes: [
+    { code: "S39.0", title: "Injury of muscle and tendon of abdomen, lower back and pelvis" },
+    { code: "S39.6", title: "Injury of intra-abdominal organ(s) with pelvic organ(s)" },
+    { code: "S39.7", title: "Other multiple injuries of abdomen, lower back and pelvis" },
+    { code: "S39.8", title: "Other specified injuries of abdomen, lower back and pelvis" },
+    { code: "S39.9", title: "Unspecified injury of abdomen, lower back and pelvis" }
+  ]},
+
+  { code: "S40", chapter: "Ch19", block: "S40-S49 Injuries to the shoulder and upper arm", title: "Superficial injury of shoulder and upper arm", subcodes: [
+    { code: "S40.0", title: "Contusion of shoulder and upper arm" },
+    { code: "S40.7", title: "Multiple superficial injuries of shoulder and upper arm" },
+    { code: "S40.8", title: "Other superficial injuries of shoulder and upper arm" },
+    { code: "S40.9", title: "Superficial injury of shoulder and upper arm, unspecified" }
+  ]},
+  { code: "S41", chapter: "Ch19", block: "S40-S49 Injuries to the shoulder and upper arm", title: "Open wound of shoulder and upper arm", subcodes: [
+    { code: "S41.0", title: "Open wound of shoulder" },
+    { code: "S41.1", title: "Open wound of upper arm" },
+    { code: "S41.7", title: "Multiple open wounds of shoulder and upper arm" },
+    { code: "S41.8", title: "Open wound of other and unspecified parts of shoulder girdle" }
+  ]},
+  { code: "S42", chapter: "Ch19", block: "S40-S49 Injuries to the shoulder and upper arm", title: "Fracture of shoulder and upper arm", subcodes: [
+    { code: "S42.0", title: "Fracture of clavicle (Collarbone)" },
+    { code: "S42.1", title: "Fracture of scapula (Shoulder blade)" },
+    { code: "S42.2", title: "Fracture of upper end of humerus" },
+    { code: "S42.3", title: "Fracture of shaft of humerus" },
+    { code: "S42.4", title: "Fracture of lower end of humerus" },
+    { code: "S42.7", title: "Multiple fractures of clavicle, scapula and humerus" },
+    { code: "S42.8", title: "Fracture of other parts of shoulder and upper arm" },
+    { code: "S42.9", title: "Fracture of shoulder girdle, part unspecified" }
+  ]},
+  { code: "S43", chapter: "Ch19", block: "S40-S49 Injuries to the shoulder and upper arm", title: "Dislocation, sprain and strain of joints and ligaments of shoulder girdle", subcodes: [
+    { code: "S43.0", title: "Dislocation of shoulder joint" },
+    { code: "S43.1", title: "Dislocation of acromioclavicular joint" },
+    { code: "S43.2", title: "Dislocation of sternoclavicular joint" },
+    { code: "S43.3", title: "Dislocation of other and unspecified parts of shoulder girdle" },
+    { code: "S43.4", title: "Sprain and strain of shoulder joint" },
+    { code: "S43.5", title: "Sprain and strain of acromioclavicular joint" },
+    { code: "S43.6", title: "Sprain and strain of sternoclavicular joint" },
+    { code: "S43.7", title: "Sprain and strain of other and unspecified parts of shoulder girdle" }
+  ]},
+  { code: "S44", chapter: "Ch19", block: "S40-S49 Injuries to the shoulder and upper arm", title: "Injury of nerves at shoulder and upper arm level", subcodes: [
+    { code: "S44.0", title: "Injury of ulnar nerve at upper arm level" },
+    { code: "S44.1", title: "Injury of median nerve at upper arm level" },
+    { code: "S44.2", title: "Injury of radial nerve at upper arm level" },
+    { code: "S44.3", title: "Injury of axillary nerve" },
+    { code: "S44.4", title: "Injury of musculocutaneous nerve" },
+    { code: "S44.5", title: "Injury of cutaneous sensory nerve at shoulder and upper arm level" },
+    { code: "S44.7", title: "Injury of multiple nerves at shoulder and upper arm level" },
+    { code: "S44.8", title: "Injury of other nerves at shoulder and upper arm level" },
+    { code: "S44.9", title: "Injury of unspecified nerve at shoulder and upper arm level" }
+  ]},
+  { code: "S45", chapter: "Ch19", block: "S40-S49 Injuries to the shoulder and upper arm", title: "Injury of blood vessels at shoulder and upper arm level", subcodes: [
+    { code: "S45.0", title: "Injury of axillary artery" },
+    { code: "S45.1", title: "Injury of brachial artery" },
+    { code: "S45.2", title: "Injury of axillary or brachial vein" },
+    { code: "S45.7", title: "Injury of multiple blood vessels at shoulder and upper arm level" },
+    { code: "S45.8", title: "Injury of other blood vessels at shoulder and upper arm level" },
+    { code: "S45.9", title: "Injury of unspecified blood vessel at shoulder and upper arm level" }
+  ]},
+  { code: "S46", chapter: "Ch19", block: "S40-S49 Injuries to the shoulder and upper arm", title: "Injury of muscle and tendon at shoulder and upper arm level", subcodes: [
+    { code: "S46.0", title: "Injury of tendon of the rotator cuff" },
+    { code: "S46.1", title: "Injury of muscle and tendon of long head of biceps" },
+    { code: "S46.2", title: "Injury of muscle and tendon of other parts of biceps" },
+    { code: "S46.3", title: "Injury of muscle and tendon of triceps" },
+    { code: "S46.7", title: "Injury of multiple muscles and tendons at shoulder and upper arm level" },
+    { code: "S46.8", title: "Injury of other muscles and tendons at shoulder and upper arm level" },
+    { code: "S46.9", title: "Injury of unspecified muscle and tendon at shoulder and upper arm level" }
+  ]},
+  { code: "S47", chapter: "Ch19", block: "S40-S49 Injuries to the shoulder and upper arm", title: "Crushing injury of shoulder and upper arm" },
+  { code: "S48", chapter: "Ch19", block: "S40-S49 Injuries to the shoulder and upper arm", title: "Traumatic amputation of shoulder and upper arm", subcodes: [
+    { code: "S48.0", title: "Traumatic amputation at shoulder joint" },
+    { code: "S48.1", title: "Traumatic amputation at level between shoulder and elbow" },
+    { code: "S48.9", title: "Traumatic amputation of shoulder and upper arm, level unspecified" }
+  ]},
+  { code: "S49", chapter: "Ch19", block: "S40-S49 Injuries to the shoulder and upper arm", title: "Other and unspecified injuries of shoulder and upper arm", subcodes: [
+    { code: "S49.7", title: "Multiple injuries of shoulder and upper arm" },
+    { code: "S49.8", title: "Other specified injuries of shoulder and upper arm" },
+    { code: "S49.9", title: "Unspecified injury of shoulder and upper arm" }
+  ]},
+
+  { code: "S50", chapter: "Ch19", block: "S50-S59 Injuries to the elbow and forearm", title: "Superficial injury of elbow and forearm", subcodes: [
+    { code: "S50.0", title: "Contusion of elbow" },
+    { code: "S50.1", title: "Other superficial injuries of elbow" },
+    { code: "S50.7", title: "Multiple superficial injuries of forearm" },
+    { code: "S50.8", title: "Other superficial injuries of forearm" },
+    { code: "S50.9", title: "Superficial injury of forearm, unspecified" }
+  ]},
+  { code: "S51", chapter: "Ch19", block: "S50-S59 Injuries to the elbow and forearm", title: "Open wound of forearm", subcodes: [
+    { code: "S51.0", title: "Open wound of elbow" },
+    { code: "S51.7", title: "Multiple open wounds of forearm" },
+    { code: "S51.8", title: "Open wound of other parts of forearm" },
+    { code: "S51.9", title: "Open wound of forearm, part unspecified" }
+  ]},
+  { code: "S52", chapter: "Ch19", block: "S50-S59 Injuries to the elbow and forearm", title: "Fracture of forearm", subcodes: [
+    { code: "S52.0", title: "Fracture of upper end of ulna" },
+    { code: "S52.1", title: "Fracture of upper end of radius" },
+    { code: "S52.2", title: "Fracture of shaft of ulna" },
+    { code: "S52.3", title: "Fracture of shaft of radius" },
+    { code: "S52.4", title: "Fracture of shafts of both ulna and radius" },
+    { code: "S52.5", title: "Fracture of lower end of radius (Colles fracture; Smith fracture)" },
+    { code: "S52.6", title: "Fracture of lower end of both ulna and radius" },
+    { code: "S52.7", title: "Multiple fractures of forearm" },
+    { code: "S52.8", title: "Fracture of other parts of forearm" },
+    { code: "S52.9", title: "Fracture of forearm, part unspecified" }
+  ]},
+  { code: "S53", chapter: "Ch19", block: "S50-S59 Injuries to the elbow and forearm", title: "Dislocation, sprain and strain of joints and ligaments of elbow", subcodes: [
+    { code: "S53.0", title: "Dislocation of radial head" },
+    { code: "S53.1", title: "Dislocation of elbow, unspecified" },
+    { code: "S53.2", title: "Traumatic rupture of radial collateral ligament" },
+    { code: "S53.3", title: "Traumatic rupture of ulnar collateral ligament" },
+    { code: "S53.4", title: "Sprain and strain of elbow" }
+  ]},
+  { code: "S54", chapter: "Ch19", block: "S50-S59 Injuries to the elbow and forearm", title: "Injury of nerves at forearm level", subcodes: [
+    { code: "S54.0", title: "Injury of ulnar nerve at forearm level" },
+    { code: "S54.1", title: "Injury of median nerve at forearm level" },
+    { code: "S54.2", title: "Injury of radial nerve at forearm level" },
+    { code: "S54.3", title: "Injury of cutaneous sensory nerve at forearm level" },
+    { code: "S54.7", title: "Injury of multiple nerves at forearm level" },
+    { code: "S54.8", title: "Injury of other nerves at forearm level" },
+    { code: "S54.9", title: "Injury of unspecified nerve at forearm level" }
+  ]},
+  { code: "S55", chapter: "Ch19", block: "S50-S59 Injuries to the elbow and forearm", title: "Injury of blood vessels at forearm level", subcodes: [
+    { code: "S55.0", title: "Injury of ulnar artery at forearm level" },
+    { code: "S55.1", title: "Injury of radial artery at forearm level" },
+    { code: "S55.2", title: "Injury of vein at forearm level" },
+    { code: "S55.7", title: "Injury of multiple blood vessels at forearm level" },
+    { code: "S55.8", title: "Injury of other blood vessels at forearm level" },
+    { code: "S55.9", title: "Injury of unspecified blood vessel at forearm level" }
+  ]},
+  { code: "S56", chapter: "Ch19", block: "S50-S59 Injuries to the elbow and forearm", title: "Injury of muscle and tendon at forearm level", subcodes: [
+    { code: "S56.0", title: "Injury of flexor muscle and tendon of thumb at forearm level" },
+    { code: "S56.1", title: "Injury of long flexor muscle and tendon of other finger(s) at forearm level" },
+    { code: "S56.2", title: "Injury of other flexor muscle and tendon at forearm level" },
+    { code: "S56.3", title: "Injury of extensor or abductor muscles and tendons of thumb at forearm level" },
+    { code: "S56.4", title: "Injury of extensor muscle and tendon of other finger(s) at forearm level" },
+    { code: "S56.5", title: "Injury of other extensor muscle and tendon at forearm level" },
+    { code: "S56.7", title: "Injury of multiple muscles and tendons at forearm level" },
+    { code: "S56.8", title: "Injury of other and unspecified muscles and tendons at forearm level" }
+  ]},
+  { code: "S57", chapter: "Ch19", block: "S50-S59 Injuries to the elbow and forearm", title: "Crushing injury of forearm", subcodes: [
+    { code: "S57.0", title: "Crushing injury of elbow" },
+    { code: "S57.8", title: "Crushing injury of other parts of forearm" },
+    { code: "S57.9", title: "Crushing injury of forearm, part unspecified" }
+  ]},
+  { code: "S58", chapter: "Ch19", block: "S50-S59 Injuries to the elbow and forearm", title: "Traumatic amputation of forearm", subcodes: [
+    { code: "S58.0", title: "Traumatic amputation at elbow level" },
+    { code: "S58.1", title: "Traumatic amputation at level between elbow and wrist" },
+    { code: "S58.9", title: "Traumatic amputation of forearm, level unspecified" }
+  ]},
+  { code: "S59", chapter: "Ch19", block: "S50-S59 Injuries to the elbow and forearm", title: "Other and unspecified injuries of forearm", subcodes: [
+    { code: "S59.7", title: "Multiple injuries of forearm" },
+    { code: "S59.8", title: "Other specified injuries of forearm" },
+    { code: "S59.9", title: "Unspecified injury of forearm" }
+  ]},
+
+  { code: "S60", chapter: "Ch19", block: "S60-S69 Injuries to the wrist and hand", title: "Superficial injury of wrist and hand", subcodes: [
+    { code: "S60.0", title: "Contusion of finger(s) with damage to nail" },
+    { code: "S60.1", title: "Contusion of finger(s) without damage to nail" },
+    { code: "S60.2", title: "Contusion of other parts of wrist and hand" },
+    { code: "S60.7", title: "Multiple superficial injuries of wrist and hand" },
+    { code: "S60.8", title: "Other superficial injuries of wrist and hand" },
+    { code: "S60.9", title: "Superficial injury of wrist and hand, unspecified" }
+  ]},
+  { code: "S61", chapter: "Ch19", block: "S60-S69 Injuries to the wrist and hand", title: "Open wound of wrist and hand", subcodes: [
+    { code: "S61.0", title: "Open wound of finger(s) without damage to nail" },
+    { code: "S61.1", title: "Open wound of finger(s) with damage to nail" },
+    { code: "S61.7", title: "Multiple open wounds of wrist and hand" },
+    { code: "S61.8", title: "Open wound of other parts of wrist and hand" },
+    { code: "S61.9", title: "Open wound of wrist and hand, part unspecified" }
+  ]},
+  { code: "S62", chapter: "Ch19", block: "S60-S69 Injuries to the wrist and hand", title: "Fracture at wrist and hand level", subcodes: [
+    { code: "S62.0", title: "Fracture of navicular [scaphoid] bone of hand" },
+    { code: "S62.1", title: "Fracture of other carpal bone(s)" },
+    { code: "S62.2", title: "Fracture of first metacarpal bone (Bennett fracture)" },
+    { code: "S62.3", title: "Fracture of other metacarpal bone" },
+    { code: "S62.4", title: "Multiple fractures of metacarpal bones" },
+    { code: "S62.5", title: "Fracture of thumb" },
+    { code: "S62.6", title: "Fracture of other finger" },
+    { code: "S62.7", title: "Multiple fractures of fingers" },
+    { code: "S62.8", title: "Fracture of other and unspecified parts of wrist and hand" }
+  ]},
+  { code: "S63", chapter: "Ch19", block: "S60-S69 Injuries to the wrist and hand", title: "Dislocation, sprain and strain of joints and ligaments at wrist and hand level", subcodes: [
+    { code: "S63.0", title: "Dislocation of wrist" },
+    { code: "S63.1", title: "Dislocation of finger" },
+    { code: "S63.2", title: "Multiple dislocations of fingers" },
+    { code: "S63.3", title: "Traumatic rupture of ligament of wrist and carpus" },
+    { code: "S63.4", title: "Traumatic rupture of ligament of finger at metacarpophalangeal and interphalangeal joint(s)" },
+    { code: "S63.5", title: "Sprain and strain of wrist" },
+    { code: "S63.6", title: "Sprain and strain of finger(s)" },
+    { code: "S63.7", title: "Sprain and strain of other and unspecified parts of hand" }
+  ]},
+  { code: "S64", chapter: "Ch19", block: "S60-S69 Injuries to the wrist and hand", title: "Injury of nerves at wrist and hand level", subcodes: [
+    { code: "S64.0", title: "Injury of ulnar nerve at wrist and hand level" },
+    { code: "S64.1", title: "Injury of median nerve at wrist and hand level" },
+    { code: "S64.2", title: "Injury of radial nerve at wrist and hand level" },
+    { code: "S64.3", title: "Injury of digital nerve of thumb" },
+    { code: "S64.4", title: "Injury of digital nerve of other finger" },
+    { code: "S64.7", title: "Injury of multiple nerves at wrist and hand level" },
+    { code: "S64.8", title: "Injury of other nerves at wrist and hand level" },
+    { code: "S64.9", title: "Injury of unspecified nerve at wrist and hand level" }
+  ]},
+  { code: "S65", chapter: "Ch19", block: "S60-S69 Injuries to the wrist and hand", title: "Injury of blood vessels at wrist and hand level", subcodes: [
+    { code: "S65.0", title: "Injury of ulnar artery at wrist and hand level" },
+    { code: "S65.1", title: "Injury of radial artery at wrist and hand level" },
+    { code: "S65.2", title: "Injury of superficial palmar arch" },
+    { code: "S65.3", title: "Injury of deep palmar arch" },
+    { code: "S65.4", title: "Injury of blood vessel(s) of thumb" },
+    { code: "S65.5", title: "Injury of blood vessel(s) of other finger" },
+    { code: "S65.7", title: "Injury of multiple blood vessels at wrist and hand level" },
+    { code: "S65.8", title: "Injury of other blood vessels at wrist and hand level" },
+    { code: "S65.9", title: "Injury of unspecified blood vessel at wrist and hand level" }
+  ]},
+  { code: "S66", chapter: "Ch19", block: "S60-S69 Injuries to the wrist and hand", title: "Injury of muscle and tendon at wrist and hand level", subcodes: [
+    { code: "S66.0", title: "Injury of long flexor muscle and tendon of thumb at wrist and hand level" },
+    { code: "S66.1", title: "Injury of flexor muscle and tendon of other finger at wrist and hand level" },
+    { code: "S66.2", title: "Injury of extensor muscle and tendon of thumb at wrist and hand level" },
+    { code: "S66.3", title: "Injury of extensor muscle and tendon of other finger at wrist and hand level" },
+    { code: "S66.4", title: "Injury of intrinsic muscle and tendon of thumb at wrist and hand level" },
+    { code: "S66.5", title: "Injury of intrinsic muscle and tendon of other finger at wrist and hand level" },
+    { code: "S66.6", title: "Injury of multiple flexor muscles and tendons at wrist and hand level" },
+    { code: "S66.7", title: "Injury of multiple extensor muscles and tendons at wrist and hand level" },
+    { code: "S66.8", title: "Injury of other muscles and tendons at wrist and hand level" },
+    { code: "S66.9", title: "Injury of unspecified muscle and tendon at wrist and hand level" }
+  ]},
+  { code: "S67", chapter: "Ch19", block: "S60-S69 Injuries to the wrist and hand", title: "Crushing injury of wrist and hand", subcodes: [
+    { code: "S67.0", title: "Crushing injury of thumb and other finger(s)" },
+    { code: "S67.8", title: "Crushing injury of other and unspecified parts of wrist and hand" }
+  ]},
+  { code: "S68", chapter: "Ch19", block: "S60-S69 Injuries to the wrist and hand", title: "Traumatic amputation of wrist and hand", subcodes: [
+    { code: "S68.0", title: "Traumatic amputation of thumb (complete)(partial)" },
+    { code: "S68.1", title: "Traumatic amputation of other single finger (complete)(partial)" },
+    { code: "S68.2", title: "Traumatic amputation of two or more fingers alone (complete)(partial)" },
+    { code: "S68.3", title: "Combined traumatic amputation of (part of) finger(s) with other parts of wrist and hand" },
+    { code: "S68.4", title: "Traumatic amputation of hand at wrist level" },
+    { code: "S68.8", title: "Traumatic amputation of other parts of wrist and hand" },
+    { code: "S68.9", title: "Traumatic amputation of wrist and hand, level unspecified" }
+  ]},
+  { code: "S69", chapter: "Ch19", block: "S60-S69 Injuries to the wrist and hand", title: "Other and unspecified injuries of wrist and hand", subcodes: [
+    { code: "S69.7", title: "Multiple injuries of wrist and hand" },
+    { code: "S69.8", title: "Other specified injuries of wrist and hand" },
+    { code: "S69.9", title: "Unspecified injury of wrist and hand" }
+  ]},
+
+  { code: "S70", chapter: "Ch19", block: "S70-S79 Injuries to the hip and thigh", title: "Superficial injury of hip and thigh", subcodes: [
+    { code: "S70.0", title: "Contusion of hip" },
+    { code: "S70.1", title: "Contusion of thigh" },
+    { code: "S70.7", title: "Multiple superficial injuries of hip and thigh" },
+    { code: "S70.8", title: "Other superficial injuries of hip and thigh" },
+    { code: "S70.9", title: "Superficial injury of hip and thigh, unspecified" }
+  ]},
+  { code: "S71", chapter: "Ch19", block: "S70-S79 Injuries to the hip and thigh", title: "Open wound of hip and thigh", subcodes: [
+    { code: "S71.0", title: "Open wound of hip" },
+    { code: "S71.1", title: "Open wound of thigh" },
+    { code: "S71.7", title: "Multiple open wounds of hip and thigh" },
+    { code: "S71.8", title: "Open wound of other and unspecified parts of pelvic girdle" }
+  ]},
+  { code: "S72", chapter: "Ch19", block: "S70-S79 Injuries to the hip and thigh", title: "Fracture of femur", subcodes: [
+    { code: "S72.0", title: "Fracture of neck of femur (Hip fracture NOS)" },
+    { code: "S72.1", title: "Pertrochanteric fracture (Intertrochanteric fracture; Trochanteric fracture)" },
+    { code: "S72.2", title: "Subtrochanteric fracture" },
+    { code: "S72.3", title: "Fracture of shaft of femur" },
+    { code: "S72.4", title: "Fracture of lower end of femur" },
+    { code: "S72.7", title: "Multiple fractures of femur" },
+    { code: "S72.8", title: "Fracture of other parts of femur" },
+    { code: "S72.9", title: "Fracture of femur, part unspecified" }
+  ]},
+  { code: "S73", chapter: "Ch19", block: "S70-S79 Injuries to the hip and thigh", title: "Dislocation, sprain and strain of joint and ligaments of hip", subcodes: [
+    { code: "S73.0", title: "Dislocation of hip" },
+    { code: "S73.1", title: "Sprain and strain of hip" }
+  ]},
+  { code: "S74", chapter: "Ch19", block: "S70-S79 Injuries to the hip and thigh", title: "Injury of nerves at hip and thigh level", subcodes: [
+    { code: "S74.0", title: "Injury of sciatic nerve at hip and thigh level" },
+    { code: "S74.1", title: "Injury of femoral nerve at hip and thigh level" },
+    { code: "S74.2", title: "Injury of cutaneous sensory nerve at hip and thigh level" },
+    { code: "S74.7", title: "Injury of multiple nerves at hip and thigh level" },
+    { code: "S74.8", title: "Injury of other nerves at hip and thigh level" },
+    { code: "S74.9", title: "Injury of unspecified nerve at hip and thigh level" }
+  ]},
+  { code: "S75", chapter: "Ch19", block: "S70-S79 Injuries to the hip and thigh", title: "Injury of blood vessels at hip and thigh level", subcodes: [
+    { code: "S75.0", title: "Injury of femoral artery" },
+    { code: "S75.1", title: "Injury of femoral vein at hip and thigh level" },
+    { code: "S75.2", title: "Injury of greater saphenous vein at hip and thigh level" },
+    { code: "S75.7", title: "Injury of multiple blood vessels at hip and thigh level" },
+    { code: "S75.8", title: "Injury of other blood vessels at hip and thigh level" },
+    { code: "S75.9", title: "Injury of unspecified blood vessel at hip and thigh level" }
+  ]},
+  { code: "S76", chapter: "Ch19", block: "S70-S79 Injuries to the hip and thigh", title: "Injury of muscle and tendon at hip and thigh level", subcodes: [
+    { code: "S76.0", title: "Injury of muscle and tendon of hip" },
+    { code: "S76.1", title: "Injury of quadriceps muscle and tendon" },
+    { code: "S76.2", title: "Injury of adductor muscle and tendon of thigh" },
+    { code: "S76.3", title: "Injury of muscle and tendon of the posterior muscle group at thigh level" },
+    { code: "S76.4", title: "Injury of other and unspecified muscles and tendons at thigh level" },
+    { code: "S76.7", title: "Injury of multiple muscles and tendons at hip and thigh level" }
+  ]},
+  { code: "S77", chapter: "Ch19", block: "S70-S79 Injuries to the hip and thigh", title: "Crushing injury of hip and thigh", subcodes: [
+    { code: "S77.0", title: "Crushing injury of hip" },
+    { code: "S77.1", title: "Crushing injury of thigh" },
+    { code: "S77.2", title: "Crushing injury of hip and thigh" }
+  ]},
+  { code: "S78", chapter: "Ch19", block: "S70-S79 Injuries to the hip and thigh", title: "Traumatic amputation of hip and thigh", subcodes: [
+    { code: "S78.0", title: "Traumatic amputation at hip joint" },
+    { code: "S78.1", title: "Traumatic amputation at level between hip and knee" },
+    { code: "S78.9", title: "Traumatic amputation of hip and thigh, level unspecified" }
+  ]},
+  { code: "S79", chapter: "Ch19", block: "S70-S79 Injuries to the hip and thigh", title: "Other and unspecified injuries of hip and thigh", subcodes: [
+    { code: "S79.7", title: "Multiple injuries of hip and thigh" },
+    { code: "S79.8", title: "Other specified injuries of hip and thigh" },
+    { code: "S79.9", title: "Unspecified injury of hip and thigh" }
+  ]},
+
+  { code: "S80", chapter: "Ch19", block: "S80-S89 Injuries to the knee and lower leg", title: "Superficial injury of lower leg", subcodes: [
+    { code: "S80.0", title: "Contusion of knee" },
+    { code: "S80.1", title: "Contusion of other and unspecified parts of lower leg" },
+    { code: "S80.7", title: "Multiple superficial injuries of lower leg" },
+    { code: "S80.8", title: "Other superficial injuries of lower leg" },
+    { code: "S80.9", title: "Superficial injury of lower leg, unspecified" }
+  ]},
+  { code: "S81", chapter: "Ch19", block: "S80-S89 Injuries to the knee and lower leg", title: "Open wound of lower leg", subcodes: [
+    { code: "S81.0", title: "Open wound of knee" },
+    { code: "S81.7", title: "Multiple open wounds of lower leg" },
+    { code: "S81.8", title: "Open wound of other parts of lower leg" },
+    { code: "S81.9", title: "Open wound of lower leg, part unspecified" }
+  ]},
+  { code: "S82", chapter: "Ch19", block: "S80-S89 Injuries to the knee and lower leg", title: "Fracture of lower leg, including ankle", excludes: ["fracture of foot, except ankle (S92.-)"], subcodes: [
+    { code: "S82.0", title: "Fracture of patella (Knee cap)" },
+    { code: "S82.1", title: "Fracture of upper end of tibia" },
+    { code: "S82.2", title: "Fracture of shaft of tibia" },
+    { code: "S82.3", title: "Fracture of lower end of tibia" },
+    { code: "S82.4", title: "Fracture of fibula alone" },
+    { code: "S82.5", title: "Fracture of medial malleolus" },
+    { code: "S82.6", title: "Fracture of lateral malleolus" },
+    { code: "S82.7", title: "Multiple fractures of lower leg" },
+    { code: "S82.8", title: "Fractures of other parts of lower leg (Ankle NOS; Bimalleolar; Trimalleolar)" },
+    { code: "S82.9", title: "Fracture of lower leg, part unspecified" }
+  ]},
+  { code: "S83", chapter: "Ch19", block: "S80-S89 Injuries to the knee and lower leg", title: "Dislocation, sprain and strain of joints and ligaments of knee", subcodes: [
+    { code: "S83.0", title: "Dislocation of patella" },
+    { code: "S83.1", title: "Dislocation of knee" },
+    { code: "S83.2", title: "Tear of meniscus, current" },
+    { code: "S83.3", title: "Tear of articular cartilage of knee, current" },
+    { code: "S83.4", title: "Sprain and strain involving (fibular)(tibial) collateral ligament of knee" },
+    { code: "S83.5", title: "Sprain and strain involving (anterior)(posterior) cruciate ligament of knee" },
+    { code: "S83.6", title: "Sprain and strain of other and unspecified parts of knee" },
+    { code: "S83.7", title: "Injury to multiple structures of knee" }
+  ]},
+  { code: "S84", chapter: "Ch19", block: "S80-S89 Injuries to the knee and lower leg", title: "Injury of nerves at lower leg level", subcodes: [
+    { code: "S84.0", title: "Injury of tibial nerve at lower leg level" },
+    { code: "S84.1", title: "Injury of peroneal nerve at lower leg level" },
+    { code: "S84.2", title: "Injury of cutaneous sensory nerve at lower leg level" },
+    { code: "S84.7", title: "Injury of multiple nerves at lower leg level" },
+    { code: "S84.8", title: "Injury of other nerves at lower leg level" },
+    { code: "S84.9", title: "Injury of unspecified nerve at lower leg level" }
+  ]},
+  { code: "S85", chapter: "Ch19", block: "S80-S89 Injuries to the knee and lower leg", title: "Injury of blood vessels at lower leg level", subcodes: [
+    { code: "S85.0", title: "Injury of popliteal artery" },
+    { code: "S85.1", title: "Injury of anterior tibial artery" },
+    { code: "S85.2", title: "Injury of posterior tibial artery" },
+    { code: "S85.3", title: "Injury of greater saphenous vein at lower leg level" },
+    { code: "S85.4", title: "Injury of lesser saphenous vein at lower leg level" },
+    { code: "S85.5", title: "Injury of popliteal vein" },
+    { code: "S85.7", title: "Injury of multiple blood vessels at lower leg level" },
+    { code: "S85.8", title: "Injury of other blood vessels at lower leg level" },
+    { code: "S85.9", title: "Injury of unspecified blood vessel at lower leg level" }
+  ]},
+  { code: "S86", chapter: "Ch19", block: "S80-S89 Injuries to the knee and lower leg", title: "Injury of muscle and tendon at lower leg level", subcodes: [
+    { code: "S86.0", title: "Injury of Achilles tendon" },
+    { code: "S86.1", title: "Injury of other muscle(s) and tendon(s) of posterior muscle group at lower leg level" },
+    { code: "S86.2", title: "Injury of muscle(s) and tendon(s) of anterior muscle group at lower leg level" },
+    { code: "S86.3", title: "Injury of muscle(s) and tendon(s) of peroneal muscle group at lower leg level" },
+    { code: "S86.7", title: "Injury of multiple muscles and tendons at lower leg level" },
+    { code: "S86.8", title: "Injury of other muscles and tendons at lower leg level" },
+    { code: "S86.9", title: "Injury of unspecified muscle and tendon at lower leg level" }
+  ]},
+  { code: "S87", chapter: "Ch19", block: "S80-S89 Injuries to the knee and lower leg", title: "Crushing injury of lower leg", subcodes: [
+    { code: "S87.0", title: "Crushing injury of knee" },
+    { code: "S87.8", title: "Crushing injury of other and unspecified parts of lower leg" }
+  ]},
+  { code: "S88", chapter: "Ch19", block: "S80-S89 Injuries to the knee and lower leg", title: "Traumatic amputation of lower leg", subcodes: [
+    { code: "S88.0", title: "Traumatic amputation at knee level" },
+    { code: "S88.1", title: "Traumatic amputation at level between knee and ankle" },
+    { code: "S88.9", title: "Traumatic amputation of lower leg, level unspecified" }
+  ]},
+  { code: "S89", chapter: "Ch19", block: "S80-S89 Injuries to the knee and lower leg", title: "Other and unspecified injuries of lower leg", subcodes: [
+    { code: "S89.7", title: "Multiple injuries of lower leg" },
+    { code: "S89.8", title: "Other specified injuries of lower leg" },
+    { code: "S89.9", title: "Unspecified injury of lower leg" }
+  ]},
+
+  { code: "S90", chapter: "Ch19", block: "S90-S99 Injuries to the ankle and foot", title: "Superficial injury of ankle and foot", subcodes: [
+    { code: "S90.0", title: "Contusion of ankle" },
+    { code: "S90.1", title: "Contusion of toe(s) without damage to nail" },
+    { code: "S90.2", title: "Contusion of toe(s) with damage to nail" },
+    { code: "S90.3", title: "Contusion of other and unspecified parts of foot" },
+    { code: "S90.7", title: "Multiple superficial injuries of ankle and foot" },
+    { code: "S90.8", title: "Other superficial injuries of ankle and foot" },
+    { code: "S90.9", title: "Superficial injury of ankle and foot, unspecified" }
+  ]},
+  { code: "S91", chapter: "Ch19", block: "S90-S99 Injuries to the ankle and foot", title: "Open wound of ankle and foot", subcodes: [
+    { code: "S91.0", title: "Open wound of ankle" },
+    { code: "S91.1", title: "Open wound of toe(s) without damage to nail" },
+    { code: "S91.2", title: "Open wound of toe(s) with damage to nail" },
+    { code: "S91.3", title: "Open wound of other parts of foot" },
+    { code: "S91.7", title: "Multiple open wounds of ankle and foot" }
+  ]},
+  { code: "S92", chapter: "Ch19", block: "S90-S99 Injuries to the ankle and foot", title: "Fracture of foot, except ankle", subcodes: [
+    { code: "S92.0", title: "Fracture of calcaneus (Heel bone)" },
+    { code: "S92.1", title: "Fracture of talus" },
+    { code: "S92.2", title: "Fracture of other tarsal bone(s)" },
+    { code: "S92.3", title: "Fracture of metatarsal bone" },
+    { code: "S92.4", title: "Fracture of great toe" },
+    { code: "S92.5", title: "Fracture of other toe" },
+    { code: "S92.7", title: "Multiple fractures of foot" },
+    { code: "S92.9", title: "Fracture of foot, unspecified" }
+  ]},
+  { code: "S93", chapter: "Ch19", block: "S90-S99 Injuries to the ankle and foot", title: "Dislocation, sprain and strain of joints and ligaments at ankle and foot level", subcodes: [
+    { code: "S93.0", title: "Dislocation of ankle joint" },
+    { code: "S93.1", title: "Dislocation of toe(s)" },
+    { code: "S93.2", title: "Rupture of ligaments at ankle and foot level" },
+    { code: "S93.3", title: "Dislocation of other and unspecified parts of foot" },
+    { code: "S93.4", title: "Sprain and strain of ankle" },
+    { code: "S93.5", title: "Sprain and strain of toe(s)" },
+    { code: "S93.6", title: "Sprain and strain of other and unspecified parts of foot" }
+  ]},
+  { code: "S94", chapter: "Ch19", block: "S90-S99 Injuries to the ankle and foot", title: "Injury of nerves at ankle and foot level", subcodes: [
+    { code: "S94.0", title: "Injury of lateral plantar nerve" },
+    { code: "S94.1", title: "Injury of medial plantar nerve" },
+    { code: "S94.2", title: "Injury of deep peroneal nerve at ankle and foot level" },
+    { code: "S94.3", title: "Injury of cutaneous sensory nerve at ankle and foot level" },
+    { code: "S94.7", title: "Injury of multiple nerves at ankle and foot level" },
+    { code: "S94.8", title: "Injury of other nerves at ankle and foot level" },
+    { code: "S94.9", title: "Injury of unspecified nerve at ankle and foot level" }
+  ]},
+  { code: "S95", chapter: "Ch19", block: "S90-S99 Injuries to the ankle and foot", title: "Injury of blood vessels at ankle and foot level", subcodes: [
+    { code: "S95.0", title: "Injury of dorsal artery of foot" },
+    { code: "S95.1", title: "Injury of plantar artery of foot" },
+    { code: "S95.2", title: "Injury of dorsal vein of foot" },
+    { code: "S95.7", title: "Injury of multiple blood vessels at ankle and foot level" },
+    { code: "S95.8", title: "Injury of other blood vessels at ankle and foot level" },
+    { code: "S95.9", title: "Injury of unspecified blood vessel at ankle and foot level" }
+  ]},
+  { code: "S96", chapter: "Ch19", block: "S90-S99 Injuries to the ankle and foot", title: "Injury of muscle and tendon at ankle and foot level", subcodes: [
+    { code: "S96.0", title: "Injury of muscle and tendon of long flexor of toe at ankle and foot level" },
+    { code: "S96.1", title: "Injury of muscle and tendon of long extensor of toe at ankle and foot level" },
+    { code: "S96.2", title: "Injury of intrinsic muscles and tendons at ankle and foot level" },
+    { code: "S96.7", title: "Injury of multiple muscles and tendons at ankle and foot level" },
+    { code: "S96.8", title: "Injury of other muscles and tendons at ankle and foot level" },
+    { code: "S96.9", title: "Injury of unspecified muscle and tendon at ankle and foot level" }
+  ]},
+  { code: "S97", chapter: "Ch19", block: "S90-S99 Injuries to the ankle and foot", title: "Crushing injury of ankle and foot", subcodes: [
+    { code: "S97.0", title: "Crushing injury of ankle" },
+    { code: "S97.1", title: "Crushing injury of toe(s)" },
+    { code: "S97.8", title: "Crushing injury of other parts of ankle and foot" }
+  ]},
+  { code: "S98", chapter: "Ch19", block: "S90-S99 Injuries to the ankle and foot", title: "Traumatic amputation of ankle and foot", subcodes: [
+    { code: "S98.0", title: "Traumatic amputation of foot at ankle level" },
+    { code: "S98.1", title: "Traumatic amputation of one toe" },
+    { code: "S98.2", title: "Traumatic amputation of two or more toes" },
+    { code: "S98.3", title: "Traumatic amputation of other parts of foot" },
+    { code: "S98.4", title: "Traumatic amputation of foot, level unspecified" }
+  ]},
+  { code: "S99", chapter: "Ch19", block: "S90-S99 Injuries to the ankle and foot", title: "Other and unspecified injuries of ankle and foot", subcodes: [
+    { code: "S99.7", title: "Multiple injuries of ankle and foot" },
+    { code: "S99.8", title: "Other specified injuries of ankle and foot" },
+    { code: "S99.9", title: "Unspecified injury of ankle and foot" }
+  ]},
+      { code: "T00", chapter: "Ch19", block: "T00-T07 Injuries involving multiple body regions", title: "Superficial injuries involving multiple body regions", subcodes: [
+    { code: "T00.0", title: "Superficial injuries involving head with neck" },
+    { code: "T00.1", title: "Superficial injuries involving thorax with abdomen, lower back and pelvis" },
+    { code: "T00.2", title: "Superficial injuries involving multiple regions of upper limb(s)" },
+    { code: "T00.3", title: "Superficial injuries involving multiple regions of lower limb(s)" },
+    { code: "T00.6", title: "Superficial injuries involving multiple regions of upper limb(s) with lower limb(s)" },
+    { code: "T00.8", title: "Superficial injuries involving other combinations of body regions" },
+    { code: "T00.9", title: "Multiple superficial injuries, unspecified" }
+  ]},
+  { code: "T01", chapter: "Ch19", block: "T00-T07 Injuries involving multiple body regions", title: "Open wounds involving multiple body regions", subcodes: [
+    { code: "T01.0", title: "Open wounds involving head with neck" },
+    { code: "T01.1", title: "Open wounds involving thorax with abdomen, lower back and pelvis" },
+    { code: "T01.2", title: "Open wounds involving multiple regions of upper limb(s)" },
+    { code: "T01.3", title: "Open wounds involving multiple regions of lower limb(s)" },
+    { code: "T01.6", title: "Open wounds involving multiple regions of upper limb(s) with lower limb(s)" },
+    { code: "T01.8", title: "Open wounds involving other combinations of body regions" },
+    { code: "T01.9", title: "Multiple open wounds, unspecified" }
+  ]},
+  { code: "T02", chapter: "Ch19", block: "T00-T07 Injuries involving multiple body regions", title: "Fractures involving multiple body regions", subcodes: [
+    { code: "T02.0", title: "Fractures involving head with neck" },
+    { code: "T02.1", title: "Fractures involving thorax with lumbosacral spine and pelvis" },
+    { code: "T02.2", title: "Fractures involving multiple regions of one upper limb" },
+    { code: "T02.3", title: "Fractures involving multiple regions of one lower limb" },
+    { code: "T02.4", title: "Fractures involving multiple regions of both upper limbs" },
+    { code: "T02.5", title: "Fractures involving multiple regions of both lower limbs" },
+    { code: "T02.6", title: "Fractures involving multiple regions of upper limb(s) with lower limb(s)" },
+    { code: "T02.7", title: "Fractures involving thorax with abdomen, lower back and pelvis and limb(s)" },
+    { code: "T02.8", title: "Fractures involving other combinations of body regions" },
+    { code: "T02.9", title: "Multiple fractures, unspecified" }
+  ]},
+  { code: "T03", chapter: "Ch19", block: "T00-T07 Injuries involving multiple body regions", title: "Dislocations, sprains and strains involving multiple body regions", subcodes: [
+    { code: "T03.0", title: "Dislocations, sprains and strains involving head with neck" },
+    { code: "T03.1", title: "Dislocations, sprains and strains involving thorax with lumbosacral spine and pelvis" },
+    { code: "T03.2", title: "Dislocations, sprains and strains involving multiple regions of upper limb(s)" },
+    { code: "T03.3", title: "Dislocations, sprains and strains involving multiple regions of lower limb(s)" },
+    { code: "T03.4", title: "Dislocations, sprains and strains involving multiple regions of upper limb(s) with lower limb(s)" },
+    { code: "T03.8", title: "Dislocations, sprains and strains involving other combinations of body regions" },
+    { code: "T03.9", title: "Multiple dislocations, sprains and strains, unspecified" }
+  ]},
+  { code: "T04", chapter: "Ch19", block: "T00-T07 Injuries involving multiple body regions", title: "Crushing injuries involving multiple body regions", subcodes: [
+    { code: "T04.0", title: "Crushing injuries involving head with neck" },
+    { code: "T04.1", title: "Crushing injuries involving thorax with abdomen, lower back and pelvis" },
+    { code: "T04.2", title: "Crushing injuries involving multiple regions of upper limb(s)" },
+    { code: "T04.3", title: "Crushing injuries involving multiple regions of lower limb(s)" },
+    { code: "T04.4", title: "Crushing injuries involving multiple regions of upper limb(s) with lower limb(s)" },
+    { code: "T04.7", title: "Crushing injuries involving thorax with abdomen, lower back and pelvis and limb(s)" },
+    { code: "T04.8", title: "Crushing injuries involving other combinations of body regions" },
+    { code: "T04.9", title: "Multiple crushing injuries, unspecified" }
+  ]},
+  { code: "T05", chapter: "Ch19", block: "T00-T07 Injuries involving multiple body regions", title: "Traumatic amputations involving multiple body regions", subcodes: [
+    { code: "T05.0", title: "Traumatic amputation of both hands" },
+    { code: "T05.2", title: "Traumatic amputation of both arms [any level]" },
+    { code: "T05.3", title: "Traumatic amputation of both feet" },
+    { code: "T05.5", title: "Traumatic amputation of both legs [any level]" },
+    { code: "T05.6", title: "Traumatic amputation of upper and lower limbs, any combination [any level]" },
+    { code: "T05.8", title: "Traumatic amputations involving other combinations of body regions" },
+    { code: "T05.9", title: "Multiple traumatic amputations, unspecified" }
+  ]},
+  { code: "T06", chapter: "Ch19", block: "T00-T07 Injuries involving multiple body regions", title: "Other injuries involving multiple body regions, not elsewhere classified", subcodes: [
+    { code: "T06.0", title: "Injuries of brain and cranial nerves with injuries of nerves and spinal cord at neck level" },
+    { code: "T06.1", title: "Injuries of nerves and spinal cord involving other multiple body regions" },
+    { code: "T06.2", title: "Injuries of blood vessels involving multiple body regions" },
+    { code: "T06.3", title: "Injuries of muscles and tendons involving multiple body regions" },
+    { code: "T06.4", title: "Crushing injuries involving multiple body regions" },
+    { code: "T06.5", title: "Traumatic amputations involving multiple body regions" },
+    { code: "T06.8", title: "Other specified injuries involving multiple body regions" }
+  ]},
+  { code: "T07", chapter: "Ch19", block: "T00-T07 Injuries involving multiple body regions", title: "Unspecified multiple injuries" },
+
+  { code: "T08", chapter: "Ch19", block: "T08-T14 Injuries to unspecified part of trunk, limb or body region", title: "Fracture of spine, level unspecified" },
+  { code: "T09", chapter: "Ch19", block: "T08-T14 Injuries to unspecified part of trunk, limb or body region", title: "Other injuries of spine and trunk, level unspecified", subcodes: [
+    { code: "T09.0", title: "Superficial injury of trunk, level unspecified" },
+    { code: "T09.1", title: "Open wound of trunk, level unspecified" },
+    { code: "T09.2", title: "Dislocation, sprain and strain of unspecified joint and ligament of trunk" },
+    { code: "T09.3", title: "Injury of spinal cord, level unspecified" },
+    { code: "T09.4", title: "Injury of unspecified nerve, spinal nerve root and plexus of trunk" },
+    { code: "T09.5", title: "Injury of unspecified muscle and tendon of trunk" },
+    { code: "T09.6", title: "Crushing injury of trunk, level unspecified" },
+    { code: "T09.8", title: "Other specified injuries of trunk, level unspecified" },
+    { code: "T09.9", title: "Unspecified injury of trunk, level unspecified" }
+  ]},
+  { code: "T10", chapter: "Ch19", block: "T08-T14 Injuries to unspecified part of trunk, limb or body region", title: "Fracture of upper limb, level unspecified" },
+  { code: "T11", chapter: "Ch19", block: "T08-T14 Injuries to unspecified part of trunk, limb or body region", title: "Other injuries of upper limb, level unspecified", subcodes: [
+    { code: "T11.0", title: "Superficial injury of upper limb, level unspecified" },
+    { code: "T11.1", title: "Open wound of upper limb, level unspecified" },
+    { code: "T11.2", title: "Dislocation, sprain and strain of unspecified joint and ligament of upper limb, level unspecified" },
+    { code: "T11.3", title: "Injury of unspecified nerve of upper limb, level unspecified" },
+    { code: "T11.4", title: "Injury of unspecified blood vessel of upper limb, level unspecified" },
+    { code: "T11.5", title: "Injury of unspecified muscle and tendon of upper limb, level unspecified" },
+    { code: "T11.6", title: "Crushing injury of upper limb, level unspecified" },
+    { code: "T11.8", title: "Other specified injuries of upper limb, level unspecified" },
+    { code: "T11.9", title: "Unspecified injury of upper limb, level unspecified" }
+  ]},
+  { code: "T12", chapter: "Ch19", block: "T08-T14 Injuries to unspecified part of trunk, limb or body region", title: "Fracture of lower limb, level unspecified" },
+  { code: "T13", chapter: "Ch19", block: "T08-T14 Injuries to unspecified part of trunk, limb or body region", title: "Other injuries of lower limb, level unspecified", subcodes: [
+    { code: "T13.0", title: "Superficial injury of lower limb, level unspecified" },
+    { code: "T13.1", title: "Open wound of lower limb, level unspecified" },
+    { code: "T13.2", title: "Dislocation, sprain and strain of unspecified joint and ligament of lower limb, level unspecified" },
+    { code: "T13.3", title: "Injury of unspecified nerve of lower limb, level unspecified" },
+    { code: "T13.4", title: "Injury of unspecified blood vessel of lower limb, level unspecified" },
+    { code: "T13.5", title: "Injury of unspecified muscle and tendon of lower limb, level unspecified" },
+    { code: "T13.6", title: "Crushing injury of lower limb, level unspecified" },
+    { code: "T13.8", title: "Other specified injuries of lower limb, level unspecified" },
+    { code: "T13.9", title: "Unspecified injury of lower limb, level unspecified" }
+  ]},
+  { code: "T14", chapter: "Ch19", block: "T08-T14 Injuries to unspecified part of trunk, limb or body region", title: "Injury of unspecified body region", subcodes: [
+    { code: "T14.0", title: "Superficial injury of unspecified body region" },
+    { code: "T14.1", title: "Open wound of unspecified body region" },
+    { code: "T14.2", title: "Fracture of unspecified body region" },
+    { code: "T14.3", title: "Dislocation, sprain and strain of unspecified body region" },
+    { code: "T14.4", title: "Injury of nerve(s) of unspecified body region" },
+    { code: "T14.5", title: "Injury of blood vessel(s) of unspecified body region" },
+    { code: "T14.6", title: "Injury of muscles and tendons of unspecified body region" },
+    { code: "T14.7", title: "Crushing injury and traumatic amputation of unspecified body region" },
+    { code: "T14.8", title: "Other injuries of unspecified body region" },
+    { code: "T14.9", title: "Injury, unspecified" }
+  ]},
+
+  { code: "T15", chapter: "Ch19", block: "T15-T19 Effects of foreign body entering through natural orifice", title: "Foreign body on external eye", excludes: ["foreign body in: penetrating wound of orbit or eyeball (S05.4-S05.5), retained in eyelid (H02.8)"], subcodes: [
+    { code: "T15.0", title: "Foreign body in cornea" },
+    { code: "T15.1", title: "Foreign body in conjunctival sac" },
+    { code: "T15.8", title: "Foreign body on other and multiple parts of external eye" },
+    { code: "T15.9", title: "Foreign body on external eye, part unspecified" }
+  ]},
+  { code: "T16", chapter: "Ch19", block: "T15-T19 Effects of foreign body entering through natural orifice", title: "Foreign body in ear" },
+  { code: "T17", chapter: "Ch19", block: "T15-T19 Effects of foreign body entering through natural orifice", title: "Foreign body in respiratory tract", subcodes: [
+    { code: "T17.0", title: "Foreign body in nasal sinus" },
+    { code: "T17.1", title: "Foreign body in nostril" },
+    { code: "T17.2", title: "Foreign body in pharynx" },
+    { code: "T17.3", title: "Foreign body in larynx" },
+    { code: "T17.4", title: "Foreign body in trachea" },
+    { code: "T17.5", title: "Foreign body in bronchus" },
+    { code: "T17.8", title: "Foreign body in other and multiple parts of respiratory tract" },
+    { code: "T17.9", title: "Foreign body in respiratory tract, part unspecified" }
+  ]},
+  { code: "T18", chapter: "Ch19", block: "T15-T19 Effects of foreign body entering through natural orifice", title: "Foreign body in alimentary tract", excludes: ["foreign body in pharynx (T17.2)"], subcodes: [
+    { code: "T18.0", title: "Foreign body in mouth" },
+    { code: "T18.1", title: "Foreign body in oesophagus" },
+    { code: "T18.2", title: "Foreign body in stomach" },
+    { code: "T18.3", title: "Foreign body in small intestine" },
+    { code: "T18.4", title: "Foreign body in colon" },
+    { code: "T18.5", title: "Foreign body in anus and rectum" },
+    { code: "T18.8", title: "Foreign body in other and multiple parts of alimentary tract" },
+    { code: "T18.9", title: "Foreign body in alimentary tract, part unspecified" }
+  ]},
+  { code: "T19", chapter: "Ch19", block: "T15-T19 Effects of foreign body entering through natural orifice", title: "Foreign body in genitourinary tract", subcodes: [
+    { code: "T19.0", title: "Foreign body in urethra" },
+    { code: "T19.1", title: "Foreign body in bladder" },
+    { code: "T19.2", title: "Foreign body in vulva and vagina" },
+    { code: "T19.3", title: "Foreign body in uterus [any part]" },
+    { code: "T19.8", title: "Foreign body in other and multiple parts of genitourinary tract" },
+    { code: "T19.9", title: "Foreign body in genitourinary tract, part unspecified" }
+  ]},
+
+  { code: "T20", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burn and corrosion of head and neck", subcodes: [
+    { code: "T20.0", title: "Burn of unspecified degree of head and neck" },
+    { code: "T20.1", title: "Burn of first degree of head and neck" },
+    { code: "T20.2", title: "Burn of second degree of head and neck" },
+    { code: "T20.3", title: "Burn of third degree of head and neck" },
+    { code: "T20.4", title: "Corrosion of unspecified degree of head and neck" },
+    { code: "T20.5", title: "Corrosion of first degree of head and neck" },
+    { code: "T20.6", title: "Corrosion of second degree of head and neck" },
+    { code: "T20.7", title: "Corrosion of third degree of head and neck" }
+  ]},
+  { code: "T21", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burn and corrosion of trunk", excludes: ["burns and corrosions of shoulder and upper arm (T22.-)"], subcodes: [
+    { code: "T21.0", title: "Burn of unspecified degree of trunk" },
+    { code: "T21.1", title: "Burn of first degree of trunk" },
+    { code: "T21.2", title: "Burn of second degree of trunk" },
+    { code: "T21.3", title: "Burn of third degree of trunk" },
+    { code: "T21.4", title: "Corrosion of unspecified degree of trunk" },
+    { code: "T21.5", title: "Corrosion of first degree of trunk" },
+    { code: "T21.6", title: "Corrosion of second degree of trunk" },
+    { code: "T21.7", title: "Corrosion of third degree of trunk" }
+  ]},
+  { code: "T22", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burn and corrosion of shoulder and upper limb, except wrist and hand", subcodes: [
+    { code: "T22.0", title: "Burn of unspecified degree of shoulder and upper limb, except wrist and hand" },
+    { code: "T22.1", title: "Burn of first degree of shoulder and upper limb, except wrist and hand" },
+    { code: "T22.2", title: "Burn of second degree of shoulder and upper limb, except wrist and hand" },
+    { code: "T22.3", title: "Burn of third degree of shoulder and upper limb, except wrist and hand" },
+    { code: "T22.4", title: "Corrosion of unspecified degree of shoulder and upper limb, except wrist and hand" },
+    { code: "T22.5", title: "Corrosion of first degree of shoulder and upper limb, except wrist and hand" },
+    { code: "T22.6", title: "Corrosion of second degree of shoulder and upper limb, except wrist and hand" },
+    { code: "T22.7", title: "Corrosion of third degree of shoulder and upper limb, except wrist and hand" }
+  ]},
+  { code: "T23", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burn and corrosion of wrist and hand", subcodes: [
+    { code: "T23.0", title: "Burn of unspecified degree of wrist and hand" },
+    { code: "T23.1", title: "Burn of first degree of wrist and hand" },
+    { code: "T23.2", title: "Burn of second degree of wrist and hand" },
+    { code: "T23.3", title: "Burn of third degree of wrist and hand" },
+    { code: "T23.4", title: "Corrosion of unspecified degree of wrist and hand" },
+    { code: "T23.5", title: "Corrosion of first degree of wrist and hand" },
+    { code: "T23.6", title: "Corrosion of second degree of wrist and hand" },
+    { code: "T23.7", title: "Corrosion of third degree of wrist and hand" }
+  ]},
+  { code: "T24", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burn and corrosion of hip and lower limb, except ankle and foot", subcodes: [
+    { code: "T24.0", title: "Burn of unspecified degree of hip and lower limb, except ankle and foot" },
+    { code: "T24.1", title: "Burn of first degree of hip and lower limb, except ankle and foot" },
+    { code: "T24.2", title: "Burn of second degree of hip and lower limb, except ankle and foot" },
+    { code: "T24.3", title: "Burn of third degree of hip and lower limb, except ankle and foot" },
+    { code: "T24.4", title: "Corrosion of unspecified degree of hip and lower limb, except ankle and foot" },
+    { code: "T24.5", title: "Corrosion of first degree of hip and lower limb, except ankle and foot" },
+    { code: "T24.6", title: "Corrosion of second degree of hip and lower limb, except ankle and foot" },
+    { code: "T24.7", title: "Corrosion of third degree of hip and lower limb, except ankle and foot" }
+  ]},
+  { code: "T25", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burn and corrosion of ankle and foot", subcodes: [
+    { code: "T25.0", title: "Burn of unspecified degree of ankle and foot" },
+    { code: "T25.1", title: "Burn of first degree of ankle and foot" },
+    { code: "T25.2", title: "Burn of second degree of ankle and foot" },
+    { code: "T25.3", title: "Burn of third degree of ankle and foot" },
+    { code: "T25.4", title: "Corrosion of unspecified degree of ankle and foot" },
+    { code: "T25.5", title: "Corrosion of first degree of ankle and foot" },
+    { code: "T25.6", title: "Corrosion of second degree of ankle and foot" },
+    { code: "T25.7", title: "Corrosion of third degree of ankle and foot" }
+  ]},
+  { code: "T26", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burn and corrosion confined to eye and adnexa", subcodes: [
+    { code: "T26.0", title: "Burn of eyelid and periocular area" },
+    { code: "T26.1", title: "Burn of cornea and conjunctival sac" },
+    { code: "T26.2", title: "Burn with resulting rupture and destruction of eyeball" },
+    { code: "T26.3", title: "Other burn of eye and adnexa" },
+    { code: "T26.4", title: "Burn of eye and adnexa, part unspecified" },
+    { code: "T26.5", title: "Corrosion of eyelid and periocular area" },
+    { code: "T26.6", title: "Corrosion of cornea and conjunctival sac" },
+    { code: "T26.7", title: "Corrosion with resulting rupture and destruction of eyeball" },
+    { code: "T26.8", title: "Other corrosion of eye and adnexa" },
+    { code: "T26.9", title: "Corrosion of eye and adnexa, part unspecified" }
+  ]},
+  { code: "T27", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burn and corrosion of respiratory tract", subcodes: [
+    { code: "T27.0", title: "Burn of larynx and trachea" },
+    { code: "T27.1", title: "Burn of larynx and trachea with lung" },
+    { code: "T27.2", title: "Burn of other and unspecified parts of respiratory tract" },
+    { code: "T27.3", title: "Burn of respiratory tract, part unspecified" },
+    { code: "T27.4", title: "Corrosion of larynx and trachea" },
+    { code: "T27.5", title: "Corrosion of larynx and trachea with lung" },
+    { code: "T27.6", title: "Corrosion of other and unspecified parts of respiratory tract" },
+    { code: "T27.7", title: "Corrosion of respiratory tract, part unspecified" }
+  ]},
+  { code: "T28", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burn and corrosion of other internal organs", subcodes: [
+    { code: "T28.0", title: "Burn of mouth and pharynx" },
+    { code: "T28.1", title: "Burn of oesophagus" },
+    { code: "T28.2", title: "Burn of other parts of alimentary tract" },
+    { code: "T28.3", title: "Burn of internal genitourinary organs" },
+    { code: "T28.4", title: "Burn of other and unspecified internal organs" },
+    { code: "T28.5", title: "Corrosion of mouth and pharynx" },
+    { code: "T28.6", title: "Corrosion of oesophagus" },
+    { code: "T28.7", title: "Corrosion of other parts of alimentary tract" },
+    { code: "T28.8", title: "Corrosion of internal genitourinary organs" },
+    { code: "T28.9", title: "Corrosion of other and unspecified internal organs" }
+  ]},
+  { code: "T29", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burns and corrosions of multiple body regions", subcodes: [
+    { code: "T29.0", title: "Burns of multiple regions, degree unspecified" },
+    { code: "T29.1", title: "Burns of multiple regions, no more than first-degree burns mentioned" },
+    { code: "T29.2", title: "Burns of multiple regions, no more than second-degree burns mentioned" },
+    { code: "T29.3", title: "Burns of multiple regions, at least one third-degree burn mentioned" },
+    { code: "T29.4", title: "Corrosions of multiple regions, degree unspecified" },
+    { code: "T29.5", title: "Corrosions of multiple regions, no more than first-degree corrosions mentioned" },
+    { code: "T29.6", title: "Corrosions of multiple regions, no more than second-degree corrosions mentioned" },
+    { code: "T29.7", title: "Corrosions of multiple regions, at least one third-degree corrosion mentioned" }
+  ]},
+  { code: "T30", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burn and corrosion, body region unspecified", subcodes: [
+    { code: "T30.0", title: "Burn of unspecified body region, unspecified degree" },
+    { code: "T30.1", title: "Burn of first degree, body region unspecified" },
+    { code: "T30.2", title: "Burn of second degree, body region unspecified" },
+    { code: "T30.3", title: "Burn of third degree, body region unspecified" },
+    { code: "T30.4", title: "Corrosion of unspecified body region, unspecified degree" },
+    { code: "T30.5", title: "Corrosion of first degree, body region unspecified" },
+    { code: "T30.6", title: "Corrosion of second degree, body region unspecified" },
+    { code: "T30.7", title: "Corrosion of third degree, body region unspecified" }
+  ]},
+  { code: "T31", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Burns classified according to extent of body surface involved", subcodes: [
+    { code: "T31.0", title: "Burns involving less than 10% of body surface" },
+    { code: "T31.1", title: "Burns involving 10–19% of body surface" },
+    { code: "T31.2", title: "Burns involving 20–29% of body surface" },
+    { code: "T31.3", title: "Burns involving 30–39% of body surface" },
+    { code: "T31.4", title: "Burns involving 40–49% of body surface" },
+    { code: "T31.5", title: "Burns involving 50–59% of body surface" },
+    { code: "T31.6", title: "Burns involving 60–69% of body surface" },
+    { code: "T31.7", title: "Burns involving 70–79% of body surface" },
+    { code: "T31.8", title: "Burns involving 80–89% of body surface" },
+    { code: "T31.9", title: "Burns involving 90% or more of body surface" }
+  ]},
+  { code: "T32", chapter: "Ch19", block: "T20-T32 Burns and corrosions", title: "Corrosions classified according to extent of body surface involved", subcodes: [
+    { code: "T32.0", title: "Corrosions involving less than 10% of body surface" },
+    { code: "T32.1", title: "Corrosions involving 10–19% of body surface" },
+    { code: "T32.2", title: "Corrosions involving 20–29% of body surface" },
+    { code: "T32.3", title: "Corrosions involving 30–39% of body surface" },
+    { code: "T32.4", title: "Corrosions involving 40–49% of body surface" },
+    { code: "T32.5", title: "Corrosions involving 50–59% of body surface" },
+    { code: "T32.6", title: "Corrosions involving 60–69% of body surface" },
+    { code: "T32.7", title: "Corrosions involving 70–79% of body surface" },
+    { code: "T32.8", title: "Corrosions involving 80–89% of body surface" },
+    { code: "T32.9", title: "Corrosions involving 90% or more of body surface" }
+  ]},
+
+  { code: "T33", chapter: "Ch19", block: "T33-T35 Frostbite", title: "Superficial frostbite", subcodes: [
+    { code: "T33.0", title: "Superficial frostbite of head" },
+    { code: "T33.1", title: "Superficial frostbite of neck" },
+    { code: "T33.2", title: "Superficial frostbite of thorax" },
+    { code: "T33.3", title: "Superficial frostbite of abdominal wall, lower back and pelvis" },
+    { code: "T33.4", title: "Superficial frostbite of arm" },
+    { code: "T33.5", title: "Superficial frostbite of wrist and hand" },
+    { code: "T33.6", title: "Superficial frostbite of hip and thigh" },
+    { code: "T33.7", title: "Superficial frostbite of knee and lower leg" },
+    { code: "T33.8", title: "Superficial frostbite of ankle and foot" },
+    { code: "T33.9", title: "Superficial frostbite of other and unspecified sites" }
+  ]},
+  { code: "T34", chapter: "Ch19", block: "T33-T35 Frostbite", title: "Frostbite with tissue necrosis", subcodes: [
+    { code: "T34.0", title: "Frostbite with tissue necrosis of head" },
+    { code: "T34.1", title: "Frostbite with tissue necrosis of neck" },
+    { code: "T34.2", title: "Frostbite with tissue necrosis of thorax" },
+    { code: "T34.3", title: "Frostbite with tissue necrosis of abdominal wall, lower back and pelvis" },
+    { code: "T34.4", title: "Frostbite with tissue necrosis of arm" },
+    { code: "T34.5", title: "Frostbite with tissue necrosis of wrist and hand" },
+    { code: "T34.6", title: "Frostbite with tissue necrosis of hip and thigh" },
+    { code: "T34.7", title: "Frostbite with tissue necrosis of knee and lower leg" },
+    { code: "T34.8", title: "Frostbite with tissue necrosis of ankle and foot" },
+    { code: "T34.9", title: "Frostbite with tissue necrosis of other and unspecified sites" }
+  ]},
+  { code: "T35", chapter: "Ch19", block: "T33-T35 Frostbite", title: "Frostbite involving multiple body regions and unspecified frostbite", subcodes: [
+    { code: "T35.0", title: "Superficial frostbite involving multiple body regions" },
+    { code: "T35.1", title: "Frostbite with tissue necrosis involving multiple body regions" },
+    { code: "T35.2", title: "Unspecified frostbite of head and neck" },
+    { code: "T35.3", title: "Unspecified frostbite of thorax" },
+    { code: "T35.4", title: "Unspecified frostbite of abdomen, lower back and pelvis" },
+    { code: "T35.5", title: "Unspecified frostbite of upper limb" },
+    { code: "T35.6", title: "Unspecified frostbite of lower limb" },
+    { code: "T35.7", title: "Unspecified frostbite involving multiple and unspecified body regions" }
+  ]},
+
+  { code: "T36", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by systemic antibiotics", subcodes: [
+    { code: "T36.0", title: "Penicillins" },
+    { code: "T36.1", title: "Cefalosporins and other beta-lactam antibiotics" },
+    { code: "T36.2", title: "Chloramphenicol group" },
+    { code: "T36.3", title: "Macrolides" },
+    { code: "T36.4", title: "Tetracyclines" },
+    { code: "T36.5", title: "Aminoglycosides" },
+    { code: "T36.6", title: "Rifamycins" },
+    { code: "T36.7", title: "Antifungal antibiotics, systemically used" },
+    { code: "T36.8", title: "Other systemic antibiotics" },
+    { code: "T36.9", title: "Systemic antibiotic, unspecified" }
+  ]},
+  { code: "T37", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by other systemic anti-infectives and antiparasitics", subcodes: [
+    { code: "T37.0", title: "Sulfonamides" },
+    { code: "T37.1", title: "Antimycobacterial drugs" },
+    { code: "T37.2", title: "Antimalarials and drugs acting on other blood protozoa" },
+    { code: "T37.3", title: "Other antiprotozoal drugs" },
+    { code: "T37.4", title: "Anthelminthics" },
+    { code: "T37.5", title: "Antiviral drugs" },
+    { code: "T37.8", title: "Other specified systemic anti-infectives and antiparasitics" },
+    { code: "T37.9", title: "Systemic anti-infective and antiparasitic, unspecified" }
+  ]},
+  { code: "T38", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by hormones and their synthetic substitutes and antagonists, not elsewhere classified", subcodes: [
+    { code: "T38.0", title: "Glucocorticoids and synthetic analogues" },
+    { code: "T38.1", title: "Thyroid hormones and substitutes" },
+    { code: "T38.2", title: "Antithyroid drugs" },
+    { code: "T38.3", title: "Insulin and oral hypoglycaemic [antidiabetic] drugs" },
+    { code: "T38.4", title: "Oral contraceptives" },
+    { code: "T38.5", title: "Other estrogens and progestogens" },
+    { code: "T38.6", title: "Antigonadotrophins, antiestrogens, antiandrogens, not elsewhere classified" },
+    { code: "T38.7", title: "Androgens and anabolic congeners" },
+    { code: "T38.8", title: "Other and unspecified hormones and their synthetic substitutes" },
+    { code: "T38.9", title: "Other and unspecified hormone antagonists" }
+  ]},
+  { code: "T39", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by nonopioid analgesics, antipyretics and antirheumatics", subcodes: [
+    { code: "T39.0", title: "Salicylates" },
+    { code: "T39.1", title: "4-Aminophenol derivatives (Paracetamol [acetaminophen])" },
+    { code: "T39.2", title: "Pyrazolone derivatives" },
+    { code: "T39.3", title: "Other nonsteroidal anti-inflammatory drugs [NSAID]" },
+    { code: "T39.4", title: "Antirheumatics, not elsewhere classified" },
+    { code: "T39.8", title: "Other nonopioid analgesics and antipyretics, not elsewhere classified" },
+    { code: "T39.9", title: "Nonopioid analgesic, antipyretic and antirheumatic, unspecified" }
+  ]},
+  { code: "T40", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by narcotics and psychodysleptics [hallucinogens]", subcodes: [
+    { code: "T40.0", title: "Opium" },
+    { code: "T40.1", title: "Heroin" },
+    { code: "T40.2", title: "Other opioids (Codeine; Morphine)" },
+    { code: "T40.3", title: "Methadone" },
+    { code: "T40.4", title: "Other synthetic narcotics (Pethidine [meperidine])" },
+    { code: "T40.5", title: "Cocaine" },
+    { code: "T40.6", title: "Other and unspecified narcotics" },
+    { code: "T40.7", title: "Cannabis (derivatives)" },
+    { code: "T40.8", title: "Lysergide [LSD]" },
+    { code: "T40.9", title: "Other and unspecified psychodysleptics [hallucinogens] (Mescaline; Psilocin; Psilocybine)" }
+  ]},
+  { code: "T41", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by anaesthetics and therapeutic gases", subcodes: [
+    { code: "T41.0", title: "Inhaled anaesthetics" },
+    { code: "T41.1", title: "Intravenous anaesthetics" },
+    { code: "T41.2", title: "Other and unspecified general anaesthetics" },
+    { code: "T41.3", title: "Local anaesthetics" },
+    { code: "T41.4", title: "Anaesthetic, unspecified" },
+    { code: "T41.5", title: "Therapeutic gases" }
+  ]},
+  { code: "T42", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by antiepileptic, sedative-hypnotic and antiparkinsonism drugs", subcodes: [
+    { code: "T42.0", title: "Hydantoin derivatives" },
+    { code: "T42.1", title: "Iminostilbenes (Carbamazepine)" },
+    { code: "T42.2", title: "Succinimides and oxazolidinediones" },
+    { code: "T42.3", title: "Barbiturates" },
+    { code: "T42.4", title: "Benzodiazepines" },
+    { code: "T42.5", title: "Mixed antiepileptics, not elsewhere classified" },
+    { code: "T42.6", title: "Other antiepileptic and sedative-hypnotic drugs (Valproic acid)" },
+    { code: "T42.7", title: "Antiepileptic and sedative-hypnotic drugs, unspecified" },
+    { code: "T42.8", title: "Antiparkinsonism drugs and other central muscle-tone depressants (Amantadine)" }
+  ]},
+  { code: "T43", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by psychotropic drugs, not elsewhere classified", subcodes: [
+    { code: "T43.0", title: "Tricyclic and tetracyclic antidepressants" },
+    { code: "T43.1", title: "Monoamine-oxidase-inhibitor antidepressants" },
+    { code: "T43.2", title: "Other and unspecified antidepressants" },
+    { code: "T43.3", title: "Phenothiazine antipsychotics and neuroleptics" },
+    { code: "T43.4", title: "Butyrophenone and thioxanthene neuroleptics" },
+    { code: "T43.5", title: "Other and unspecified antipsychotics and neuroleptics" },
+    { code: "T43.6", title: "Psychostimulants with abuse potential (Amphetamine; Caffeine; Methylphenidate)" },
+    { code: "T43.8", title: "Other psychotropic drugs, not elsewhere classified" },
+    { code: "T43.9", title: "Psychotropic drug, unspecified" }
+  ]},
+  { code: "T44", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by drugs primarily affecting the autonomic nervous system", subcodes: [
+    { code: "T44.0", title: "Anticholinesterase agents" },
+    { code: "T44.1", title: "Other parasympathomimetics [cholinergics]" },
+    { code: "T44.2", title: "Ganglionic blocking drugs, not elsewhere classified" },
+    { code: "T44.3", title: "Other parasympatholytics [anticholinergics and antimuscarinics] and spasmolytics, not elsewhere classified (Atropine; Papaverine)" },
+    { code: "T44.4", title: "Predominantly alpha-adrenoreceptor agonists, not elsewhere classified (Metaraminol)" },
+    { code: "T44.5", title: "Predominantly beta-adrenoreceptor agonists, not elsewhere classified (Salbutamol)" },
+    { code: "T44.6", title: "Alpha-adrenoreceptor antagonists, not elsewhere classified" },
+    { code: "T44.7", title: "Beta-adrenoreceptor antagonists, not elsewhere classified" },
+    { code: "T44.8", title: "Centrally acting and adrenergic-neuron-blocking agents, not elsewhere classified (Clonidine; Methyldopa; Reserpine)" },
+    { code: "T44.9", title: "Other and unspecified drugs primarily affecting the autonomic nervous system" }
+  ]},
+  { code: "T45", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by primarily systemic and haematological agents, not elsewhere classified", subcodes: [
+    { code: "T45.0", title: "Antiallergic and antiemetic drugs" },
+    { code: "T45.1", title: "Antineoplastic and immunosuppressive drugs" },
+    { code: "T45.2", title: "Vitamins, not elsewhere classified", excludes: ["vitamin K (T45.7)" ] },
+    { code: "T45.3", title: "Enzymes, not elsewhere classified" },
+    { code: "T45.4", title: "Iron and its compounds" },
+    { code: "T45.5", title: "Anticoagulants" },
+    { code: "T45.6", title: "Fibrinolysis-affecting drugs" },
+    { code: "T45.7", title: "Anticoagulant antagonists, vitamin K and other coagulants" },
+    { code: "T45.8", title: "Other primarily systemic and haematological agents" },
+    { code: "T45.9", title: "Primarily systemic and haematological agent, unspecified" }
+  ]},
+  { code: "T46", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by agents primarily affecting the cardiovascular system", subcodes: [
+    { code: "T46.0", title: "Cardiac-stimulant glycosides and drugs of similar action (Digoxin)" },
+    { code: "T46.1", title: "Calcium-channel blockers" },
+    { code: "T46.2", title: "Other antidysrhythmic drugs, not elsewhere classified" },
+    { code: "T46.3", title: "Coronary vasodilators, not elsewhere classified (Dipyridamole; Nitroglycerin [glyceryl trinitrate])" },
+    { code: "T46.4", title: "Antihypertensive drugs, not elsewhere classified" },
+    { code: "T46.5", title: "Antihyperlipidaemic and antiarteriosclerotic drugs" },
+    { code: "T46.6", title: "Peripheral vasodilators" },
+    { code: "T46.7", title: "Antivaricose drugs, including sclerosing agents" },
+    { code: "T46.8", title: "Other agents primarily affecting the cardiovascular system" },
+    { code: "T46.9", title: "Agent primarily affecting the cardiovascular system, unspecified" }
+  ]},
+  { code: "T47", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by agents primarily affecting the gastrointestinal system", subcodes: [
+    { code: "T47.0", title: "Histamine H2-receptor antagonists" },
+    { code: "T47.1", title: "Other antacids and anti-gastric-secretion drugs" },
+    { code: "T47.2", title: "Stimulant laxatives" },
+    { code: "T47.3", title: "Saline and osmotic laxatives" },
+    { code: "T47.4", title: "Other laxatives" },
+    { code: "T47.5", title: "Digestants" },
+    { code: "T47.6", title: "Antidiarrhoeal drugs" },
+    { code: "T47.7", title: "Emetics" },
+    { code: "T47.8", title: "Other agents primarily affecting the gastrointestinal system" },
+    { code: "T47.9", title: "Agent primarily affecting the gastrointestinal system, unspecified" }
+  ]},
+  { code: "T48", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by agents primarily acting on smooth and skeletal muscles and the respiratory system", subcodes: [
+    { code: "T48.0", title: "Oxytocic drugs" },
+    { code: "T48.1", title: "Skeletal muscle relaxants [neuromuscular blocking agents]" },
+    { code: "T48.2", title: "Other and unspecified agents primarily acting on muscles" },
+    { code: "T48.3", title: "Antitussives" },
+    { code: "T48.4", title: "Expectorants" },
+    { code: "T48.5", title: "Anti-common-cold drugs" },
+    { code: "T48.6", title: "Antiasthmatics, not elsewhere classified" },
+    { code: "T48.7", title: "Other and unspecified agents primarily acting on the respiratory system" }
+  ]},
+  { code: "T49", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by topical agents primarily affecting skin and mucous membrane and by ophthalmological, otorhinolaryngological and dental drugs", subcodes: [
+    { code: "T49.0", title: "Local antifungal, anti-infective and anti-inflammatory drugs, not elsewhere classified" },
+    { code: "T49.1", title: "Antipruritics" },
+    { code: "T49.2", title: "Local astringents and local detergents" },
+    { code: "T49.3", title: "Emollients, demulcents and protectants" },
+    { code: "T49.4", title: "Keratolytics, keratoplastics and other hair treatment drugs and preparations" },
+    { code: "T49.5", title: "Ophthalmological drugs and preparations" },
+    { code: "T49.6", title: "Otorhinolaryngological drugs and preparations" },
+    { code: "T49.7", title: "Dental drugs, topically applied" },
+    { code: "T49.8", title: "Other topical agents" },
+    { code: "T49.9", title: "Topical agent, unspecified" }
+  ]},
+  { code: "T50", chapter: "Ch19", block: "T36-T50 Poisoning by drugs, medicaments and biological substances", title: "Poisoning by diuretics and other and unspecified drugs, medicaments and biological substances", subcodes: [
+    { code: "T50.0", title: "Mineralocorticoids and their antagonists" },
+    { code: "T50.1", title: "Loop [high-ceiling] diuretics" },
+    { code: "T50.2", title: "Carbonic-anhydrase inhibitors, benzothiadiazides and other diuretics" },
+    { code: "T50.3", title: "Electrolytic, caloric and water-balance agents" },
+    { code: "T50.4", title: "Drugs affecting uric acid metabolism" },
+    { code: "T50.5", title: "Appetite depressants" },
+    { code: "T50.6", title: "Antidotes and chelating agents, not elsewhere classified" },
+    { code: "T50.7", title: "Analeptics and opioid receptor antagonists" },
+    { code: "T50.8", title: "Diagnostic agents" },
+    { code: "T50.9", title: "Other and unspecified drugs, medicaments and biological substances" }
+  ]},
+
+  { code: "T51", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of alcohol", subcodes: [
+    { code: "T51.0", title: "Ethanol (Ethyl alcohol)" },
+    { code: "T51.1", title: "Methanol (Methyl alcohol)" },
+    { code: "T51.2", title: "2-Propanol (Isopropyl alcohol)" },
+    { code: "T51.3", title: "Fusel oil" },
+    { code: "T51.8", title: "Other alcohols" },
+    { code: "T51.9", title: "Alcohol, unspecified" }
+  ]},
+  { code: "T52", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of organic solvents", subcodes: [
+    { code: "T52.0", title: "Petroleum products (Gasoline; Kerosine; Paraffin wax)" },
+    { code: "T52.1", title: "Benzene" },
+    { code: "T52.2", title: "Homologues of benzene (Toluene; Xylene)" },
+    { code: "T52.3", title: "Glycols" },
+    { code: "T52.4", title: "Ketones (Acetone)" },
+    { code: "T52.8", title: "Other organic solvents" },
+    { code: "T52.9", title: "Organic solvent, unspecified" }
+  ]},
+  { code: "T53", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of halogen derivatives of aliphatic and aromatic hydrocarbons", subcodes: [
+    { code: "T53.0", title: "Carbon tetrachloride" },
+    { code: "T53.1", title: "Chloroform" },
+    { code: "T53.2", title: "Trichloroethylene" },
+    { code: "T53.3", title: "Tetrachloroethylene" },
+    { code: "T53.4", title: "Dichloromethane" },
+    { code: "T53.5", title: "Chlorofluorocarbons" },
+    { code: "T53.6", title: "Other halogen derivatives of aliphatic hydrocarbons" },
+    { code: "T53.7", title: "Other halogen derivatives of aromatic hydrocarbons" },
+    { code: "T53.9", title: "Halogen derivative of aliphatic and aromatic hydrocarbons, unspecified" }
+  ]},
+  { code: "T54", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of corrosive substances", subcodes: [
+    { code: "T54.0", title: "Phenol and homologues" },
+    { code: "T54.1", title: "Other corrosive organic compounds" },
+    { code: "T54.2", title: "Corrosive acids and acid-like substances (Hydrochloric acid; Sulfuric acid)" },
+    { code: "T54.3", title: "Corrosive alkalis and alkali-like substances (Potassium hydroxide; Sodium hydroxide)" },
+    { code: "T54.9", title: "Corrosive substance, unspecified" }
+  ]},
+  { code: "T55", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of soaps and detergents" },
+  { code: "T56", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of metals", subcodes: [
+    { code: "T56.0", title: "Lead and its compounds" },
+    { code: "T56.1", title: "Mercury and its compounds" },
+    { code: "T56.2", title: "Chromium and its compounds" },
+    { code: "T56.3", title: "Cadmium and its compounds" },
+    { code: "T56.4", title: "Copper and its compounds" },
+    { code: "T56.5", title: "Zinc and its compounds" },
+    { code: "T56.6", title: "Tin and its compounds" },
+    { code: "T56.7", title: "Beryllium and its compounds" },
+    { code: "T56.8", title: "Other metals" },
+    { code: "T56.9", title: "Metal, unspecified" }
+  ]},
+  { code: "T57", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of other inorganic substances", subcodes: [
+    { code: "T57.0", title: "Arsenic and its compounds" },
+    { code: "T57.1", title: "Phosphorus and its compounds" },
+    { code: "T57.2", title: "Manganese and its compounds" },
+    { code: "T57.3", title: "Hydrogen cyanide" },
+    { code: "T57.8", title: "Other specified inorganic substances" },
+    { code: "T57.9", title: "Inorganic substance, unspecified" }
+  ]},
+  { code: "T58", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of carbon monoxide" },
+  { code: "T59", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of other gases, fumes and vapours", subcodes: [
+    { code: "T59.0", title: "Nitrogen oxides" },
+    { code: "T59.1", title: "Sulfur dioxide" },
+    { code: "T59.2", title: "Formaldehyde" },
+    { code: "T59.3", title: "Lacrimogenic gas [tear gas]" },
+    { code: "T59.4", title: "Chlorine gas" },
+    { code: "T59.5", title: "Fluorine gas and hydrogen fluoride" },
+    { code: "T59.6", title: "Hydrogen sulfide" },
+    { code: "T59.7", title: "Carbon dioxide" },
+    { code: "T59.8", title: "Other specified gases, fumes and vapours" },
+    { code: "T59.9", title: "Gases, fumes and vapours, unspecified" }
+  ]},
+  { code: "T60", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of pesticides", subcodes: [
+    { code: "T60.0", title: "Organophosphate and carbamate insecticides" },
+    { code: "T60.1", title: "Halogenated insecticides" },
+    { code: "T60.2", title: "Other insecticides" },
+    { code: "T60.3", title: "Herbicides and fungicides" },
+    { code: "T60.4", title: "Rodenticides" },
+    { code: "T60.8", title: "Other pesticides" },
+    { code: "T60.9", title: "Pesticide, unspecified" }
+  ]},
+  { code: "T61", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of noxious substances eaten as seafood", subcodes: [
+    { code: "T61.0", title: "Ciguatera fish poisoning" },
+    { code: "T61.1", title: "Scombroid fish poisoning" },
+    { code: "T61.2", title: "Other fish and shellfish poisoning" },
+    { code: "T61.8", title: "Toxic effect of other seafoods" },
+    { code: "T61.9", title: "Toxic effect of unspecified seafood" }
+  ]},
+  { code: "T62", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of other noxious substances eaten as food", subcodes: [
+    { code: "T62.0", title: "Ingested mushrooms" },
+    { code: "T62.1", title: "Ingested berries" },
+    { code: "T62.2", title: "Other ingested (parts of) plant(s)" },
+    { code: "T62.8", title: "Other specified noxious substances eaten as food" },
+    { code: "T62.9", title: "Noxious substance eaten as food, unspecified" }
+  ]},
+  { code: "T63", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of contact with venomous animals", subcodes: [
+    { code: "T63.0", title: "Snake venom" },
+    { code: "T63.1", title: "Venom of other reptiles" },
+    { code: "T63.2", title: "Venom of scorpion" },
+    { code: "T63.3", title: "Venom of spider" },
+    { code: "T63.4", title: "Venom of other arthropods (Insect bite or sting, venomous)" },
+    { code: "T63.5", title: "Toxic effect of contact with fish" },
+    { code: "T63.6", title: "Toxic effect of contact with other marine animals" },
+    { code: "T63.8", title: "Toxic effect of contact with other venomous animals" },
+    { code: "T63.9", title: "Toxic effect of contact with unspecified venomous animal" }
+  ]},
+  { code: "T64", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of aflatoxin and other mycotoxin food contaminants" },
+  { code: "T65", chapter: "Ch19", block: "T51-T65 Toxic effects of substances chiefly nonmedicinal as to source", title: "Toxic effect of other and unspecified substances", subcodes: [
+    { code: "T65.0", title: "Cyanides" },
+    { code: "T65.1", title: "Strychnine and its salts" },
+    { code: "T65.2", title: "Tobacco and nicotine" },
+    { code: "T65.3", title: "Nitroderivatives and aminoderivatives of benzene and its homologues" },
+    { code: "T65.4", title: "Carbon disulfide" },
+    { code: "T65.5", title: "Nitroglycerin and other nitric acids and esters" },
+    { code: "T65.6", title: "Paints and dyes, not elsewhere classified" },
+    { code: "T65.8", title: "Toxic effect of other specified substances" },
+    { code: "T65.9", title: "Toxic effect of unspecified substance" }
+  ]},
+
+  { code: "T66", chapter: "Ch19", block: "T66-T78 Other and unspecified effects of external causes", title: "Unspecified effects of radiation (Radiation sickness; Radioactivity)" },
+  { code: "T67", chapter: "Ch19", block: "T66-T78 Other and unspecified effects of external causes", title: "Effects of heat and light", subcodes: [
+    { code: "T67.0", title: "Heatstroke and sunstroke" },
+    { code: "T67.1", title: "Heat syncope (Heat collapse)" },
+    { code: "T67.2", title: "Heat cramp" },
+    { code: "T67.3", title: "Heat exhaustion, anhydrotic" },
+    { code: "T67.4", title: "Heat exhaustion due to salt depletion" },
+    { code: "T67.5", title: "Heat exhaustion, unspecified" },
+    { code: "T67.6", title: "Heat fatigue, transient" },
+    { code: "T67.7", title: "Heat oedema" },
+    { code: "T67.8", title: "Other effects of heat and light" },
+    { code: "T67.9", title: "Effect of heat and light, unspecified" }
+  ]},
+  { code: "T68", chapter: "Ch19", block: "T66-T78 Other and unspecified effects of external causes", title: "Hypothermia", excludes: ["hypothermia: not associated with low environmental temperature (R68.0), neonatal (P80.-)" ] },
+  { code: "T69", chapter: "Ch19", block: "T66-T78 Other and unspecified effects of external causes", title: "Other effects of reduced temperature", subcodes: [
+    { code: "T69.0", title: "Immersion hand and foot (Trench foot)" },
+    { code: "T69.1", title: "Chilblains" },
+    { code: "T69.8", title: "Other specified effects of reduced temperature" },
+    { code: "T69.9", title: "Effect of reduced temperature, unspecified" }
+  ]},
+  { code: "T70", chapter: "Ch19", block: "T66-T78 Other and unspecified effects of external causes", title: "Effects of air pressure and water pressure", subcodes: [
+    { code: "T70.0", title: "Otitic barotrauma (Aero-otitis media)" },
+    { code: "T70.1", title: "Sinus barotrauma (Aerosinusitis)" },
+    { code: "T70.2", title: "Other and unspecified effects of high altitude (Alpine sickness; Barotrauma NOS; Mountain sickness)" },
+    { code: "T70.3", title: "Caisson disease [decompression sickness] (Diver's palsy or paralysis)" },
+    { code: "T70.4", title: "Effects of high-pressure fluids" },
+    { code: "T70.8", title: "Other effects of air pressure and water pressure" },
+    { code: "T70.9", title: "Effect of air pressure and water pressure, unspecified" }
+  ]},
+  { code: "T71", chapter: "Ch19", block: "T66-T78 Other and unspecified effects of external causes", title: "Asphyxiation (Mechanical suffocation; Strangulation)", excludes: ["asphyxia due to: carbon monoxide (T58), foreign body in respiratory tract (T17.-), inhalation of food or vomitus (T17.-); anoxia or asphyxia: intrauterine or birth (P20.-, P21.-), neonatal (P21.9)" ] },
+  { code: "T73", chapter: "Ch19", block: "T66-T78 Other and unspecified effects of external causes", title: "Effects of other deprivation", subcodes: [
+    { code: "T73.0", title: "Effects of hunger (Starvation)" },
+    { code: "T73.1", title: "Effects of thirst (Deprivation of water)" },
+    { code: "T73.2", title: "Exhaustion due to exposure" },
+    { code: "T73.3", title: "Exhaustion due to excessive exertion (Overexertion)" },
+    { code: "T73.8", title: "Other effects of deprivation" },
+    { code: "T73.9", title: "Effect of deprivation, unspecified" }
+  ]},
+  { code: "T74", chapter: "Ch19", block: "T66-T78 Other and unspecified effects of external causes", title: "Maltreatment syndromes", subcodes: [
+    { code: "T74.0", title: "Neglect or abandonment" },
+    { code: "T74.1", title: "Physical abuse (Battered: baby or child syndrome NOS, spouse NOS)" },
+    { code: "T74.2", title: "Sexual abuse" },
+    { code: "T74.3", title: "Psychological abuse" },
+    { code: "T74.8", title: "Other maltreatment syndromes (Combined forms)" },
+    { code: "T74.9", title: "Maltreatment syndrome, unspecified" }
+  ]},
+  { code: "T75", chapter: "Ch19", block: "T66-T78 Other and unspecified effects of external causes", title: "Effects of other external causes", subcodes: [
+    { code: "T75.0", title: "Effects of lightning" },
+    { code: "T75.1", title: "Drowning and nonfatal submersion (Immersion)" },
+    { code: "T75.2", title: "Effects of vibration" },
+    { code: "T75.3", title: "Motion sickness (Air sickness; Sea sickness; Travel sickness)" },
+    { code: "T75.4", title: "Effects of electric current (Electrocution; Shock from electric current)" },
+    { code: "T75.8", title: "Other specified effects of external causes" }
+  ]},
+  { code: "T78", chapter: "Ch19", block: "T66-T78 Other and unspecified effects of external causes", title: "Adverse effects, not elsewhere classified", excludes: ["complications of surgical and medical care NEC (T80-T88)" ], subcodes: [
+    { code: "T78.0", title: "Anaphylactic shock due to adverse food reaction" },
+    { code: "T78.1", title: "Other adverse food reactions, not elsewhere classified", excludes: ["bacterial foodborne intoxication (A05.-); dermatitis due to food (L23.6, L27.2)" ] },
+    { code: "T78.2", title: "Anaphylactic shock, unspecified (Allergic shock NOS; Anaphylactic reaction NOS; Anaphylaxis NOS)" },
+    { code: "T78.3", title: "Angioneurotic oedema (Giant urticaria; Quincke oedema)" },
+    { code: "T78.4", title: "Allergy, unspecified (Allergic reaction NOS; Idiosyncrasy NOS)" },
+    { code: "T78.8", title: "Other adverse effects, not elsewhere classified" },
+    { code: "T78.9", title: "Adverse effect, unspecified" }
+  ]},
+
+  { code: "T79", chapter: "Ch19", block: "T79 Certain early complications of trauma", title: "Certain early complications of trauma, not elsewhere classified", excludes: ["when occurring during or following abortion, ectopic or molar pregnancy (O00-O07, O08.-), or pregnancy, childbirth and the puerperium (O72.-, O75.-, O85-O92); obstetric embolism (O88.-)", ], subcodes: [
+    { code: "T79.0", title: "Air embolism (traumatic)" },
+    { code: "T79.1", title: "Fat embolism (traumatic)" },
+    { code: "T79.2", title: "Traumatic secondary and recurrent haemorrhage" },
+    { code: "T79.3", title: "Post-traumatic wound infection, not elsewhere classified" },
+    { code: "T79.4", title: "Traumatic shock" },
+    { code: "T79.5", title: "Traumatic anuria (Crush syndrome)" },
+    { code: "T79.6", title: "Traumatic ischaemia of muscle (Compartment syndrome; Volkmann ischaemic contracture)" },
+    { code: "T79.7", title: "Traumatic subcutaneous emphysema" },
+    { code: "T79.8", title: "Other early complications of trauma" },
+    { code: "T79.9", title: "Unspecified early complication of trauma" }
+  ]},
+
+  { code: "T80", chapter: "Ch19", block: "T80-T88 Complications of surgical and medical care, not elsewhere classified", title: "Complications following infusion, transfusion and therapeutic injection", excludes: ["graft-versus-host disease (T86.0); specified complications such as: electrolyte imbalance (E86-E87), pulmonary oedema (J81), renal failure (N17-N19)" ], subcodes: [
+    { code: "T80.0", title: "Air embolism following infusion, transfusion and therapeutic injection" },
+    { code: "T80.1", title: "Vascular complications following infusion, transfusion and therapeutic injection (Phlebitis; Thromboembolism; Thrombophlebitis)" },
+    { code: "T80.2", title: "Infections following infusion, transfusion and therapeutic injection" },
+    { code: "T80.3", title: "ABO incompatibility reaction" },
+    { code: "T80.4", title: "Rh incompatibility reaction" },
+    { code: "T80.5", title: "Anaphylactic shock due to serum" },
+    { code: "T80.6", title: "Other serum reactions (Serum: rash, sickness, urticaria)" },
+    { code: "T80.8", title: "Other complications following infusion, transfusion and therapeutic injection" },
+    { code: "T80.9", title: "Unspecified complication following infusion, transfusion and therapeutic injection" }
+  ]},
+  { code: "T81", chapter: "Ch19", block: "T80-T88 Complications of surgical and medical care, not elsewhere classified", title: "Complications of procedures, not elsewhere classified", excludes: ["specified complications classified elsewhere such as: dermatitis due to drugs and medicaments (L23.3, L24.3, L25.1, L27.0-L27.1), poisoning and toxic effects of drugs and chemicals (T36-T65)" ], subcodes: [
+    { code: "T81.0", title: "Haemorrhage and haematoma complicating a procedure, not elsewhere classified" },
+    { code: "T81.1", title: "Shock during or resulting from a procedure, not elsewhere classified" },
+    { code: "T81.2", title: "Accidental puncture and laceration during a procedure, not elsewhere classified" },
+    { code: "T81.3", title: "Disruption of operation wound, not elsewhere classified (Dehiscence or rupture of operation wound)" },
+    { code: "T81.4", title: "Infection following a procedure, not elsewhere classified (Abscess: intra-abdominal, stitch, subphrenic, wound; Septicaemia following a procedure)" },
+    { code: "T81.5", title: "Foreign body accidentally left in body cavity or operation wound following a procedure" },
+    { code: "T81.6", title: "Acute reaction to foreign substance accidentally left during a procedure" },
+    { code: "T81.7", title: "Vascular complications following a procedure, not elsewhere classified" },
+    { code: "T81.8", title: "Other complications of procedures, not elsewhere classified (Complication of inhalation therapy; Persistent postoperative fistula)" },
+    { code: "T81.9", title: "Unspecified complication of procedure" }
+  ]},
+  { code: "T82", chapter: "Ch19", block: "T80-T88 Complications of surgical and medical care, not elsewhere classified", title: "Complications of cardiac and vascular prosthetic devices, implants and grafts", excludes: ["failure and rejection of transplanted organs and tissues (T86.-)" ], subcodes: [
+    { code: "T82.0", title: "Mechanical complication of heart valve prosthesis" },
+    { code: "T82.1", title: "Mechanical complication of cardiac electronic device" },
+    { code: "T82.2", title: "Mechanical complication of coronary artery bypass and valve grafts" },
+    { code: "T82.3", title: "Mechanical complication of other vascular grafts" },
+    { code: "T82.4", title: "Mechanical complication of vascular dialysis catheter" },
+    { code: "T82.5", title: "Mechanical complication of other cardiac and vascular devices and implants" },
+    { code: "T82.6", title: "Infection and inflammatory reaction due to cardiac valve prosthesis" },
+    { code: "T82.7", title: "Infection and inflammatory reaction due to other cardiac and vascular devices, implants and grafts" },
+    { code: "T82.8", title: "Other complications of cardiac and vascular prosthetic devices, implants and grafts (Embolism; Fibrosis; Haemorrhage; Pain; Stenosis; Thrombosis)" },
+    { code: "T82.9", title: "Unspecified complication of cardiac and vascular prosthetic device, implant and graft" }
+  ]},
+  { code: "T83", chapter: "Ch19", block: "T80-T88 Complications of surgical and medical care, not elsewhere classified", title: "Complications of genitourinary prosthetic devices, implants and grafts", excludes: ["failure and rejection of transplanted organs and tissues (T86.-)" ], subcodes: [
+    { code: "T83.0", title: "Mechanical complication of urinary (indwelling) catheter" },
+    { code: "T83.1", title: "Mechanical complication of other urinary devices and implants" },
+    { code: "T83.2", title: "Mechanical complication of graft of urinary organ" },
+    { code: "T83.3", title: "Mechanical complication of intrauterine contraceptive device" },
+    { code: "T83.4", title: "Mechanical complication of other prosthetic devices, implants and grafts in genital tract" },
+    { code: "T83.5", title: "Infection and inflammatory reaction due to prosthetic device, implant and graft in urinary system" },
+    { code: "T83.6", title: "Infection and inflammatory reaction due to prosthetic device, implant and graft in genital tract" },
+    { code: "T83.8", title: "Other complications of genitourinary prosthetic devices, implants and grafts" },
+    { code: "T83.9", title: "Unspecified complication of genitourinary prosthetic device, implant and graft" }
+  ]},
+  { code: "T84", chapter: "Ch19", block: "T80-T88 Complications of surgical and medical care, not elsewhere classified", title: "Complications of internal orthopaedic prosthetic devices, implants and grafts", excludes: ["failure and rejection of transplanted organs and tissues (T86.-)" ], subcodes: [
+    { code: "T84.0", title: "Mechanical complication of internal joint prosthesis" },
+    { code: "T84.1", title: "Mechanical complication of internal fixation device of bones of limb" },
+    { code: "T84.2", title: "Mechanical complication of internal fixation device of other bones" },
+    { code: "T84.3", title: "Mechanical complication of other bone devices, implants and grafts" },
+    { code: "T84.4", title: "Mechanical complication of other internal orthopaedic devices, implants and grafts" },
+    { code: "T84.5", title: "Infection and inflammatory reaction due to internal joint prosthesis" },
+    { code: "T84.6", title: "Infection and inflammatory reaction due to internal fixation device [any site]" },
+    { code: "T84.7", title: "Infection and inflammatory reaction due to other internal orthopaedic prosthetic devices, implants and grafts" },
+    { code: "T84.8", title: "Other complications of internal orthopaedic prosthetic devices, implants and grafts" },
+    { code: "T84.9", title: "Unspecified complication of internal orthopaedic prosthetic device, implant and graft" }
+  ]},
+  { code: "T85", chapter: "Ch19", block: "T80-T88 Complications of surgical and medical care, not elsewhere classified", title: "Complications of other internal prosthetic devices, implants and grafts", excludes: ["failure and rejection of transplanted organs and tissues (T86.-)" ], subcodes: [
+    { code: "T85.0", title: "Mechanical complication of ventricular intracranial (communicating) shunt" },
+    { code: "T85.1", title: "Mechanical complication of implanted electronic stimulator of nervous system" },
+    { code: "T85.2", title: "Mechanical complication of intraocular lens" },
+    { code: "T85.3", title: "Mechanical complication of other ocular prosthetic devices, implants and grafts" },
+    { code: "T85.4", title: "Mechanical complication of breast prosthesis and implant" },
+    { code: "T85.5", title: "Mechanical complication of gastrointestinal prosthetic devices, implants and grafts" },
+    { code: "T85.6", title: "Mechanical complication of other specified internal prosthetic devices, implants and grafts" },
+    { code: "T85.7", title: "Infection and inflammatory reaction due to other internal prosthetic devices, implants and grafts" },
+    { code: "T85.8", title: "Other complications of internal prosthetic devices, implants and grafts, not elsewhere classified" },
+    { code: "T85.9", title: "Unspecified complication of internal prosthetic device, implant and graft" }
+  ]},
+  { code: "T86", chapter: "Ch19", block: "T80-T88 Complications of surgical and medical care, not elsewhere classified", title: "Failure and rejection of transplanted organs and tissues", subcodes: [
+    { code: "T86.0", title: "Graft-versus-host disease" },
+    { code: "T86.1", title: "Kidney transplant failure and rejection" },
+    { code: "T86.2", title: "Heart transplant failure and rejection" },
+    { code: "T86.3", title: "Heart-lung transplant failure and rejection" },
+    { code: "T86.4", title: "Liver transplant failure and rejection" },
+    { code: "T86.8", title: "Failure and rejection of other transplanted organs and tissues" },
+    { code: "T86.9", title: "Failure and rejection of unspecified transplanted organ and tissue" }
+  ]},
+  { code: "T87", chapter: "Ch19", block: "T80-T88 Complications of surgical and medical care, not elsewhere classified", title: "Complications peculiar to reattachment and amputation", subcodes: [
+    { code: "T87.0", title: "Complications of reattached (part of) upper extremity" },
+    { code: "T87.1", title: "Complications of reattached (part of) lower extremity" },
+    { code: "T87.2", title: "Complications of other reattached body part" },
+    { code: "T87.3", title: "Neuroma of amputation stump" },
+    { code: "T87.4", title: "Infection of amputation stump" },
+    { code: "T87.5", title: "Necrosis of amputation stump" },
+    { code: "T87.6", title: "Other and unspecified complications of amputation stump" }
+  ]},
+  { code: "T88", chapter: "Ch19", block: "T80-T88 Complications of surgical and medical care, not elsewhere classified", title: "Other complications of surgical and medical care, not elsewhere classified", subcodes: [
+    { code: "T88.0", title: "Infection following immunization" },
+    { code: "T88.1", title: "Other complications following immunization, not elsewhere classified" },
+    { code: "T88.2", title: "Shock due to anaesthesia" },
+    { code: "T88.3", title: "Malignant hyperthermia due to anaesthesia" },
+    { code: "T88.4", title: "Failed or difficult intubation" },
+    { code: "T88.5", title: "Other complications of anaesthesia" },
+    { code: "T88.6", title: "Anaphylactic shock due to adverse effect of correct drug or medicament properly administered" },
+    { code: "T88.7", title: "Unspecified adverse effect of drug or medicament" },
+    { code: "T88.8", title: "Other specified complications of surgical and medical care, not elsewhere classified" },
+    { code: "T88.9", title: "Complication of surgical and medical care, unspecified" }
+  ]},
+
+  { code: "T90", chapter: "Ch19", block: "T90-T98 Sequelae of injuries, of poisoning and of other consequences of external causes", title: "Sequelae of injuries of head", subcodes: [
+    { code: "T90.0", title: "Sequelae of superficial injury of head" },
+    { code: "T90.1", title: "Sequelae of open wound of head" },
+    { code: "T90.2", title: "Sequelae of fracture of skull and facial bones" },
+    { code: "T90.3", title: "Sequelae of injury of cranial nerves" },
+    { code: "T90.4", title: "Sequelae of injury of eye and orbit" },
+    { code: "T90.5", title: "Sequelae of intracranial injury" },
+    { code: "T90.8", title: "Sequelae of other specified injuries of head" },
+    { code: "T90.9", title: "Sequelae of unspecified injury of head" }
+  ]},
+  { code: "T91", chapter: "Ch19", block: "T90-T98 Sequelae of injuries, of poisoning and of other consequences of external causes", title: "Sequelae of injuries of neck and trunk", subcodes: [
+    { code: "T91.0", title: "Sequelae of superficial injury and open wound of neck and trunk" },
+    { code: "T91.1", title: "Sequelae of fracture of spine" },
+    { code: "T91.2", title: "Sequelae of other fracture of thorax and pelvis" },
+    { code: "T91.3", title: "Sequelae of injury of spinal cord" },
+    { code: "T91.4", title: "Sequelae of injury of intrathoracic organs" },
+    { code: "T91.5", title: "Sequelae of injury of intra-abdominal and pelvic organs" },
+    { code: "T91.8", title: "Sequelae of other specified injuries of neck and trunk" },
+    { code: "T91.9", title: "Sequelae of unspecified injury of neck and trunk" }
+  ]},
+  { code: "T92", chapter: "Ch19", block: "T90-T98 Sequelae of injuries, of poisoning and of other consequences of external causes", title: "Sequelae of injuries of upper limb", subcodes: [
+    { code: "T92.0", title: "Sequelae of open wound of upper limb" },
+    { code: "T92.1", title: "Sequelae of fracture of arm" },
+    { code: "T92.2", title: "Sequelae of fracture at wrist and hand level" },
+    { code: "T92.3", title: "Sequelae of dislocation, sprain and strain of upper limb" },
+    { code: "T92.4", title: "Sequelae of injury of nerve of upper limb" },
+    { code: "T92.5", title: "Sequelae of injury of muscle and tendon of upper limb" },
+    { code: "T92.6", title: "Sequelae of crushing injury and traumatic amputation of upper limb" },
+    { code: "T92.8", title: "Sequelae of other specified injuries of upper limb" },
+    { code: "T92.9", title: "Sequelae of unspecified injury of upper limb" }
+  ]},
+  { code: "T93", chapter: "Ch19", block: "T90-T98 Sequelae of injuries, of poisoning and of other consequences of external causes", title: "Sequelae of injuries of lower limb", subcodes: [
+    { code: "T93.0", title: "Sequelae of open wound of lower limb" },
+    { code: "T93.1", title: "Sequelae of fracture of femur" },
+    { code: "T93.2", title: "Sequelae of other fractures of lower limb" },
+    { code: "T93.3", title: "Sequelae of dislocation, sprain and strain of lower limb" },
+    { code: "T93.4", title: "Sequelae of injury of nerve of lower limb" },
+    { code: "T93.5", title: "Sequelae of injury of muscle and tendon of lower limb" },
+    { code: "T93.6", title: "Sequelae of crushing injury and traumatic amputation of lower limb" },
+    { code: "T93.8", title: "Sequelae of other specified injuries of lower limb" },
+    { code: "T93.9", title: "Sequelae of unspecified injury of lower limb" }
+  ]},
+  { code: "T94", chapter: "Ch19", block: "T90-T98 Sequelae of injuries, of poisoning and of other consequences of external causes", title: "Sequelae of injuries involving multiple and unspecified body regions", subcodes: [
+    { code: "T94.0", title: "Sequelae of injuries involving multiple body regions" },
+    { code: "T94.1", title: "Sequelae of injuries of unspecified body region" }
+  ]},
+  { code: "T95", chapter: "Ch19", block: "T90-T98 Sequelae of injuries, of poisoning and of other consequences of external causes", title: "Sequelae of burns, corrosions and frostbite", subcodes: [
+    { code: "T95.0", title: "Sequelae of burn, corrosion and frostbite of head and neck" },
+    { code: "T95.1", title: "Sequelae of burn, corrosion and frostbite of trunk" },
+    { code: "T95.2", title: "Sequelae of burn, corrosion and frostbite of upper limb" },
+    { code: "T95.3", title: "Sequelae of burn, corrosion and frostbite of lower limb" },
+    { code: "T95.4", title: "Sequelae of burn and corrosion classifiable only according to extent of body surface" },
+    { code: "T95.8", title: "Sequelae of other specified burn, corrosion and frostbite" },
+    { code: "T95.9", title: "Sequelae of unspecified burn, corrosion and frostbite" }
+  ]},
+  { code: "T96", chapter: "Ch19", block: "T90-T98 Sequelae of injuries, of poisoning and of other consequences of external causes", title: "Sequelae of poisoning by drugs, medicaments and biological substances" },
+  { code: "T97", chapter: "Ch19", block: "T90-T98 Sequelae of injuries, of poisoning and of other consequences of external causes", title: "Sequelae of toxic effects of substances chiefly nonmedicinal as to source" },
+  { code: "T98", chapter: "Ch19", block: "T90-T98 Sequelae of injuries, of poisoning and of other consequences of external causes", title: "Sequelae of other and unspecified effects of external causes", subcodes: [
+    { code: "T98.0", title: "Sequelae of effects of foreign body entering through natural orifice" },
+    { code: "T98.1", title: "Sequelae of other and unspecified effects of external causes" },
+    { code: "T98.2", title: "Sequelae of certain early complications of trauma" },
+    { code: "T98.3", title: "Sequelae of complications of surgical and medical care, not elsewhere classified" }
+  ]},
       { code: "V89", chapter: "Ch20", block: "V80–V89 Other land transport accidents", title: "Motor- or non-motor-vehicle accident, type of vehicle unspecified", subcodes: [{ code: "V89.2", title: "Person injured in unspecified motor-vehicle accident, traffic" }] },
       { code: "W19", chapter: "Ch20", block: "W00–W19 Falls", title: "Unspecified fall" },
       { code: "X59", chapter: "Ch20", block: "X58–X59 Accidental exposure to other and unspecified factors", title: "Exposure to unspecified factor", subcodes: [{ code: "X59.9", title: "Exposure to unspecified factor causing unspecified injury" }] },
